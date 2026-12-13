@@ -29,7 +29,6 @@ const rkey = (region: RegionId, key: string) => (region === "germany" ? key : `$
 // ---------- settings ----------
 
 export interface Settings {
-  theme: string;
   sound: boolean;
   showStates: boolean;
   lang: "de" | "en";
@@ -37,9 +36,13 @@ export interface Settings {
   region: RegionId;
 }
 
-export const DEFAULT_SETTINGS: Settings = { theme: "farflung", sound: true, showStates: false, lang: "de", region: DEFAULT_REGION };
+export const DEFAULT_SETTINGS: Settings = { sound: true, showStates: false, lang: "de", region: DEFAULT_REGION };
 
-export const loadSettings = (): Settings => ({ ...DEFAULT_SETTINGS, ...load<Partial<Settings>>("settings", {}) });
+export const loadSettings = (): Settings => {
+  // drop keys from older versions (e.g. the removed theme switch)
+  const { theme: _theme, ...stored } = load<Partial<Settings> & { theme?: unknown }>("settings", {});
+  return { ...DEFAULT_SETTINGS, ...stored };
+};
 export const saveSettings = (s: Settings) => save("settings", s);
 
 // ---------- saved game ----------

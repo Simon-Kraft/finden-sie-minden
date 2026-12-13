@@ -1,167 +1,161 @@
-# Online-Mehrspieler: einrichten und hosten
+# Online multiplayer: setup and hosting
 
-## So funktioniert es
+## How it works
 
 ```
-Browser (du) ─┐                     ┌─ liefert das Spiel aus (dist/)
-Browser (A)  ─┼── WebSocket /ws ──▶ │  Node-Server (server/index.ts)
-Browser (B)  ─┘                     └─ Räume + Spielstand + Regeln (Engine)
+Browser (you) ─┐                     ┌─ serves the game (dist/)
+Browser (A)   ─┼── WebSocket /ws ──▶ │  Node server (server/index.ts)
+Browser (B)   ─┘                     └─ rooms + game state + rules (engine)
 ```
 
-- **Ein Prozess, ein Port:** Der Server liefert die Webseite aus und nimmt unter `/ws` die
-  WebSocket-Verbindungen an. Hosten heißt also: einen Node-Prozess irgendwo laufen lassen, der von
-  deinen Freunden per HTTPS erreichbar ist.
-- **Der Server ist der Schiedsrichter.** Er hält den Spielstand und prüft jede Aktion mit derselben
-  Engine wie im lokalen Spiel: Ist der Spieler dran? Ist die Aktion erlaubt? Jeder Browser bekommt
-  nur, was er sehen darf. Fremde Tipps bleiben bis zur Auswertung geheim, die Reihenfolge des
-  Stapels nie sichtbar.
-- **Raum = 5-stelliger Code**, z. B. `K7QX2`. Einladungslink: `https://<deine-adresse>/?room=K7QX2`.
-- **Wiederverbinden:** Jeder Browser merkt sich seinen Platz (Token im localStorage). Nach Neuladen,
-  WLAN-Wechsel oder kurzem Abbruch geht es automatisch an derselben Stelle weiter.
-- **Gleichzeitige Klicks:** Jede Aktion trägt eine laufende Nummer. Drücken zwei Leute gleichzeitig
-  „Auflösen“, wird nur ein Klick angewendet.
+- **One process, one port.** The server serves the web page and accepts WebSocket connections on
+  `/ws`. Hosting means running one Node process that your friends can reach over HTTPS.
+- **The server is the referee.** It holds the game state and validates every action with the same
+  engine as local play: is it this player's turn, is the action allowed? Each browser only receives
+  what it may see. Secret tips stay hidden until the reveal; the deck order is never sent.
+- **Room = 5-character code**, e.g. `K7QX2`. Invite link: `https://<your-address>/?room=K7QX2`.
+- **Reconnecting:** each browser remembers its seat (token in localStorage). After a reload, a network
+  change or a short drop-out, play continues where it left off.
+- **Simultaneous clicks:** every action carries a sequence number. If two people press "Reveal" at the
+  same time, only one click is applied.
 
-### Spielregeln online (Abweichungen vom Hot-Seat)
+### Online rules (differences from hot-seat)
 
-- **Offen tippen** (Standard): Getippt wird **nacheinander** (von hinten nach vorne). Alle sehen die
-  abgegebenen Tipps sofort auf der Karte, die Steine des gerade Tippenden sogar live. So kann man
-  besser anzweifeln. Der Host kann das in der Lobby abschalten; dann tippen alle **gleichzeitig** und
-  geheim bis zur Auswertung. Es gibt in keinem Fall einen Sichtschutz-Bildschirm.
-- Wählen, Tauschen und Anzweifeln macht nur der Spieler, der gerade dran ist. Alle anderen sehen
-  „Warte auf …“.
-- „Auflösen“, „Nächste Runde“ und „Schlusswertung“ darf jeder drücken.
-- Der **Host** (wer den Raum erstellt hat) stellt Karte (Deutschland oder Europa), Regelsatz, Varianten und Startreihenfolge ein,
-  kann Spieler aus der Lobby entfernen und startet das Spiel. Nach Spielende holt er alle für eine
-  Revanche zurück in die Lobby. Verlässt der Host die Lobby, wird der nächste Spieler Host.
-- Beitreten geht nur in der Lobby. Wer während des Spiels die Verbindung verliert, behält seinen
-  Platz, und das Spiel wartet auf ihn. Spieler mitten im Spiel zu ersetzen geht noch nicht.
+- **Open tipping** (default): players tip **one after another** (back to front). Everybody sees
+  submitted tips on the map immediately, and the current player's stones live. This makes challenges
+  more interesting. The host can turn it off in the lobby; then everybody tips **at the same time** and
+  tips stay secret until the reveal. There is no privacy screen in either case.
+- Choosing, trading and challenging is done only by the player whose turn it is. Everybody else sees
+  "Waiting for …". A chime plays when it is your turn.
+- Anybody can press "Reveal", "Next round" and "Final scoring".
+- The **host** (who created the room) sets the map (Germany or Europe), ruleset, variants and starting
+  order, can remove players from the lobby and starts the game. After the game, the host can bring
+  everybody back to the lobby for a rematch. If the host leaves the lobby, the next player becomes host.
+- Joining is only possible in the lobby. A player who loses the connection during the game keeps their
+  seat, and the game waits for them. Replacing players mid-game is not supported.
 
-## Lokal ausprobieren
+## Trying it locally
 
-Zwei Terminals:
+Two terminals:
 
 ```bash
-npm run dev:server   # Spielserver auf http://localhost:8787 (WebSocket /ws)
-npm run dev          # Vite auf http://localhost:5173, leitet /ws an den Spielserver weiter
+npm run dev:server   # game server on http://localhost:8787 (WebSocket /ws)
+npm run dev          # Vite on http://localhost:5173, proxies /ws to the game server
 ```
 
-Dann http://localhost:5173 öffnen und **ONLINE SPIELEN** wählen. Zum Testen mit dir selbst: einen
-zweiten Browser oder ein privates Fenster öffnen und den Einladungslink dort einfügen.
+Open http://localhost:5173 and choose **Play online**. To test on your own, open a second browser or a
+private window and paste the invite link there.
 
-So wie auf einem Server (Produktions-Build):
+Production build, as on a server:
 
 ```bash
-npm run build:all    # baut den Client (dist/) und den Server (dist-server/)
-npm start            # http://localhost:8787 – Spiel + WebSocket auf einem Port
+npm run build:all    # builds the client (dist/) and the server (dist-server/)
+npm start            # http://localhost:8787 – game and WebSocket on one port
 ```
 
-Umgebungsvariablen des Servers:
+Server environment variables:
 
-| Variable | Standard | Bedeutung |
+| Variable | Default | Meaning |
 |---|---|---|
-| `PORT` | `8787` | Port |
-| `HOST` | `0.0.0.0` | Netzwerk-Interface |
-| `DIST_DIR` | `./dist` | gebauter Client |
-| `DATA_FILE` | `./.data/rooms.json` | Räume werden hier gespeichert und überstehen einen Neustart (`""` = aus) |
-| `ROOM_TTL_H` | `24` | Räume ohne verbundene Spieler werden nach so vielen Stunden gelöscht |
+| `PORT` | `8787` | port |
+| `HOST` | `0.0.0.0` | network interface |
+| `DIST_DIR` | `./dist` | built client |
+| `DATA_FILE` | `./.data/rooms.json` | rooms are saved here and survive a restart (`""` = off) |
+| `ROOM_TTL_H` | `24` | rooms without connected players are deleted after this many hours |
 
-Gesundheitscheck für Hoster: `GET /healthz` → `ok <Anzahl> rooms`.
+Health check: `GET /healthz` → `ok <count> rooms`.
 
-## Hosting-Möglichkeiten
+## Hosting options
 
-Für einen Spieleabend reicht Option 1 oder 2. Wer einen dauerhaften Link möchte, nimmt 3, 4 oder 5.
+For a game night, option 1 or 2 is enough. For a permanent link, use 3, 4 or 5.
 
-### 1. Eigener Rechner + Cloudflare Tunnel (kostenlos, ohne Konto, 5 Minuten)
+### 1. Your own computer + Cloudflare Tunnel (free, no account)
 
-Dein Rechner ist der Server; ein Tunnel macht ihn per HTTPS aus dem Internet erreichbar. Du musst
-nichts am Router freigeben.
+Your computer is the server; a tunnel makes it reachable over HTTPS. No router configuration needed.
 
 ```bash
-brew install cloudflared            # einmalig (macOS)
-npm run build:all && npm start      # Terminal 1
-cloudflared tunnel --url http://localhost:8787   # Terminal 2
+brew install cloudflared                          # once (macOS)
+npm run build:all && npm start                    # terminal 1
+cloudflared tunnel --url http://localhost:8787    # terminal 2
 ```
 
-`cloudflared` zeigt eine Adresse wie `https://irgendwas-zufaellig.trycloudflare.com`. Öffne sie,
-erstelle einen Raum und schick den Einladungslink an deine Freunde.
+`cloudflared` prints an address like `https://some-random-words.trycloudflare.com`. Open it, create a
+room and send the invite link to your friends.
 
-- Vorteile: sofort startklar, kostenlos, HTTPS und WebSockets funktionieren direkt.
-- Nachteile: läuft nur, solange dein Rechner an ist; die Adresse ändert sich bei jedem Start.
-  Einen festen Namen bekommst du mit einem kostenlosen Cloudflare-Konto und eigener Domain
-  („named tunnel“).
-- Alternativen nach demselben Prinzip: **ngrok** (`ngrok http 8787`, kostenloses Konto nötig) oder
+- Pros: ready immediately, free, HTTPS and WebSockets work out of the box.
+- Cons: only runs while your computer is on, and the address changes on every start. A fixed name
+  needs a (free) Cloudflare account and your own domain ("named tunnel").
+- Alternatives that work the same way: **ngrok** (`ngrok http 8787`, free account required) or
   **Tailscale Funnel** (`tailscale funnel 8787`).
 
-### 2. Alle im selben WLAN (z. B. Spieleabend zu Hause)
+### 2. Everybody on the same network
 
 ```bash
 npm run build:all && npm start
-ipconfig getifaddr en0              # macOS: zeigt deine lokale IP, z. B. 192.168.178.23
+ipconfig getifaddr en0              # macOS: prints your local IP, e.g. 192.168.178.23
 ```
 
-Die anderen öffnen `http://192.168.178.23:8787`. Eventuell fragt die macOS-Firewall einmal, ob Node
-Verbindungen annehmen darf: erlauben.
+The others open `http://192.168.178.23:8787`. The macOS firewall may ask once whether Node may accept
+connections: allow it.
 
-### 3. Render.com (kostenloser Plan, dauerhafte Adresse)
+### 3. Render.com (free plan, permanent address)
 
-1. Das Projekt in ein (gern privates) GitHub-Repository pushen.
-2. Auf render.com: **New → Blueprint** und das Repository auswählen. Die Datei `render.yaml` im
-   Projekt richtet alles ein (Build `npm run build:all`, Start `npm start`, Health-Check `/healthz`).
-3. Nach dem Build bekommst du eine Adresse wie `https://finden-sie-minden.onrender.com`.
+1. Fork or push this repository to your GitHub account.
+2. On render.com choose **New → Blueprint** and select the repository. `render.yaml` sets everything
+   up (build `npm run build:all`, start `npm start`, health check `/healthz`).
+3. After the build you get an address like `https://finden-sie-minden.onrender.com`.
 
-- Der kostenlose Plan schläft nach etwa 15 Minuten ohne Besucher ein. Der erste Aufruf danach dauert
-  rund eine Minute.
-- Ohne bezahlte Festplatte gehen Räume bei einem Neustart verloren. Für einen Abend ist das egal.
-- Ähnlich einfach: **Railway**, **Koyeb** oder **Northflank**. Sie erkennen das `Dockerfile` bzw. die
-  npm-Skripte automatisch.
+- The free plan sleeps after about 15 minutes without visitors; the first request afterwards takes
+  around a minute.
+- Without a paid disk, rooms are lost on restart. For one evening that does not matter.
+- Similarly simple: **Railway**, **Koyeb** or **Northflank**, which detect the `Dockerfile` or the npm
+  scripts automatically.
 
-### 4. Fly.io (Docker, mit dauerhaftem Speicher)
+### 4. Fly.io (Docker, persistent storage)
 
 ```bash
 brew install flyctl && fly auth signup
-fly launch --no-deploy              # erkennt das Dockerfile; internen Port 8787 bestätigen
+fly launch --no-deploy              # detects the Dockerfile; confirm internal port 8787
 fly volumes create data --size 1
-# in fly.toml ergänzen:
+# add to fly.toml:
 #   [mounts]
 #     source = "data"
 #     destination = "/data"
 fly deploy
 ```
 
-Fly verlangt eine hinterlegte Kreditkarte. Kleine Maschinen kosten nur wenige Euro im Monat oder
-liegen im Freikontingent.
+Fly requires a credit card on file. Small machines cost a few euros per month or fall within the free
+allowance.
 
-### 5. Eigener kleiner Server (VPS, z. B. Hetzner ab ca. 4 €/Monat)
+### 5. Your own small server (VPS)
 
 ```bash
-# auf dem Server (Docker installiert):
+# on the server (Docker installed):
 docker build -t finden-sie-minden .
 docker run -d --restart unless-stopped -p 127.0.0.1:8787:8787 -v minden-data:/data --name minden finden-sie-minden
 ```
 
-Für HTTPS davor **Caddy** setzen. Caddy holt das Zertifikat automatisch und reicht auch WebSockets
-weiter. Die Datei `/etc/caddy/Caddyfile`:
+Put **Caddy** in front for HTTPS. It obtains the certificate automatically and passes WebSockets
+through. `/etc/caddy/Caddyfile`:
 
 ```
-minden.deine-domain.de {
+minden.example.com {
     reverse_proxy localhost:8787
 }
 ```
 
-### Was nicht funktioniert
+### What does not work
 
-Reine Static-Hoster wie **GitHub Pages, Netlify oder Vercel** können keinen dauerhaft laufenden
-WebSocket-Server betreiben. Man kann dort höchstens den Client hosten und den Server woanders
-betreiben. Dann beim Client-Build die Server-Adresse mitgeben:
-`VITE_WS_URL=wss://dein-server.example/ws npm run build`.
+Static hosts such as **GitHub Pages, Netlify or Vercel** cannot run a long-lived WebSocket server. You
+can host only the client there and run the server elsewhere; pass the server address when building
+the client: `VITE_WS_URL=wss://your-server.example/ws npm run build`.
 
-## Datenschutz und Sicherheit
+## Privacy and security
 
-- Es gibt keine Konten. Der Server speichert nur Spielernamen, Farben und den Spielstand, im
-  Speicher und optional in `DATA_FILE`. Nichts wird an Dritte gesendet.
-- Wer den Link mit Raumcode kennt, kann der Lobby beitreten. Die Codes sind zufällig: 5 Zeichen aus
-  32 ergeben rund 33 Millionen Möglichkeiten. Schick den Link also nur an die, die mitspielen sollen.
-  Der Host kann Fremde aus der Lobby entfernen.
-- Der Server prüft alle Eingaben und lässt pro Spieler nur dessen eigene Züge zu. Nachrichten sind
-  größenbegrenzt, Dauerfeuer wird gedrosselt, und Pfade außerhalb von `dist/` werden nicht
-  ausgeliefert.
+- There are no accounts. The server only stores player names, colours and the game state, in memory
+  and optionally in `DATA_FILE`. Nothing is sent to third parties.
+- Anybody who knows a room link can join its lobby. Codes are random: 5 characters out of 32 give
+  about 33 million possibilities. Only share the link with the people who should play; the host can
+  remove strangers from the lobby.
+- The server validates all input and only accepts each player's own moves. Messages are size-limited,
+  floods are throttled, and paths outside `dist/` are never served.

@@ -1,261 +1,255 @@
-# Finden Sie Minden? – Regeln, Annahmen und offene Punkte
+# Rules, assumptions and open points
 
-Dieses Dokument beschreibt die Regeln, wie sie die Engine (`src/engine/`) umsetzt.
-Kennzeichnung:
+This document describes the rules as implemented by the engine (`src/engine/`). Labels:
 
-- **[Original]** – Regel aus der Vorlage (Spielmechanik des Brettspiels, in eigenen Worten).
-- **[Annahme]** – nicht öffentlich dokumentiert oder unklar; als Konfiguration umgesetzt, Standardwert genannt.
-- **[Eigene Regel]** – Erweiterung, die das Original nicht kennt (z. B. Solo-Modi).
-- **[Abweichung]** – bewusst anders als in der Projektbeschreibung, mit Begründung.
+- **[Board game]** – rule of the board game this project is modelled on, described in our own words.
+- **[Assumption]** – not publicly documented or unclear; implemented as configuration, default given.
+- **[Extension]** – not part of the board game (e.g. the Europe map, solo modes, online play).
+- **[Deviation]** – intentionally different from an obvious design, with the reason.
 
-Alle Konfigurationsdateien liegen in `src/config/`.
+All configuration files live in `src/config/`.
 
 ---
 
-## 1. Spielidee [Original]
+## 1. Idea [Board game]
 
-Gesucht wird ein Ort, ein Naturraum, ein Gewässer oder eine Sehenswürdigkeit auf einer Karte ohne
-Ortsnamen: Deutschland (das Original) oder Europa [Eigene Erweiterung, siehe 2a]. Alle tippen gleichzeitig und geheim in bis zu vier Genauigkeitsstufen. Wer mehr
-Stufen ansagt und alle richtig hat, kommt weiter. Ein einziger Fehler bringt gar nichts.
+Players are looking for a town, a landscape, a body of water or a landmark on a map without place
+names: Germany, or Europe [Extension, see 2a]. Everybody tips secretly at the same time, in up to four
+levels of precision. Whoever calls more levels and gets all of them right moves further. A single
+wrong stone scores nothing.
 
-## 2. Raster (`src/config/grid.json`)
+## 2. Grid (`src/config/grid.json`)
 
-### Stufen [Original]
+### Levels [Board game]
 
-| Stufe | Inhalt | Pflicht? |
+| Level | Content | Required |
 |---|---|---|
-| 1 | Ost/West des 10. Längengrads (`meridian`, Standard 10°E) | ja |
-| 2 | Zone: Nord ≥ 52°N (`latNorth`), Mitte 50–52°N, Süd < 50°N (`latSouth`) | nein |
-| 3 | Planquadrat-Nummer innerhalb der Zone: Mitte 10, Nord/Süd je 15 | nein |
-| 4 | Viertel des Planquadrats: A oben links, B oben rechts, C unten links, D unten rechts | nein |
+| 1 | East or west of the 10th meridian (`meridian`, default 10°E) | yes |
+| 2 | Zone: north ≥ 52°N (`latNorth`), middle 50–52°N, south < 50°N (`latSouth`) | no |
+| 3 | Grid square within the zone: 10 in the middle zone, 15 each in north and south | no |
+| 4 | Quarter of the square: A top left, B top right, C bottom left, D bottom right | no |
 
-Stufe n+1 darf nur gesetzt werden, wenn Stufe n gesetzt ist. Anzahl Steine = Anzahl Stufen = mögliche Felder.
+Level n+1 can only be set if level n is set. Number of stones = number of levels = possible fields.
 
-### Grenzregel [Annahme, fest]
+### Boundary rule [Assumption, fixed]
 
-**Jede Grenze gehört zur nördlichen bzw. östlichen Seite.** Konkret:
+**Every boundary belongs to the northern or eastern side.** In detail:
 
-- Genau 10°E ist **Ost**.
-- Genau 52°N ist **Nord**, genau 50°N ist **Mitte**.
-- Planquadrate sind halboffen: `lonMin ≤ lon < lonMax`, `latMin ≤ lat < latMax`. Ein Punkt auf einer
-  Quadratgrenze gehört zum östlichen bzw. nördlichen Quadrat.
-- Viertel: Ein Punkt auf der senkrechten Mittellinie gehört zu B/D, auf der waagrechten zu A/B, der
-  Mittelpunkt zu B.
-- Ein Punkt außerhalb aller Quadrate seiner Zone wird dem nächstgelegenen Quadrat auf derselben Seite
-  zugeordnet (`clamped: true`). Das Qualitätsskript meldet solche Orte als Fehler.
+- Exactly 10°E is **east**.
+- Exactly 52°N is **north**, exactly 50°N is **middle**.
+- Squares are half-open: `lonMin ≤ lon < lonMax`, `latMin ≤ lat < latMax`. A point on a square
+  boundary belongs to the eastern or northern square.
+- Quarters: a point on the vertical centre line belongs to B/D, on the horizontal one to A/B, the
+  centre itself to B.
+- A point outside all squares of its zone is assigned to the nearest square on the same side
+  (`clamped: true`). The data check reports such places as errors.
 
-Die Zuordnung `Koordinate → (Seite, Zone, Quadrat, Viertel)` ist die reine Funktion `locate()` in
-`src/engine/grid.ts`. Die Lösung einer Karte wird **immer** daraus berechnet, nie von Hand gespeichert.
+The mapping `coordinate → (side, zone, square, quarter)` is the pure function `locate()` in
+`src/engine/grid.ts`. A card's solution is **always** computed from it, never stored by hand.
 
-### Geometrie der Planquadrate [Offen → Annahme, konfigurierbar]
+### Square geometry [Assumption, configurable]
 
-Die echte Lage und Größe der Quadrate ist nicht dokumentiert (im Original unterschiedlich groß).
-Standard in `grid.json`:
+The exact position and size of the board game's squares is not documented (they differ in size).
+Default in `grid.json`:
 
-- Jede Zone erstreckt sich von 5,8°E bis 15,1°E. Nord: 52,0–55,1°N (3 Reihen), Mitte: 50–52°N (2 Reihen),
-  Süd: 47,2–50,0°N (3 Reihen).
-- Spalten: 2 westlich und 3 östlich des 10. Längengrads (`columns.mode = "split-at-meridian"`).
-  Ergebnis: 5 × 3 = 15 (Nord, Süd) bzw. 5 × 2 = 10 (Mitte) Quadrate. Seitenverhältnis in km zwischen
-  etwa 1 : 1 und 1,5 : 1.
-- Nummerierung zeilenweise von oben links: Nord N1–N15, Mitte M1–M10, Süd S1–S15.
+- Every zone spans 5.8°E to 15.1°E. North: 52.0–55.1°N (3 rows), middle: 50–52°N (2 rows),
+  south: 47.2–50.0°N (3 rows).
+- Columns: 2 west and 3 east of the 10th meridian (`columns.mode = "split-at-meridian"`).
+  Result: 5 × 3 = 15 squares (north, south) or 5 × 2 = 10 (middle), with an aspect ratio between
+  roughly 1 : 1 and 1.5 : 1 in kilometres.
+- Numbering row by row from the top left: north N1–N15, middle M1–M10, south S1–S15.
 
-**[Abweichung]** Die Projektbeschreibung nennt als Standard „gleich breite Spalten über die gesamte
-Kartenausdehnung“. Dann würden Quadrate den 10. Längengrad schneiden, und Stufe 3 wäre keine
-Verfeinerung von Stufe 1 mehr. Deshalb liegt standardmäßig eine Spaltengrenze genau auf dem Meridian.
-Die strikt gleich breite Variante lässt sich einstellen:
-`"columns": { "mode": "uniform", "count": 5 }`. Die Engine kommt mit Quadraten klar, die den Meridian
-schneiden: Im Tipp-Dialog werden dann nur Quadrate und Viertel angeboten, die die gewählte Seite
-berühren.
+**[Deviation]** Equally wide columns across the whole map would make squares cross the 10th meridian,
+so level 3 would no longer refine level 1. By default a column boundary therefore lies exactly on the
+meridian. The strictly uniform variant can be configured with
+`"columns": { "mode": "uniform", "count": 5 }`. The engine handles squares that cross the meridian:
+the tip dialog then only offers squares and quarters that touch the chosen side.
 
-**Eigenes Raster vom Spielplan eintragen:** In `grid.json` unter `cells` Einträge
-`{ "zone": "M", "number": 7, "lonMin": …, "lonMax": …, "latMin": …, "latMax": … }` angeben. Sobald es für
-eine Zone mindestens einen Eintrag gibt, ersetzt die Liste den Generator für diese Zone komplett.
-Kontrolle: Taste **G** im Spiel blendet das Raster-Overlay ein.
+**Custom grid:** add entries
+`{ "zone": "M", "number": 7, "lonMin": …, "lonMax": …, "latMin": …, "latMax": … }` under `cells` in
+`grid.json`. As soon as a zone has at least one entry, the list replaces the generator for that zone.
+Press **G** in the game to show the grid overlay.
 
-## 2a. Karte Europa [Eigene Erweiterung]
+## 2a. Europe map [Extension]
 
-Vor dem Hauptmenü wählt man die Karte (Deutschland oder Europa, Pfeiltasten oder Maus); im Hauptmenü
-lässt sie sich jederzeit wechseln. Regeln, Regelsätze, Varianten, Leiste und Modi sind auf beiden
-Karten identisch. Pro Karte getrennt gespeichert werden das laufende Spiel, die Solo-Bestenliste, die
-Tagesauswahl und ein eigenes Raster aus dem Raster-Editor.
+Before the main menu you pick the map (Germany or Europe, arrow keys or mouse); it can be changed in
+the main menu at any time. Rules, rulesets, variants, track and modes are identical on both maps. The
+running game, the solo best list, the daily challenge and a custom grid from the grid editor are
+stored per map.
 
-Raster `src/config/grid-europe.json`, gleicher Aufbau wie in Deutschland (15/10/15 Planquadrate,
-je Zone 2 Spalten westlich und 3 östlich des Meridians):
+Grid `src/config/grid-europe.json`, same structure as Germany (15/10/15 squares, 2 columns west and 3
+east of the meridian per zone):
 
-| | Deutschland | Europa |
+| | Germany | Europe |
 |---|---|---|
-| Meridian (Stufe 1) | 10°E | 10°E |
-| Zonen (Stufe 2) | Nord ≥ 52°N, Mitte 50–52°N, Süd < 50°N | Nord ≥ 55°N, Mitte 46–55°N, Süd < 46°N |
-| Rasterfläche | 5,8–15,1°E / 47,2–55,1°N | 11°W–40°E / 34,5–71,5°N |
-| Planquadrat (ca.) | 2,1° bzw. 1,7° × 1° | 10,5° bzw. 10° × 3,8–5,5° |
+| Meridian (level 1) | 10°E | 10°E |
+| Zones (level 2) | north ≥ 52°N, middle 50–52°N, south < 50°N | north ≥ 55°N, middle 46–55°N, south < 46°N |
+| Grid area | 5.8–15.1°E / 47.2–55.1°N | 11°W–40°E / 34.5–71.5°N |
+| Square (approx.) | 2.1° or 1.7° × 1° | 10.5° or 10° × 3.8–5.5° |
 
-Damit liegen Lissabon und Dublin im Westen, Moskau und Kiew im Osten, Skandinavien, Schottland und das
-Baltikum im Norden, Mittel- und Osteuropa in der Mitte, Iberien, Italien, Balkan und Griechenland im
-Süden. Island, die Kanaren und der Kaukasus liegen außerhalb des Rasters und kommen nicht vor.
-Die Projektion ist wie in Deutschland abstandstreu-zylindrisch (Breitenkreise und Meridiane gerade,
-Planquadrate rechteckig), mit Bezugsbreite 53°N statt 51°N.
+This puts Lisbon and Dublin in the west, Moscow and Kyiv in the east, Scandinavia, Scotland and the
+Baltics in the north, Central and Eastern Europe in the middle, and Iberia, Italy, the Balkans and
+Greece in the south. Iceland, the Canary Islands and the Caucasus lie outside the grid and are not
+used. As for Germany, the projection is equirectangular (straight parallels and meridians,
+rectangular squares), with a standard parallel of 53°N instead of 51°N.
 
-Online legt der Host die Karte in der Lobby fest (Standard: die Karte, die er beim Erstellen gewählt
-hatte). Räume aus älteren Server-Ständen gelten als Deutschland.
+Online, the host picks the map in the lobby (default: the map chosen when creating the room). Rooms
+from older server versions count as Germany.
 
-## 3. Spielablauf
+## 3. Course of play
 
-Zustandsautomat der Engine:
+Engine state machine:
 `setup → (deal) → choose → trade → tip → [challenge] → score → deal … | finalScoring → end`.
 
-### Zugreihenfolge „von hinten nach vorne“ [Original]
+### Turn order "from back to front" [Board game]
 
-Die Figur mit der niedrigsten Position zuerst. **Gleichstand** [Original]: Wer in der
-Startreihenfolge weiter hinten steht, ist zuerst dran. Startreihenfolge: Index 0 = vorne, z. B. der
-älteste Spieler. Durch das Überspringen besetzter Felder gibt es Gleichstände praktisch nur am Start
-(oder in Varianten ohne Überspringen).
+The pawn with the lowest position goes first. **Ties** [Board game]: whoever is further back in the
+starting order goes first. Starting order: index 0 = front, e.g. the oldest player. Because occupied
+fields are skipped, ties practically only happen at the start (or in variants without skipping).
 
-### 3.1 Auslegen [Original]
+### 3.1 Deal [Board game]
 
-Pro Spieler wird eine Karte vom verdeckten Stapel aufgedeckt. Sichtbar sind nur Name und Hinweis.
+One card per player is revealed from the face-down deck. Only the name and hint are visible.
 
-### 3.2 Wählen [Original]
+### 3.2 Choose [Board game]
 
-Von hinten nach vorne wählt jeder eine Karte. Der Führende bekommt die letzte Karte automatisch.
+From back to front, everybody picks a card. The leader automatically gets the last one.
 
-### 3.3 Tauschen [Original]
+### 3.3 Trade [Board game]
 
-Von hinten nach vorne darf jeder einen Tausch einsetzen: die gewählte Karte auf den Ablagestapel legen
-und die oberste Karte vom Stapel nehmen. Klassik: 1 Tausch-Chip, Neuauflage: 2 Tauschkärtchen pro
-Spieler (`rulesets.json → tradesPerPlayer`). Pro Runde tauscht jeder höchstens einmal.
-Spieler ohne Tauschmöglichkeit werden übersprungen.
+From back to front, everybody may use a trade: put the chosen card on the discard pile and take the
+top card of the deck. Classic: 1 trade chip; new edition: 2 trade tokens per player
+(`rulesets.json → tradesPerPlayer`). Each player trades at most once per round. Players without a
+trade left are skipped.
 
-### 3.4 Tippen [Original]
+### 3.4 Tip [Board game]
 
-Gleichzeitig und geheim. In der Hot-Seat-Version tippt jeder hinter einem Sichtschutz-Bildschirm
-nacheinander. Erst die Auswertung zeigt die Tipps.
+Simultaneous and secret. In hot-seat play everybody tips in turn behind a privacy screen. Tips are
+only shown at the reveal.
 
-### 3.5 Auswerten [Original]
+### 3.5 Reveal [Board game]
 
-Reihenfolge von hinten nach vorne (Positionen zu Beginn der Auswertung). Pro Spieler:
+From back to front (positions at the start of the reveal). For each player:
 
-1. Der Ort wird gezeigt, jede Stufe wird als richtig/falsch markiert.
-2. **Alle Steine richtig** → die Figur rückt **1 Feld pro Stein** vor. Von gegnerischen Figuren besetzte
-   Felder werden übersprungen und zählen nicht mit (`track.json → skipOccupied`).
-3. **Mindestens ein Stein falsch** → die Figur bleibt stehen.
-4. **Karte behalten**, wenn alle Steine richtig sind **und** mindestens `keepMinStones` Steine gesetzt
-   wurden. Sonst kommt die Karte auf den Ablagestapel.
+1. The place is shown and every level is marked right or wrong.
+2. **All stones right** → the pawn moves **1 field per stone**. Fields occupied by other pawns are
+   skipped and do not count (`track.json → skipOccupied`).
+3. **At least one stone wrong** → the pawn stays.
+4. **Keep the card** if all stones are right **and** at least `keepMinStones` stones were placed.
+   Otherwise the card goes to the discard pile.
 
-**Mehrere Lösungen** [Original]: Eine Karte kann mehrere Referenzpunkte haben (grenznahe Orte, große
-Gebiete). Ein Tipp ist richtig, wenn **alle** seine Stufen zu **einer** Lösung passen. Stufen
-verschiedener Lösungen werden nicht kombiniert. Die Zone wird unabhängig von der Seite geprüft. Das
-Quadrat ist nur richtig, wenn auch die Zone stimmt (Nummern gelten pro Zone), das Viertel nur, wenn
-das Quadrat stimmt.
+**Multiple solutions** [Board game]: a card can have several reference points (places near a grid
+line, large areas). A tip is right if **all** its levels match **one** solution. Levels from different
+solutions are not combined. The zone is checked independently of the side; the square is only right
+if the zone is right too (numbers are per zone), the quarter only if the square is right.
 
-**Position eines Ortes** [Original]: der überwiegende Teil des Stadtkerns, bei großen Gebieten ein
-festgelegter Referenzpunkt (in `places.json` mit `note`).
+**Position of a place** [Board game]: the larger part of the town centre; for large areas a defined
+reference point (marked with `note` in `places.json`).
 
-### 3.6 Spielende [Original]
+### 3.6 End of the game [Board game]
 
-Betritt eine Figur die Endzone (`endZoneStart`), wird die laufende Runde komplett ausgewertet. Danach
-folgt die Schlusswertung. Gewonnen hat, wer danach am weitesten vorne steht. Bei Gleichstand gibt es
-mehrere Sieger.
+When a pawn enters the end zone (`endZoneStart`), the current round is finished. Final scoring
+follows. Whoever is furthest ahead afterwards wins; ties produce several winners.
 
-## 4. Regelsätze (`src/config/rulesets.json`)
+## 4. Rulesets (`src/config/rulesets.json`)
 
-| | `classic-2007` (Standard) | `edition-2018` |
+| | `classic-2007` (default) | `edition-2018` |
 |---|---|---|
-| Spieler | 2–5 | 2–6 |
-| Farben | Gelb Städte, Orange Orte, Grün Naturräume (+ Gewässer), Blau Profi (optional) | Gelb Großstädte, Rot Städte, Blau Gewässer/Naturräume, Lila Sehenswürdigkeiten (optional) |
-| Tauschen | 1 Chip | 2 Kärtchen |
-| Behalten ab | Gelb 4, Orange 3, Grün 2, Blau 3 | Gelb 4, Rot 3, Blau 2, Lila 2 |
-| Schlusswertung | je Farbe: Mehrheit +5 Felder, Gleichstand +2 für jeden Beteiligten | je Farbe: 1. Platz 3, 2. Platz 2; mehrere Erste je 2 (kein Zweiter); alleiniger Erster + mehrere Zweite: je 1; dazu 3 je komplettem Set |
+| Players | 2–5 | 2–6 |
+| Colours | yellow cities, orange towns, green nature (incl. water), blue expert (optional) | yellow large cities, red towns, blue water/nature, purple landmarks (optional) |
+| Trades | 1 chip | 2 tokens |
+| Keep from | yellow 4, orange 3, green 2, blue 3 | yellow 4, red 3, blue 2, purple 2 |
+| Final scoring | per colour: majority +5 fields, tie +2 for everyone involved | per colour: 1st place 3, 2nd place 2; several firsts 2 each (no second); sole first and several seconds 1 each; plus 3 per complete set |
 
-Kategorie → Farbe: `city_large` → Gelb; `place` → Orange/Rot; `nature` und `water` → Grün/Blau;
-`sight_expert` → Blau (Profi) / Lila. Die optionale Farbe ist nur mit dem Schalter **Profikarten** aktiv.
+Category → colour: `city_large` → yellow; `place` → orange/red; `nature` and `water` → green/blue;
+`sight_expert` → blue (expert) / purple. The optional colour is only active with **expert cards**.
 
-### Schlusswertung im Detail
+### Final scoring in detail
 
-- Die Farben werden in der Reihenfolge der Konfiguration gewertet (Klassik: Gelb, Orange, Grün, Blau).
-  Innerhalb einer Farbe zieht der hinterste Begünstigte zuerst [Original].
-- Wer 0 Karten einer Farbe hat, bekommt dafür nichts. Hat niemand die Farbe, entfällt die Wertung.
-- **[Annahme]** Auch in der Schlusswertung werden besetzte Felder übersprungen.
-- **[Annahme]** Neuauflage: Punkte = Felder auf derselben Leiste. Sets bestehen aus allen aktiven Farben
-  (ohne Lila: Gelb+Rot+Blau, mit Lila: alle vier). Die Sets werden nach den Farben gewertet.
+- Colours are scored in configuration order (classic: yellow, orange, green, blue). Within a colour,
+  the rearmost beneficiary moves first [Board game].
+- A player with 0 cards of a colour gets nothing for it. If nobody has the colour, it is skipped.
+- **[Assumption]** Occupied fields are skipped in final scoring too.
+- **[Assumption]** New edition: points = fields on the same track. Sets consist of all active colours
+  (without purple: yellow + red + blue, with purple: all four). Sets are scored after the colours.
 
-## 5. Varianten (Schalter, aus der Klassik-Auflage)
+## 5. Variants (toggles, from the classic edition)
 
-In beiden Regelsätzen wählbar, standardmäßig aus.
+Available in both rulesets, off by default.
 
-- **Mehrfach-Tausch** (`multiTrade`): Wer keinen Tausch mehr hat, darf trotzdem tauschen. Dafür gibt er
-  für diese Runde einen Tippstein ab (höchstens 3 Steine).
-- **Anzweifeln** (`challenge`): Jeder hat einen Zweifel-Chip (`game.json → challengeChipsPerPlayer`).
-  - **[Annahme] Zeitpunkt:** Nachdem alle getippt haben, werden alle Tipps aufgedeckt, aber noch keine
-    Lösungen. Dann darf jeder mit Chip (von hinten nach vorne) einen Gegner anzweifeln oder passen.
-  - **[Annahme]** Jeder Tipp kann nur von einem Spieler angezweifelt werden.
-  - Tipp falsch → Anzweifler rückt 1 Feld vor (mit Überspringen) und bekommt den Chip zurück.
-    Tipp richtig → der Angezweifelte behält den Chip (er kann also mehrere haben).
-  - Spielende: Jeder übrige Chip ist 1 Feld wert, vor der Farbwertung.
-  - Nicht im Solo-Modus.
-- **Profikarten** (`expertCards`): nimmt die Kategorie `sight_expert` als zusätzliche Farbe in den Stapel.
+- **Multi-trade** (`multiTrade`): a player without trades left may still trade by giving up one stone
+  for this round (at most 3 stones).
+- **Challenge** (`challenge`): everybody has one challenge chip (`game.json → challengeChipsPerPlayer`).
+  - **[Assumption] Timing:** after everybody has tipped, all tips are revealed but no solutions yet.
+    Then everybody with a chip (from back to front) may challenge an opponent or pass.
+  - **[Assumption]** Each tip can be challenged by only one player.
+  - Tip wrong → the challenger moves 1 field (with skipping) and gets the chip back. Tip right → the
+    challenged player keeps the chip (and can therefore hold several).
+  - End of game: every remaining chip is worth 1 field, before the colour scoring.
+  - Not available in solo play.
+- **Expert cards** (`expertCards`): adds the `sight_expert` category as an extra colour to the deck.
 
-## 6. Leiste und Stapel (`track.json`, `game.json`) [Annahme]
+## 6. Track and deck (`track.json`, `game.json`) [Assumption]
 
-| Punkt | Standard | Konfig |
+| Item | Default | Config |
 |---|---|---|
-| Länge der Leiste | 40 Felder | `track.json → default.length` (TODO: vom Spielplan) |
-| Endzone | ab Feld 34 | `endZoneStart` (TODO) |
-| Startfelder | Felder 1…N, der Vorderste (Index 0, z. B. Älteste) auf N. Je weniger Spieler, desto weiter hinten startet die Spitze | `startPositions` |
-| Über Feld 40 hinaus | Positionen zählen weiter, es gibt kein hartes Ende | – |
-| Stapelgröße | Hälfte des Katalogs, mindestens 60 Karten (bzw. der ganze Katalog, falls kleiner); der Rest bleibt als Reserve in der Schachtel | `game.json → deck` |
-| Stapel leer | Ablagestapel mischen; ist der auch leer, wird die Reserve gemischt | `deck.onEmpty` |
-| Keine Karten mehr für eine volle Runde | Spiel geht direkt in die Schlusswertung | – |
+| Track length | 40 fields | `track.json → default.length` |
+| End zone | from field 34 | `endZoneStart` |
+| Start fields | fields 1…N, the front player (index 0) on N; the fewer players, the further back the leader starts | `startPositions` |
+| Beyond field 40 | positions keep counting, there is no hard end | – |
+| Deck size | half the catalogue, at least 60 cards (or the whole catalogue if smaller); the rest stays in reserve | `game.json → deck` |
+| Deck empty | shuffle the discard pile; if that is empty too, shuffle the reserve | `deck.onEmpty` |
+| Not enough cards for a full round | the game goes straight to final scoring | – |
 
-Pro Regelsatz können Werte in `track.json → overrides` überschrieben werden.
+Values can be overridden per ruleset in `track.json → overrides`.
 
-## 7. Solo-Modi [Eigene Regel]
+## 7. Solo modes [Extension]
 
 ### Marathon
 
-- Ein Spieler, gleiche Regeln wie im Mehrspielerspiel, ohne Gegner (also kein Überspringen und kein
-  Anzweifeln). Start auf Feld 1, Tausch-Chips wie im Regelsatz, Mehrfach-Tausch möglich.
-- Ziel: die Endzone in möglichst **wenigen Runden** erreichen.
-- Danach **Kartenpunkte**: jede behaltene Karte zählt so viele Punkte wie ihre Mindest-Steinzahl
-  (Klassik: Gelb 4, Orange 3, Grün 2, Blau 3). Das belohnt riskante 4-Stein-Tipps.
-- Rangfolge der Bestwerte: weniger Runden, bei Gleichstand mehr Kartenpunkte.
-- Abbruch nach `game.json → solo.maxRounds` (60) Runden, gewertet als „Endzone nicht erreicht“.
-- Bestwerte und laufendes Spiel werden lokal gespeichert (localStorage).
+- One player, same rules as the multiplayer game without opponents (so no skipping and no
+  challenges). Start on field 1, trade chips as in the ruleset, multi-trade available.
+- Goal: reach the end zone in as **few rounds** as possible.
+- Then **card points**: every kept card is worth its minimum stone count (classic: yellow 4,
+  orange 3, green 2, blue 3). This rewards risky four-stone tips.
+- Best list ranking: fewer rounds first, ties broken by more card points.
+- Aborted after `game.json → solo.maxRounds` (60) rounds, counted as "end zone not reached".
+- Best list and running game are stored locally (localStorage).
 
-### Tagesauswahl
+### Daily challenge
 
-- Fünf Orte pro Kalendertag (`solo.dailyCount`), ausgewählt per Zufall mit dem Datum als Seed. Am selben
-  Tag bekommen also alle dieselben Orte.
-- Pro Ort ein Tipp mit 1–4 Steinen. Richtig → so viele Punkte wie Steine, falsch → 0. Maximal 20 Punkte.
-- Das Ergebnis lässt sich als Text mit Emoji-Raster kopieren (🟩 richtig, 🟥/🟨 falsch, ⬜ nicht gesetzt).
+- Five places per calendar day (`solo.dailyCount`), picked at random with the date as seed, so
+  everybody gets the same places on the same day.
+- One tip with 1–4 stones per place. Right → as many points as stones, wrong → 0. Maximum 20 points.
+- The result can be copied as text with an emoji grid (🟩 right, 🟥/🟨 wrong, ⬜ not placed).
 
-## 7a. Online-Mehrspieler [Eigene Regel]
+## 7a. Online multiplayer [Extension]
 
-- **Offen tippen** (Standard, Lobby-Option): Getippt wird nacheinander, in derselben Reihenfolge wie
-  beim Wählen (von hinten nach vorne). Alle sehen die abgegebenen Tipps sofort auf der Karte und die
-  Steine des gerade Tippenden live (gestrichelt). Gegenüber dem Original hat, wer später tippt, mehr
-  Informationen fürs Anzweifeln; das ist so gewollt.
-- Ohne „Offen tippen“: Alle tippen gleichzeitig auf ihrem eigenen Gerät (kein Sichtschutz nötig). Die
-  Tipps der anderen sind bis zur Auswertung unsichtbar; man sieht nur, *wer* schon getippt hat.
-- Wählen, Tauschen und Anzweifeln: nur der Spieler, der laut Regel dran ist.
-- Auflösen, nächste Runde, Schlusswertung: darf jeder auslösen (doppelte Klicks werden verworfen).
-- Der Host (Ersteller des Raums) legt Karte, Regelsatz, Varianten und Startreihenfolge fest und startet.
-- Details und Hosting: `docs/ONLINE.md`.
+- **Open tipping** (default, lobby option): players tip one after another, in the same order as when
+  choosing (back to front). Everybody sees submitted tips on the map immediately and the current
+  player's stones live (dashed). Compared with the board game, later players have more information
+  for challenges; this is intended.
+- Without open tipping: everybody tips at the same time on their own device (no privacy screen
+  needed). Other players' tips stay hidden until the reveal; you only see *who* has tipped.
+- Choose, trade and challenge: only the player whose turn it is.
+- Reveal, next round, final scoring: anybody can trigger them (duplicate clicks are discarded).
+- The host (who created the room) sets map, ruleset, variants and starting order, and starts the game.
+- Details and hosting: [ONLINE.md](ONLINE.md).
 
-## 8. Bedienung
+## 8. Controls
 
-- Taste **G**: Raster-Debug-Overlay (alle Linien, Zonen, Nummern, Viertel).
-- **Maus/Touch:** Ein Klick auf die Karte oder auf eine Option setzt sofort den nächsten Stein (die
-  Hervorhebung beim Überfahren zeigt vorher, wohin). **Backspace** oder „Letzten Stein zurück“ macht
-  einen Fehlklick rückgängig.
-- **Pfeiltasten** verschieben die Auswahl der aktuellen Stufe. **Enter/Leertaste** setzt den nächsten
-  Stein, **Backspace** nimmt den letzten Stein zurück.
-- **[Abweichung]** Die Projektbeschreibung belegt die Pfeiltasten doppelt (Auswahl verschieben und Karte
-  verschieben). Deshalb: Pfeiltasten = Auswahl, **Shift + Pfeiltasten** = Karte verschieben,
-  **+/−** = Zoom, Mausrad/Pinch/Ziehen ebenfalls.
+- **G**: grid overlay (all lines, zones, numbers, quarters).
+- **Mouse/touch:** one click on the map or on an option places the next stone immediately (the hover
+  highlight shows where). **Backspace** or "Take back last stone" undoes a misclick.
+- **Arrow keys** move the selection of the current level. **Enter/Space** places the next stone,
+  **Backspace** takes back the last one.
+- **[Deviation]** Arrow keys would otherwise be needed both for the selection and for panning, so:
+  arrow keys = selection, **Shift + arrow keys** = pan the map, **+/−** = zoom; mouse wheel, pinch and
+  drag work as well.
 
-## 9. Offene Punkte (TODO)
+## 9. Open points
 
-- Echte Raster-Geometrie vom Spielplan abmessen (`grid.json → cells`).
-- Länge der Leiste, Endzone und Startfelder vom Spielplan übernehmen.
-- Ob die Neuauflage beim Vorrücken ebenfalls Felder überspringt (aktuell: ja).
-- Zeitpunkt des Anzweifelns im Original prüfen.
+- Measure the real grid geometry of the board (`grid.json → cells`).
+- Take track length, end zone and start fields from the board.
+- Whether the new edition also skips occupied fields when moving (currently: yes).
+- Check when challenges happen in the board game.

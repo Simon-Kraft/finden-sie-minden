@@ -1,180 +1,126 @@
-<p align="center">
-  <img src="docs/screenshots/banner.svg" alt="Finden Sie Minden? – ein Geografie-Tippspiel" width="100%">
-</p>
+# Finden Sie Minden?
 
-<p align="center">
-  <b>Wo liegt’s?</b> Auf einer Karte ohne Ortsnamen tippen alle, wo ein Ort liegt –<br>
-  Ost oder West, Nord, Mitte oder Süd, Planquadrat, Viertel. <i>Jeder Stein ist eine Wette.</i>
-</p>
+A browser-based geography guessing game. Each round you get a place – a city, a lake, a mountain
+range – and a map without any names on it. You bet where it lies with up to four stones, each one more
+precise than the last. Get every stone right and you move ahead on the track; get one wrong and the
+whole tip is lost.
 
-<p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3b2a1a?style=flat-square&logo=typescript&logoColor=efe4c8">
-  <img alt="React 18" src="https://img.shields.io/badge/React_18-3b2a1a?style=flat-square&logo=react&logoColor=efe4c8">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-3b2a1a?style=flat-square&logo=vite&logoColor=efe4c8">
-  <img alt="d3-geo" src="https://img.shields.io/badge/d3--geo-3b2a1a?style=flat-square&logo=d3dotjs&logoColor=efe4c8">
-  <img alt="WebSocket Multiplayer" src="https://img.shields.io/badge/Online-WebSocket-7a3b1c?style=flat-square">
-  <img alt="Orte" src="https://img.shields.io/badge/Orte-330_DE_·_340_EU-7a3b1c?style=flat-square">
-  <img alt="Sprachen" src="https://img.shields.io/badge/Sprachen-DE_·_EN-7a3b1c?style=flat-square">
-</p>
+The game is played on a map of Germany or of Europe, either on one shared device, solo, or online with
+friends. The interface is available in German and English.
 
-<p align="center">
-  <a href="#-schnellstart">Schnellstart</a> ·
-  <a href="#-spielmodi">Spielmodi</a> ·
-  <a href="#-so-wird-getippt">So wird getippt</a> ·
-  <a href="#-online-mit-freunden">Online spielen</a> ·
-  <a href="#-unter-der-haube">Technik</a> ·
-  <a href="#-english">English</a>
-</p>
+![Placing a tip on the Germany map](docs/screenshots/tip-germany.jpg)
 
----
+## How a tip works
+
+| Stone | Level | Example |
+|---|---|---|
+| 1 | East or west of the 10th meridian (required) | East |
+| 2 | Zone: north, middle or south | North |
+| 3 | Grid square within the zone | N8 |
+| 4 | Quarter of the square | B |
+
+More stones mean more fields forward, but a single wrong stone scores nothing. The first player to
+reach the end zone triggers the final scoring. Optional variants add extra trades,
+challenges against an opponent's tip and expert cards. The full rules, including every assumption the engine makes, are in
+[docs/RULES.md](docs/RULES.md).
+
+## Modes
+
+- **Hot-seat:** 2–6 players (depending on the ruleset) on one device, with a privacy screen before each tip.
+- **Online:** create a room, share the link, everybody plays on their own device.
+- **Solo marathon:** reach the end zone in as few rounds as possible; local best list.
+- **Daily challenge:** five fixed places per day, with a shareable emoji result.
+- **Grid editor:** inspect the grid, read coordinates by clicking, test a custom `grid.json`.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/karten.jpg" alt="Kartenauswahl: Deutschland oder Europa"></td>
-    <td width="50%"><img src="docs/screenshots/tippen.jpg" alt="Tippen: Ost, Nord, Planquadrat N8"></td>
+    <td width="50%"><img src="docs/screenshots/maps.jpg" alt="Map selection"></td>
+    <td width="50%"><img src="docs/screenshots/tip-europe.jpg" alt="Tipping on the Europe map"></td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Zwei Karten</b> – Deutschland oder ganz Europa</sub></td>
-    <td align="center"><sub><b>Tippen</b> – Stein für Stein immer genauer</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/aufloesen.jpg" alt="Auflösung mit richtigen und falschen Steinen"></td>
-    <td width="50%"><img src="docs/screenshots/menue.jpg" alt="Hauptmenü"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Auflösen</b> – grün liegt richtig, rot daneben</sub></td>
-    <td align="center"><sub><b>Hauptmenü</b> – Hot-Seat, Online, Solo, Tagesauswahl</sub></td>
+    <td width="50%"><img src="docs/screenshots/reveal.jpg" alt="Reveal with right and wrong stones"></td>
+    <td width="50%" valign="top">
+      <sub>Top left: choosing the map. Top right: a tip on the Europe map, two stones placed.
+      Bottom left: the reveal, with correct stones in green and wrong ones in red.</sub>
+    </td>
   </tr>
 </table>
 
-## 🚀 Schnellstart
+## Getting started
 
-Voraussetzung: **Node.js ≥ 20**.
+Requires Node.js 20 or newer.
 
 ```bash
 git clone https://github.com/Simon-Kraft/finden-sie-minden.git
 cd finden-sie-minden
 npm install
-npm run dev          # → http://localhost:5173
+npm run dev
 ```
 
-## 🎲 Spielmodi
+Then open http://localhost:5173.
 
-Zuerst wählt man die **Karte**: 🇩🇪 Deutschland (330 Orte) oder 🇪🇺 Europa (340 Orte). Alle Modi gibt
-es auf beiden Karten, gewechselt wird jederzeit im Hauptmenü.
+Controls: click the map or an option to place a stone. With the keyboard, use the arrow keys to
+select, Enter to place, Backspace to undo, Shift+Enter to confirm, +/− to zoom, Shift+arrows to pan
+and G to toggle the grid overlay.
 
-| Modus | |
-|---|---|
-| 👥 **Mehrspieler (Hot-Seat)** | 2–6 Spieler an einem Gerät, mit Sichtschutz-Bildschirm vor jedem Tipp |
-| 🌐 **Online** | Raum erstellen, Link verschicken, jeder spielt auf seinem eigenen Gerät |
-| 🏃 **Solo: Marathon** | die Endzone in möglichst wenigen Runden erreichen – mit lokaler Bestenliste |
-| 📅 **Tagesauswahl** | fünf feste Orte pro Tag, Ergebnis als Emoji-Raster zum Teilen |
-| 🧭 **Raster-Editor** | das Raster prüfen, Koordinaten per Klick ablesen, eigenes `grid.json` testen |
+## Playing online
 
-Dazu: zwei Looks (**Retro-Expedition** und **Atlas**), Deutsch/Englisch, Soundeffekte und volle
-Tastatursteuerung.
-
-## 📍 So wird getippt
-
-Jede Runde gibt es eine Karte mit einem Ort – eine Stadt, ein See, ein Gebirge, eine Insel.
-Getippt wird mit **1 bis 4 Steinen**, jeder Stein eine Stufe genauer:
-
-```
- 1  OST / WEST       ──►  links oder rechts vom 10. Längengrad
- 2  ZONE             ──►  Nord · Mitte · Süd
- 3  PLANQUADRAT      ──►  z. B. N8
- 4  VIERTEL          ──►  A · B · C · D
-```
-
-Wer mehr Steine riskiert, kann weiter vorrücken – aber ein falscher Stein kostet. Wer zuerst die
-Endzone erreicht, gewinnt. Varianten: **Mehrfach-Tausch**, **Anzweifeln** (Chip auf einen
-gegnerischen Tipp) und **Expertenkarten**. Alle Regeln, Annahmen und offenen Punkte stehen in
-[docs/RULES.md](docs/RULES.md), im Spiel unter *Regeln*.
-
-<details>
-<summary><b>⌨️ Tastatur</b></summary>
-
-| Taste | Aktion |
-|---|---|
-| ← → ↑ ↓ | Auswahl |
-| Enter / Leertaste | Stein setzen |
-| Backspace | letzten Stein zurück |
-| Shift + Enter | Tipp bestätigen |
-| + / − | Zoom |
-| Shift + Pfeile | Karte schieben |
-| G | Raster einblenden |
-
-Mit der Maus reicht **ein Klick** auf die Karte oder eine Option.
-</details>
-
-## 🌐 Online mit Freunden
-
-Der Node-Server liefert das Spiel aus und betreibt den WebSocket für die Räume. Am einfachsten
-geht’s mit einem kostenlosen [Cloudflare Quick Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/) – ohne Konto:
+Online play needs the bundled Node server, which serves the game and handles rooms over a WebSocket.
+The quickest way to play with friends is to run it locally and expose it with a
+[Cloudflare quick tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/)
+(no account needed):
 
 ```bash
-npm run build:all && npm start                      # Terminal 1 → http://localhost:8787
-cloudflared tunnel --url http://localhost:8787      # Terminal 2 → https://….trycloudflare.com
+npm run build:all && npm start                    # http://localhost:8787
+cloudflared tunnel --url http://localhost:8787    # prints a public https address
 ```
 
-Die angezeigte Adresse öffnen, **Online spielen** → Raum erstellen → Einladungslink verschicken.
+Open the printed address, choose *Play online*, create a room and send the invite link.
 
-- **Offen tippen** (Standard): Alle tippen nacheinander von hinten nach vorne, und jeder sieht die
-  Steine der anderen live auf der Karte. Das macht das Anzweifeln spannend. Abschalten lässt es sich
-  in der Lobby, dann tippen alle gleichzeitig und geheim.
-- Ein Gong meldet, wenn du dran bist.
-- Wer die Verbindung verliert oder neu lädt, kommt automatisch auf seinen Platz zurück. Räume
-  überstehen auch einen Server-Neustart.
-- Alternativ: **Docker** (`Dockerfile`) oder **Render.com** (`render.yaml`). Details in
-  [docs/ONLINE.md](docs/ONLINE.md).
+By default players tip one after another and can see each other's stones live, which makes
+challenging more interesting; the host can switch to simultaneous secret tips in the lobby. Players
+who lose their connection rejoin automatically, and rooms survive a server restart. Docker, Render
+and other hosting options are described in [docs/ONLINE.md](docs/ONLINE.md).
 
-## 🛠 Unter der Haube
+## Project structure
 
 ```
-src/engine/   reine Spiel-Engine ohne DOM: Raster, Tipps, Leiste, Zustandsautomat,
-              Schlusswertung, seedbarer Zufall, serialisierbare Aktionen
-src/config/   Raster, Regionen, Regelsätze, Leiste
-src/data/     Orte (Deutschland & Europa) und Kartendaten (Natural Earth, TopoJSON)
-src/ui/       React-Oberfläche: Canvas-Grundkarte (d3-geo) + SVG-Overlays, d3-zoom
-src/online/   Protokoll, Raumverwaltung, Sichtfilter pro Spieler, Browser-Hook
-server/       Node-Server: statische Dateien + WebSocket /ws
-scripts/      Kartendaten-Build, Wikidata-Abgleich, Datencheck
+src/engine/   game engine without DOM dependencies: grid, tips, track, state machine,
+              final scoring, seeded randomness, serialisable actions
+src/config/   grids, regions, rulesets, track
+src/data/     places (Germany and Europe) and map data (Natural Earth, TopoJSON)
+src/ui/       React interface: canvas base map (d3-geo) with SVG overlays, d3-zoom
+src/online/   protocol, room management, per-player state filtering, browser hook
+server/       Node server: static files and the /ws WebSocket
+scripts/      map data build, Wikidata sync, data checks
 ```
 
-- **Eine Engine für alles:** Hot-Seat, Solo und Online laufen über dieselbe `apply`-Funktion. Online
-  führt sie der Server autoritativ aus, Clients schicken nur Aktionen und bekommen einen gefilterten
-  Stand. Geheime Tipps verlassen den Server erst bei der Auflösung.
-- **Schnelle Karte:** Die Grundkarte wird einmal auf ein Canvas gezeichnet. Auswahl, Raster und
-  Marker liegen als SVG darüber.
-- **Geprüfte Daten:** Alle Ortskoordinaten sind mit Wikidata abgeglichen (`npm run check:data`).
+All game modes run through the same engine. Online, the server applies every action authoritatively
+and sends each player a filtered view of the state, so secret tips never leave the server before the
+reveal.
 
-| Befehl | Zweck |
+## Development
+
+| Command | Purpose |
 |---|---|
-| `npm run dev` | Entwicklungsserver (Client) |
-| `npm run dev:server` | Online-Server für die Entwicklung (Port 8787) |
-| `npm test` | Unit-Tests (Engine, Raster, Daten, Online-Räume, UI) |
-| `npm run typecheck` | TypeScript-Prüfung |
-| `npm run build:all` + `npm start` | Produktions-Build und Start auf einem Port |
-| `npm run check:data [-- europe]` | Qualitätsbericht für die Orte |
-| `npm run build:map [-- europe]` | Kartendaten aus Natural Earth neu erzeugen |
-| `node scripts/wikidata-sync.mjs [--region europe] [--write]` | Koordinaten mit Wikidata abgleichen |
+| `npm run dev` | client dev server |
+| `npm run dev:server` | game server for development (port 8787), used together with `npm run dev` |
+| `npm test` | unit tests |
+| `npm run typecheck` | TypeScript check |
+| `npm run build:all` / `npm start` | production build and server |
+| `npm run check:data [-- europe]` | quality report for the place data |
+| `npm run build:map [-- europe]` | rebuild the map data from Natural Earth |
+| `node scripts/wikidata-sync.mjs [--region europe] [--write]` | compare coordinates with Wikidata |
 
-## 🗺 Daten & Quellen
+## Data
 
-- **Karten:** [Natural Earth](https://www.naturalearthdata.com/) (gemeinfrei)
-- **Ortskoordinaten:** [Wikidata](https://www.wikidata.org/) (CC0)
-- Ortsliste, Hinweise und Raster sind selbst zusammengestellt. Details: [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)
+Map data comes from [Natural Earth](https://www.naturalearthdata.com/) (public domain) and place
+coordinates from [Wikidata](https://www.wikidata.org/) (CC0). The selection of places, the hints and
+the grid were put together for this project. See [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for
+details and licences.
 
-## 🇬🇧 English
+## Disclaimer
 
-*Finden Sie Minden?* (“Can you find Minden?”) is a geography guessing game for the browser. You see
-a map without place names and bet where a place lies, using up to four stones that get more and
-more precise: east/west → zone → grid square → quarter. Play on a map of **Germany** or **Europe**,
-hot-seat on one device, solo, as a daily challenge, or **online** with friends via a self-hosted
-WebSocket server. The UI is available in German and English. Run `npm install && npm run dev` to try it.
-
-## ⚖️ Hinweis
-
-Inoffizielles Fanprojekt, das die Spielmechanik eines Geografie-Brettspiels nachbaut. Es steht in
-keiner Verbindung zum Verlag oder zu den Autoren des Originals. Es enthält keine Karten, Texte,
-Lösungen, Grafiken oder Logos des Originals. Alle Namen und Marken gehören ihren jeweiligen Inhabern.
+This is an unofficial fan project that recreates the mechanics of a geography board game. It is not
+affiliated with the publisher or authors of the original, and contains none of its cards, texts,
+solutions, artwork or logos. All names and trademarks belong to their respective owners.

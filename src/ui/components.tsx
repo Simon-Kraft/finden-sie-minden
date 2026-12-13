@@ -1,7 +1,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import type { ColorConfig, PlayerState, Tip, TrackConfig } from "../engine";
 import { backToFront } from "../engine";
-import type { Theme } from "../themes";
 import { TITLE, useI18n, type Lang, type TKey } from "./i18n";
 
 // ---------------- keyboard ----------------
@@ -43,12 +42,10 @@ export function Header(props: {
   round?: number;
   progress?: number; // 0..1
   progressLabel?: string;
-  theme: Theme;
   sound: boolean;
   lang: Lang;
   onMenu?: () => void;
   onToggleSound: () => void;
-  onToggleTheme: () => void;
   onToggleLang: () => void;
   /** map-only toggles: only passed on screens that show a map */
   onToggleGrid?: () => void;
@@ -88,9 +85,6 @@ export function Header(props: {
         )}
         <button className="btn ghost" onClick={props.onToggleLang} title={t("header.langTitle")} aria-label={t("header.langTitle")}>
           {props.lang === "de" ? "DE" : "EN"}
-        </button>
-        <button className="btn ghost" onClick={props.onToggleTheme} title={t("header.themeTitle")}>
-          ◐<span className="btn-text"> {props.theme.id === "farflung" ? "RETRO" : "ATLAS"}</span>
         </button>
         <button className="btn ghost" onClick={props.onToggleSound} aria-pressed={props.sound} title={t("header.soundTitle")}>
           ♪<span className="btn-text"> {props.sound ? t("header.soundOn") : t("header.soundOff")}</span>

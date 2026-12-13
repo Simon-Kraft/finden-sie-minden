@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Action, GameSetup, GameState, GridConfig } from "../engine";
 import { buildGrid, createEngine, EngineError, todayString } from "../engine";
 import { makeContext, regionOf, regions, type RegionId } from "../config";
-import { applyTheme, getTheme, THEMES } from "../themes";
+import { applyTheme, THEME } from "../themes";
 import { Header, useKeys } from "./components";
 import { I18nProvider, TITLE, translate } from "./i18n";
 import { addSoloRecord, loadGame, loadGridOverride, loadSettings, saveGame, saveSettings, type SavedGame, type Settings } from "./storage";
@@ -68,7 +68,7 @@ export function App() {
   const soloRecorded = useRef(new Map<string, NonNullable<SavedGame["soloRecord"]>>());
   const [error, setError] = useState<string | null>(null);
 
-  const theme = getTheme(settings.theme);
+  const theme = THEME;
   useEffect(() => applyTheme(theme), [theme]);
   useEffect(() => setSoundEnabled(settings.sound), [settings.sound]);
   useEffect(() => saveSettings(settings), [settings]);
@@ -156,12 +156,6 @@ export function App() {
     else setScreen(t);
   };
 
-  const toggleTheme = () => {
-    const ids = Object.keys(THEMES);
-    const next = ids[(ids.indexOf(theme.id) + 1) % ids.length];
-    setSettings((s) => ({ ...s, theme: next }));
-  };
-
   // the optional state-border layer only exists on the Germany map
   const mapHasStates = regionMap(screen === "online" ? onlineHeader?.region ?? region : region).hasStates;
 
@@ -174,7 +168,6 @@ export function App() {
     <I18nProvider lang={settings.lang}>
     <div className="app">
       <Header
-        theme={theme}
         sound={settings.sound}
         lang={settings.lang}
         round={inGame ? state.round : screen === "online" ? onlineHeader?.round : undefined}
@@ -184,7 +177,6 @@ export function App() {
         }
         onMenu={screen !== "menu" && screen !== "region" ? () => setScreen("menu") : undefined}
         onToggleSound={() => setSettings((s) => ({ ...s, sound: !s.sound }))}
-        onToggleTheme={toggleTheme}
         onToggleLang={() => setSettings((s) => ({ ...s, lang: s.lang === "de" ? "en" : "de" }))}
         onToggleGrid={hasMap ? () => setDebugGrid((d) => !d) : undefined}
         gridOn={debugGrid}

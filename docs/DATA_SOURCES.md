@@ -1,91 +1,88 @@
-# Datenquellen und Lizenzen
+# Data sources and licences
 
-Alle Inhalte sind selbst erstellt oder frei lizenziert. Es werden **keine** Texte, Lösungslisten,
-Spielplan-Scans, Grafiken oder Logos des Original-Brettspiels verwendet. Der Look des Themes `farflung`
-ist vom Stil von farflung.game inspiriert, aber ohne deren Code, Assets, Namen oder Logos umgesetzt.
+All content is either created for this project or freely licensed. **No** texts, solution lists,
+board scans, artwork or logos of the board game are used. The visual style is inspired by
+farflung.game but implemented from scratch, without their code, assets, names or logos.
 
-## Karte: Natural Earth (gemeinfrei)
+## Map: Natural Earth (public domain)
 
-- Quelle: <https://www.naturalearthdata.com/>, Dateien aus dem Repository
-  <https://github.com/nvkelso/natural-earth-vector> (GeoJSON, Maßstab 1:10 Mio.)
-- Lizenz: **Public Domain** („Natural Earth is in the public domain“). Eine Namensnennung ist nicht
-  vorgeschrieben, wird hier aber gerne gegeben: *Made with Natural Earth.*
-- Verwendete Ebenen:
-  - `ne_10m_admin_0_countries` → Staaten (`countries`) und deren Umriss (`land`, mit mapshaper aufgelöst)
-  - `ne_10m_admin_1_states_provinces` → deutsche Bundesländer (`states`, optional einblendbar)
-  - `ne_10m_rivers_lake_centerlines` + `ne_10m_rivers_europe` → Flüsse (`rivers`)
-  - `ne_10m_lakes` + `ne_10m_lakes_europe` → Seen (`lakes`)
-- Verarbeitung: `npm run build:map` (Skript `scripts/build-map.mjs`, alle Karten oder einzeln mit
-  `npm run build:map -- europe`): Download nach `.cache/` (nicht im Repo), Zuschnitt, Vereinfachung mit
-  [mapshaper](https://github.com/mbloch/mapshaper) (MPL-2.0, nur als Build-Werkzeug), Ausgabe als
-  TopoJSON. Der Zuschnitt ist jeweils deutlich größer als der verschiebbare Bereich, damit nie eine
-  Schnittkante sichtbar ist:
-  - **Deutschland** `src/data/map/germany.topo.json` (ca. 330 KB): 14°W–36°E / 34–67°N,
-    verschiebbar 12°W–34°E / 36–65°N, Vereinfachung 8 % (gewichtet), mit Bundesländern.
-  - **Europa** `src/data/map/europe.topo.json` (ca. 830 KB): 50°W–80°E / 22–80°N, verschiebbar
-    46°W–76°E / 25–78,5°N, Vereinfachung mit fester Toleranz (900 m), Inseln unter 8 km² und Seen
-    unter 40 km² entfallen, nur größere Flüsse. Hervorgehoben (Farbe „Land“) werden die Staaten mit
-    `CONTINENT = Europe` sowie Zypern.
-  - Beide Dateien werden erst geladen, wenn die jeweilige Karte gebraucht wird (eigene Chunks).
-  Ortsnamen aus den Attributen werden verworfen und nie dargestellt.
+- Source: <https://www.naturalearthdata.com/>, files from
+  <https://github.com/nvkelso/natural-earth-vector> (GeoJSON, scale 1:10m)
+- Licence: **public domain** ("Natural Earth is in the public domain"). Attribution is not required
+  but gladly given: *Made with Natural Earth.*
+- Layers used:
+  - `ne_10m_admin_0_countries` → countries (`countries`) and their outline (`land`, dissolved with mapshaper)
+  - `ne_10m_admin_1_states_provinces` → German states (`states`, optional layer)
+  - `ne_10m_rivers_lake_centerlines` + `ne_10m_rivers_europe` → rivers (`rivers`)
+  - `ne_10m_lakes` + `ne_10m_lakes_europe` → lakes (`lakes`)
+- Processing: `npm run build:map` (`scripts/build-map.mjs`; all maps, or one with
+  `npm run build:map -- europe`) downloads to `.cache/` (not in the repository), clips, simplifies with
+  [mapshaper](https://github.com/mbloch/mapshaper) (MPL-2.0, build tool only) and writes TopoJSON. The
+  clip area is always clearly larger than the pannable area so no cut edge is ever visible:
+  - **Germany** `src/data/map/germany.topo.json` (about 330 KB): 14°W–36°E / 34–67°N, pannable
+    12°W–34°E / 36–65°N, 8 % weighted simplification, including German states.
+  - **Europe** `src/data/map/europe.topo.json` (about 830 KB): 50°W–80°E / 22–80°N, pannable
+    46°W–76°E / 25–78.5°N, fixed tolerance simplification (900 m); islands under 8 km² and lakes under
+    40 km² are dropped, only larger rivers are kept. Countries with `CONTINENT = Europe` and Cyprus are
+    highlighted (colour "land").
+  - Both files are only loaded when the map is needed (separate chunks).
+  Place names in the attributes are discarded and never displayed.
 
-## Orte: eigene Auswahl, Koordinaten von Wikidata (CC0)
+## Places: own selection, coordinates from Wikidata (CC0)
 
-- `src/data/places.json` (Deutschland, 330 Einträge) und `src/data/places-europe.json` (Europa,
-  340 Einträge) enthalten eine **eigene** Auswahl von Städten, Orten, Naturräumen, Gewässern
-  und Sehenswürdigkeiten. Namen und Hinweise sind allgemein bekannte geografische Fakten oder eigene
-  Formulierungen.
-- Koordinaten: **Wikidata**, Eigenschaft P625 (Koordinaten), Lizenz **CC0 1.0** (gemeinfrei).
-  Jeder Eintrag mit Wikidata-Abgleich trägt die Objekt-ID im Feld `wikidata` (z. B. `Q3846` für
-  Minden), damit die Herkunft nachvollziehbar ist.
-- Abgleich: `node scripts/wikidata-sync.mjs` (nur Bericht) bzw. `--write` (Koordinaten übernehmen),
-  für Europa mit `--region europe`.
-  Das Skript fragt den öffentlichen SPARQL-Endpunkt (query.wikidata.org) in wenigen gebündelten
-  Abfragen mit einem generischen User-Agent ab. Antworten werden in `.cache/wikidata/` zwischengespeichert.
-  Zuordnung: Unter den Objekten mit passendem deutschem Namen gewinnt das nächstgelegene im Umkreis
-  von 30 km. Ein exakter Name hat dabei Vorrang vor einem Alias, sonst würden z. B. Bahnhöfe gewinnen.
-- **Von Hand gepflegt** werden Einträge mit mehreren Lösungen (`solutions` mit mehr als einem Punkt,
-  jeweils mit `note`): grenznahe Städte (z. B. Hamburg am 10. Längengrad, Mainz am 50. Breitengrad)
-  und große bzw. langgestreckte Gebiete (Lüneburger Heide, Teutoburger Wald, Schlei). Die
-  Referenzpunkte dort sind eigene Festlegungen. Das Sync-Skript lässt Einträge mit `note` unverändert.
-- Ohne Wikidata-Treffer und daher von Hand eingetragen: Aalen, Deutsches Eck.
-- **Europa:** Alle Einträge tragen eine Wikidata-ID. Von Hand gepflegt (zwei Lösungen mit `note`) sind
-  Städte, die eine Rasterlinie schneiden (Hamburg 10°E, Krakau 20°E, Wien 48,25°N, Helsinki 25°E,
-  Göteborg 57,75°N, Kiew 50,5°N), der Ätna (Gipfel knapp westlich 15°E) und große Inseln, die eine
-  Linie schneiden (Sizilien, Sardinien, Korsika, Kreta), außerdem Comer See und Lago Maggiore (beide
-  auf der Zonengrenze 46°N). Die IDs von Sardinien, Korsika, Kreta, Zypern,
-  Olymp, Santiago de Compostela, Trasimenischer See, Sognefjord, Atomium, Stift Melk, Hannover,
-  Karlsbad und Müritz wurden von Hand zugeordnet. Für das Atomium und den Sognefjord (Punkt im inneren Fjord statt an der Mündung) sind
-  die Koordinaten eigene Festlegungen.
-- Englische Namen (`name_en`) gibt es in Europa für alle Orte mit gebräuchlichem englischem Namen
-  (z. B. München → Munich), in Deutschland nur für beschreibende Kartennamen.
-- Wikidata liefert für Städte in der Regel einen Punkt im Zentrum, für Seen und Inseln einen Punkt in
-  der Mitte, für Berge den Gipfel. Das passt zur Regel „überwiegender Teil des Stadtkerns bzw.
-  definierter Referenzpunkt“.
+- `src/data/places.json` (Germany, 330 entries) and `src/data/places-europe.json` (Europe, 340
+  entries) contain an **own** selection of cities, towns, landscapes, bodies of water and landmarks.
+  Names and hints are common geographic facts or our own wording.
+- Coordinates: **Wikidata**, property P625 (coordinate location), licence **CC0 1.0**. Every entry
+  matched against Wikidata stores the item ID in `wikidata` (e.g. `Q3846` for Minden), so its origin
+  can be traced.
+- Sync: `node scripts/wikidata-sync.mjs` (report only) or `--write` (apply coordinates), with
+  `--region europe` for Europe. The script queries the public SPARQL endpoint (query.wikidata.org) in a
+  few batched requests with a generic user agent and caches responses in `.cache/wikidata/`.
+  Matching: among items with a matching German label, the closest one within 30 km wins; an exact
+  label beats an alias (otherwise railway stations would win).
+- **Maintained by hand** are entries with several solutions (`solutions` with more than one point,
+  each with a `note`): towns near a grid line (e.g. Hamburg on the 10th meridian, Mainz on 50°N) and
+  large or elongated areas (Lüneburg Heath, Teutoburg Forest, Schlei). Their reference points are our
+  own choice. The sync script leaves entries with a `note` untouched.
+- Entered by hand because Wikidata had no match: Aalen, Deutsches Eck.
+- **Europe:** every entry has a Wikidata ID. Maintained by hand (two solutions with `note`) are towns
+  crossing a grid line (Hamburg 10°E, Kraków 20°E, Vienna 48.25°N, Helsinki 25°E, Gothenburg 57.75°N,
+  Kyiv 50.5°N), Mount Etna (summit just west of 15°E), large islands crossing a line (Sicily, Sardinia,
+  Corsica, Crete), and Lake Como and Lake Maggiore (both on the 46°N zone boundary). The IDs of
+  Sardinia, Corsica, Crete, Cyprus, Mount Olympus, Santiago de Compostela, Lake Trasimeno, Sognefjord,
+  Atomium, Melk Abbey, Hanover, Karlovy Vary and Müritz were assigned by hand. For the Atomium and the
+  Sognefjord (a point in the inner fjord rather than at the mouth) the coordinates are our own choice.
+- English names (`name_en`) exist in Europe for every place with a common English name
+  (e.g. München → Munich), in Germany only for descriptive map names.
+- For towns Wikidata usually gives a point in the centre, for lakes and islands a central point, for
+  mountains the summit. This matches the rule "larger part of the town centre or a defined reference
+  point".
 
-## Schriften (SIL Open Font License 1.1)
+## Fonts (SIL Open Font License 1.1)
 
-- **VT323** von Peter Hull: Pixel-Monospace für Labels, Zahlen und Buttons
-- **Newsreader** von Production Type: Serifenschrift für Aufgabentexte
-- Lokal eingebunden über die npm-Pakete `@fontsource/vt323` und `@fontsource/newsreader`, also kein
-  Netzwerkzugriff zur Laufzeit.
+- **VT323** by Peter Hull: pixel monospace for labels, numbers and buttons
+- **Newsreader** by Production Type: serif for card texts
+- Bundled locally via the npm packages `@fontsource/vt323` and `@fontsource/newsreader`, so there is
+  no network access at runtime.
 
 ## Software
 
-- React (MIT), d3-geo / d3-zoom / d3-selection / d3-transition (ISC), topojson-client (ISC),
-  Vite (MIT), Vitest (MIT), TypeScript (Apache-2.0)
+React (MIT), d3-geo / d3-zoom / d3-selection / d3-transition (ISC), topojson-client (ISC), ws (MIT),
+Vite (MIT), Vitest (MIT), TypeScript (Apache-2.0).
 
-## Qualitätscheck
+## Data check
 
-`npm run check:data` (Deutschland) bzw. `npm run check:data -- europe` prüft die Ortsdatenbank:
+`npm run check:data` (Germany) or `npm run check:data -- europe` checks the place database:
 
-- mindestens 120 Einträge, eindeutige IDs und Namen, Mindestanzahl je Kategorie
-- jede Koordinate liegt im Raster (keine `clamped`-Zuordnung)
-- Polygon-Test „innerhalb der deutschen Landesfläche“ bzw. (Europa) „auf Land“ mit den
-  Natural-Earth-Daten (nur Warnung, weil Referenzpunkte in Seen, Buchten oder Meerengen liegen dürfen
-  und Küstenorte durch die vereinfachte Küstenlinie knapp im Meer landen können)
-- Kategorie → Kartenfarbe ist in jedem Regelsatz eindeutig
-- Hinweise auf grenznahe Orte (< 1,5 km vom Meridian oder einer Zonengrenze) ohne zweite Lösung
-- Hinweise auf fast identische Koordinaten verschiedener Karten
+- at least 120 entries, unique IDs and names, a minimum number per category
+- every coordinate lies inside the grid (no `clamped` assignment)
+- polygon test "inside Germany" or, for Europe, "on land", using the Natural Earth data (warning
+  only, because reference points may lie in lakes, bays or straits, and coastal towns can end up just
+  offshore due to the simplified coastline)
+- category → card colour is unique in every ruleset
+- hints for places near a boundary (< 1.5 km from the meridian or a zone boundary) without a second
+  solution
+- hints for nearly identical coordinates of different cards
 
-Die Fehler-Prüfungen laufen zusätzlich als Test (`src/data/places.test.ts`).
+The error checks also run as a test (`src/data/places.test.ts`).

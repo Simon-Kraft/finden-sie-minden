@@ -1,17 +1,11 @@
-import { classic } from "./classic";
-import { farflung } from "./farflung";
-import type { Theme } from "./types";
+import { retro } from "./retro";
 
 export type { Theme, MapStyle } from "./types";
 
-export const THEMES: Record<string, Theme> = { classic, farflung };
-export const DEFAULT_THEME = "farflung";
+/** the app has a single look; it is still passed around as data (map style, card colours) */
+export const THEME = retro;
 
-export function getTheme(id: string | undefined): Theme {
-  return THEMES[id ?? ""] ?? THEMES[DEFAULT_THEME];
-}
-
-export function applyTheme(theme: Theme) {
+export function applyTheme(theme = THEME) {
   const root = document.documentElement;
   for (const [k, v] of Object.entries(theme.vars)) root.style.setProperty(k, v);
   root.dataset.theme = theme.id;

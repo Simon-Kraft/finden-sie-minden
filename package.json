@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Privater Nachbau der Spielmechanik eines Geografie-Tippspiels (Titel: Finden Sie Minden?)",
+  "description": "Geography guessing game for the browser: Germany and Europe maps, hot-seat, solo and online play.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",

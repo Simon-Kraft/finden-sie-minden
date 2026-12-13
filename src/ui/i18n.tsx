@@ -15,7 +15,6 @@ const S = {
   "header.gridTitle": ["Raster-Overlay ein/aus (Taste G)", "Toggle grid overlay (key G)"],
   "header.states": ["BUNDESLÄNDER", "STATES"],
   "header.statesTitle": ["Grenzen der Bundesländer ein/aus", "Toggle German state borders"],
-  "header.themeTitle": ["Theme wechseln", "Switch theme"],
   "header.soundOn": ["AN", "ON"],
   "header.soundOff": ["AUS", "OFF"],
   "header.soundTitle": ["Ton an/aus", "Sound on/off"],
@@ -229,7 +228,7 @@ const S = {
   "setup.playerN": ["Spieler {n}", "Player {n}"],
 
   // menu
-  "menu.kicker": ["EIN GEOGRAFIE-TIPPSPIEL · PRIVATER NACHBAU", "A GEOGRAPHY GUESSING GAME · PRIVATE REMAKE"],
+  "menu.kicker": ["EIN GEOGRAFIE-TIPPSPIEL", "A GEOGRAPHY GUESSING GAME"],
   "menu.tagline": ["Wo liegt’s? Ost oder West, Nord, Mitte oder Süd, Planquadrat, Viertel. Jeder Stein ist eine Wette.", "Where is it? East or west, north, middle or south, square, quarter. Every stone is a bet."],
   "menu.resume": ["▶ FORTSETZEN", "▶ CONTINUE"],
   "menu.resumeSolo": ["Solo · Runde {n}", "Solo · round {n}"],

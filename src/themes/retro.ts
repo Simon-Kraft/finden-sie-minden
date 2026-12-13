@@ -1,9 +1,9 @@
 import type { Theme } from "./types";
 
-// "farflung": retro expedition-map look (style only – own implementation, no third-party assets).
-export const farflung: Theme = {
-  id: "farflung",
-  label: "Expedition (Retro)",
+// Retro expedition-map look: parchment, ink and a pixel display font.
+export const retro: Theme = {
+  id: "retro",
+  label: "Retro",
   vars: {
     "--bg": "#f4e9cd",
     "--panel": "#f8f0da",
