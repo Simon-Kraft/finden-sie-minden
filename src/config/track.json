@@ -1,0 +1,20 @@
+{
+  "$comment": "Siegpunktleiste. TODO/Annahme: Länge 40, Endzone ab Feld 34, Startfelder 1..N (Index = Startreihenfolge, 0 = vorne/Ältester). Positionen über 'length' hinaus zählen weiter (keine harte Grenze).",
+  "default": {
+    "length": 40,
+    "endZoneStart": 34,
+    "skipOccupied": true,
+    "startPositions": {
+      "1": [1],
+      "2": [2, 1],
+      "3": [3, 2, 1],
+      "4": [4, 3, 2, 1],
+      "5": [5, 4, 3, 2, 1],
+      "6": [6, 5, 4, 3, 2, 1]
+    }
+  },
+  "overrides": {
+    "classic-2007": {},
+    "edition-2018": {}
+  }
+}

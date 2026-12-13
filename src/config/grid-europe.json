@@ -1,0 +1,39 @@
+{
+  "$comment": "Raster für Europa (eigener Entwurf, gleicher Aufbau wie Deutschland: 3 Zonen, 2 Spalten westlich und 3 östlich des 10. Längengrads, 15/10/15 Planquadrate). Nord ab 55°N, Mitte 46–55°N, Süd darunter. Grenzen gehören immer zur nördlichen bzw. östlichen Seite.",
+  "meridian": 10,
+  "latNorth": 55,
+  "latSouth": 46,
+  "zones": [
+    {
+      "id": "N",
+      "label": "Nord",
+      "latMin": 55,
+      "latMax": 71.5,
+      "lonMin": -11,
+      "lonMax": 40,
+      "rows": 3,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    },
+    {
+      "id": "M",
+      "label": "Mitte",
+      "latMin": 46,
+      "latMax": 55,
+      "lonMin": -11,
+      "lonMax": 40,
+      "rows": 2,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    },
+    {
+      "id": "S",
+      "label": "Süd",
+      "latMin": 34.5,
+      "latMax": 46,
+      "lonMin": -11,
+      "lonMax": 40,
+      "rows": 3,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    }
+  ],
+  "cells": []
+}

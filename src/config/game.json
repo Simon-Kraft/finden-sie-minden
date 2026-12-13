@@ -1,0 +1,13 @@
+{
+  "$comment": "Allgemeine Spiel-Annahmen. TODO: bei Bedarf anpassen.",
+  "deck": {
+    "fraction": 0.5,
+    "minSize": 60,
+    "onEmpty": "reshuffle-discard"
+  },
+  "solo": {
+    "maxRounds": 60,
+    "dailyCount": 5
+  },
+  "challengeChipsPerPlayer": 1
+}

@@ -1,0 +1,12 @@
+# Render.com blueprint (New → Blueprint → this repository). Free plan: sleeps when idle.
+services:
+  - type: web
+    name: finden-sie-minden
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build:all
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

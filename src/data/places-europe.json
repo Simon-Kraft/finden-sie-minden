@@ -1,0 +1,4407 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.5233,
+        "lon": 13.4138
+      }
+    ],
+    "wikidata": "Q31910788"
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.5503,
+        "lon": 9.9922,
+        "note": "Rathaus (westlich 10°E)",
+        "note_en": "City hall (west of 10°E)"
+      },
+      {
+        "lat": 53.553,
+        "lon": 10.0067,
+        "note": "Hauptbahnhof/St. Georg (östlich 10°E)",
+        "note_en": "Central station/St. Georg (east of 10°E)"
+      }
+    ],
+    "wikidata": "Q1055"
+  },
+  {
+    "id": "muenchen",
+    "name": "München",
+    "name_en": "Munich",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.1375,
+        "lon": 11.575
+      }
+    ],
+    "wikidata": "Q1726"
+  },
+  {
+    "id": "koeln",
+    "name": "Köln",
+    "name_en": "Cologne",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.9422,
+        "lon": 6.9578
+      }
+    ],
+    "wikidata": "Q365"
+  },
+  {
+    "id": "frankfurt-am-main",
+    "name": "Frankfurt am Main",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.1106,
+        "lon": 8.6822
+      }
+    ],
+    "wikidata": "Q1794"
+  },
+  {
+    "id": "wien",
+    "name": "Wien",
+    "name_en": "Vienna",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.2083,
+        "lon": 16.3725,
+        "note": "Innere Stadt (südlich 48,25°N)",
+        "note_en": "Inner city (south of 48.25°N)"
+      },
+      {
+        "lat": 48.2706,
+        "lon": 16.4083,
+        "note": "Floridsdorf (nördlich 48,25°N)",
+        "note_en": "Floridsdorf (north of 48.25°N)"
+      }
+    ],
+    "wikidata": "Q1741"
+  },
+  {
+    "id": "zuerich",
+    "name": "Zürich",
+    "name_en": "Zurich",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 47.3744,
+        "lon": 8.5411
+      }
+    ],
+    "wikidata": "Q72"
+  },
+  {
+    "id": "genf",
+    "name": "Genf",
+    "name_en": "Geneva",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 46.2,
+        "lon": 6.15
+      }
+    ],
+    "wikidata": "Q71"
+  },
+  {
+    "id": "bern",
+    "name": "Bern",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 46.948,
+        "lon": 7.4474
+      }
+    ],
+    "wikidata": "Q70"
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.8567,
+        "lon": 2.3522
+      }
+    ],
+    "wikidata": "Q90"
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 43.2967,
+        "lon": 5.3764
+      }
+    ],
+    "wikidata": "Q23482"
+  },
+  {
+    "id": "lyon",
+    "name": "Lyon",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 45.7675,
+        "lon": 4.835
+      }
+    ],
+    "wikidata": "Q456"
+  },
+  {
+    "id": "toulouse",
+    "name": "Toulouse",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 43.6044,
+        "lon": 1.4433
+      }
+    ],
+    "wikidata": "Q7880"
+  },
+  {
+    "id": "bordeaux",
+    "name": "Bordeaux",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 44.8378,
+        "lon": -0.5794
+      }
+    ],
+    "wikidata": "Q1479"
+  },
+  {
+    "id": "nizza",
+    "name": "Nizza",
+    "name_en": "Nice",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 43.7019,
+        "lon": 7.2683
+      }
+    ],
+    "wikidata": "Q33959"
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.5072,
+        "lon": -0.1275
+      }
+    ],
+    "wikidata": "Q84"
+  },
+  {
+    "id": "birmingham",
+    "name": "Birmingham",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.4805,
+        "lon": -1.8982
+      }
+    ],
+    "wikidata": "Q20986424"
+  },
+  {
+    "id": "manchester",
+    "name": "Manchester",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.4794,
+        "lon": -2.2453
+      }
+    ],
+    "wikidata": "Q18125"
+  },
+  {
+    "id": "glasgow",
+    "name": "Glasgow",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 55.8611,
+        "lon": -4.25
+      }
+    ],
+    "wikidata": "Q4093"
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 55.9533,
+        "lon": -3.1892
+      }
+    ],
+    "wikidata": "Q23436"
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.3497,
+        "lon": -6.2603
+      }
+    ],
+    "wikidata": "Q1761"
+  },
+  {
+    "id": "bruessel",
+    "name": "Brüssel",
+    "name_en": "Brussels",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.8467,
+        "lon": 4.3525
+      }
+    ],
+    "wikidata": "Q111901161"
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.3667,
+        "lon": 4.8833
+      }
+    ],
+    "wikidata": "Q727"
+  },
+  {
+    "id": "rotterdam",
+    "name": "Rotterdam",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.92,
+        "lon": 4.48
+      }
+    ],
+    "wikidata": "Q34370"
+  },
+  {
+    "id": "antwerpen",
+    "name": "Antwerpen",
+    "name_en": "Antwerp",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.2206,
+        "lon": 4.4003
+      }
+    ],
+    "wikidata": "Q31467408"
+  },
+  {
+    "id": "luxemburg",
+    "name": "Luxemburg",
+    "name_en": "Luxembourg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.6114,
+        "lon": 6.13
+      }
+    ],
+    "wikidata": "Q1842"
+  },
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 40.4169,
+        "lon": -3.7033
+      }
+    ],
+    "wikidata": "Q2807"
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.3825,
+        "lon": 2.1769
+      }
+    ],
+    "wikidata": "Q1492"
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 39.47,
+        "lon": -0.3764
+      }
+    ],
+    "wikidata": "Q8818"
+  },
+  {
+    "id": "sevilla",
+    "name": "Sevilla",
+    "name_en": "Seville",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 37.3862,
+        "lon": -5.9925
+      }
+    ],
+    "wikidata": "Q55893348"
+  },
+  {
+    "id": "lissabon",
+    "name": "Lissabon",
+    "name_en": "Lisbon",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 38.708,
+        "lon": -9.139
+      }
+    ],
+    "wikidata": "Q597"
+  },
+  {
+    "id": "porto",
+    "name": "Porto",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.15,
+        "lon": -8.6108
+      }
+    ],
+    "wikidata": "Q36433"
+  },
+  {
+    "id": "rom",
+    "name": "Rom",
+    "name_en": "Rome",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.8931,
+        "lon": 12.4828
+      }
+    ],
+    "wikidata": "Q220"
+  },
+  {
+    "id": "mailand",
+    "name": "Mailand",
+    "name_en": "Milan",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 45.4669,
+        "lon": 9.19
+      }
+    ],
+    "wikidata": "Q490"
+  },
+  {
+    "id": "neapel",
+    "name": "Neapel",
+    "name_en": "Naples",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 40.8358,
+        "lon": 14.2486
+      }
+    ],
+    "wikidata": "Q2634"
+  },
+  {
+    "id": "turin",
+    "name": "Turin",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 45.0792,
+        "lon": 7.6761
+      }
+    ],
+    "wikidata": "Q495"
+  },
+  {
+    "id": "venedig",
+    "name": "Venedig",
+    "name_en": "Venice",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 45.4397,
+        "lon": 12.3319
+      }
+    ],
+    "wikidata": "Q641"
+  },
+  {
+    "id": "florenz",
+    "name": "Florenz",
+    "name_en": "Florence",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 43.7714,
+        "lon": 11.2542
+      }
+    ],
+    "wikidata": "Q2044"
+  },
+  {
+    "id": "palermo",
+    "name": "Palermo",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 38.1157,
+        "lon": 13.3613
+      }
+    ],
+    "wikidata": "Q2656"
+  },
+  {
+    "id": "kopenhagen",
+    "name": "Kopenhagen",
+    "name_en": "Copenhagen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 55.6761,
+        "lon": 12.5689
+      }
+    ],
+    "wikidata": "Q1748"
+  },
+  {
+    "id": "oslo",
+    "name": "Oslo",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 59.9127,
+        "lon": 10.7461
+      }
+    ],
+    "wikidata": "Q49755148"
+  },
+  {
+    "id": "stockholm",
+    "name": "Stockholm",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 59.3294,
+        "lon": 18.0686
+      }
+    ],
+    "wikidata": "Q1754"
+  },
+  {
+    "id": "helsinki",
+    "name": "Helsinki",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 60.1708,
+        "lon": 24.9375,
+        "note": "Zentrum (westlich 25°E)",
+        "note_en": "City centre (west of 25°E)"
+      },
+      {
+        "lat": 60.2097,
+        "lon": 25.1436,
+        "note": "Vuosaari (östlich 25°E)",
+        "note_en": "Vuosaari (east of 25°E)"
+      }
+    ],
+    "wikidata": "Q1757"
+  },
+  {
+    "id": "goeteborg",
+    "name": "Göteborg",
+    "name_en": "Gothenburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 57.7075,
+        "lon": 11.9675,
+        "note": "Zentrum (südlich 57,75°N)",
+        "note_en": "City centre (south of 57.75°N)"
+      },
+      {
+        "lat": 57.797,
+        "lon": 12.049,
+        "note": "Angered (nördlich 57,75°N)",
+        "note_en": "Angered (north of 57.75°N)"
+      }
+    ],
+    "wikidata": "Q25287"
+  },
+  {
+    "id": "tallinn",
+    "name": "Tallinn",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 59.4372,
+        "lon": 24.745
+      }
+    ],
+    "wikidata": "Q1770"
+  },
+  {
+    "id": "riga",
+    "name": "Riga",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 56.9475,
+        "lon": 24.1069
+      }
+    ],
+    "wikidata": "Q1773"
+  },
+  {
+    "id": "vilnius",
+    "name": "Vilnius",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 54.6872,
+        "lon": 25.28
+      }
+    ],
+    "wikidata": "Q216"
+  },
+  {
+    "id": "warschau",
+    "name": "Warschau",
+    "name_en": "Warsaw",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.23,
+        "lon": 21.0111
+      }
+    ],
+    "wikidata": "Q270"
+  },
+  {
+    "id": "prag",
+    "name": "Prag",
+    "name_en": "Prague",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.0875,
+        "lon": 14.4214
+      }
+    ],
+    "wikidata": "Q1085"
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 47.4983,
+        "lon": 19.0408
+      }
+    ],
+    "wikidata": "Q1781"
+  },
+  {
+    "id": "bratislava",
+    "name": "Bratislava",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.1482,
+        "lon": 17.1067
+      }
+    ],
+    "wikidata": "Q1780"
+  },
+  {
+    "id": "ljubljana",
+    "name": "Ljubljana",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 46.0514,
+        "lon": 14.5061
+      }
+    ],
+    "wikidata": "Q437"
+  },
+  {
+    "id": "zagreb",
+    "name": "Zagreb",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 45.8131,
+        "lon": 15.9772
+      }
+    ],
+    "wikidata": "Q1435"
+  },
+  {
+    "id": "belgrad",
+    "name": "Belgrad",
+    "name_en": "Belgrade",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 44.8178,
+        "lon": 20.4569
+      }
+    ],
+    "wikidata": "Q3711"
+  },
+  {
+    "id": "sarajevo",
+    "name": "Sarajevo",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 43.8564,
+        "lon": 18.4131
+      }
+    ],
+    "wikidata": "Q11194"
+  },
+  {
+    "id": "podgorica",
+    "name": "Podgorica",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 42.4414,
+        "lon": 19.2628
+      }
+    ],
+    "wikidata": "Q23564"
+  },
+  {
+    "id": "skopje",
+    "name": "Skopje",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.9961,
+        "lon": 21.4317
+      }
+    ],
+    "wikidata": "Q384"
+  },
+  {
+    "id": "tirana",
+    "name": "Tirana",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.3283,
+        "lon": 19.8181
+      }
+    ],
+    "wikidata": "Q19689"
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 42.6979,
+        "lon": 23.3217
+      }
+    ],
+    "wikidata": "Q472"
+  },
+  {
+    "id": "bukarest",
+    "name": "Bukarest",
+    "name_en": "Bucharest",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 44.4134,
+        "lon": 26.0978
+      }
+    ],
+    "wikidata": "Q19660"
+  },
+  {
+    "id": "chisinau",
+    "name": "Chișinău",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 47.0228,
+        "lon": 28.8353
+      }
+    ],
+    "wikidata": "Q21197"
+  },
+  {
+    "id": "athen",
+    "name": "Athen",
+    "name_en": "Athens",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 37.9842,
+        "lon": 23.7281
+      }
+    ],
+    "wikidata": "Q1524"
+  },
+  {
+    "id": "thessaloniki",
+    "name": "Thessaloniki",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 40.6403,
+        "lon": 22.9356
+      }
+    ],
+    "wikidata": "Q17151"
+  },
+  {
+    "id": "istanbul",
+    "name": "Istanbul",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 41.0122,
+        "lon": 28.9761
+      }
+    ],
+    "wikidata": "Q534799"
+  },
+  {
+    "id": "nikosia",
+    "name": "Nikosia",
+    "name_en": "Nicosia",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 35.1725,
+        "lon": 33.365
+      }
+    ],
+    "wikidata": "Q3856"
+  },
+  {
+    "id": "valletta",
+    "name": "Valletta",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 35.8978,
+        "lon": 14.5125
+      }
+    ],
+    "wikidata": "Q23800"
+  },
+  {
+    "id": "kiew",
+    "name": "Kiew",
+    "name_en": "Kyiv",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.45,
+        "lon": 30.5236,
+        "note": "Zentrum (südlich 50,5°N)",
+        "note_en": "City centre (south of 50.5°N)"
+      },
+      {
+        "lat": 50.515,
+        "lon": 30.498,
+        "note": "Obolon (nördlich 50,5°N)",
+        "note_en": "Obolon (north of 50.5°N)"
+      }
+    ],
+    "wikidata": "Q1899"
+  },
+  {
+    "id": "odessa",
+    "name": "Odessa",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 46.4842,
+        "lon": 30.7325
+      }
+    ],
+    "wikidata": "Q1874"
+  },
+  {
+    "id": "charkiw",
+    "name": "Charkiw",
+    "name_en": "Kharkiv",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.9925,
+        "lon": 36.2311
+      }
+    ],
+    "wikidata": "Q42308"
+  },
+  {
+    "id": "minsk",
+    "name": "Minsk",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.9022,
+        "lon": 27.5618
+      }
+    ],
+    "wikidata": "Q2280"
+  },
+  {
+    "id": "moskau",
+    "name": "Moskau",
+    "name_en": "Moscow",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 55.7506,
+        "lon": 37.6175
+      }
+    ],
+    "wikidata": "Q649"
+  },
+  {
+    "id": "sankt-petersburg",
+    "name": "Sankt Petersburg",
+    "name_en": "Saint Petersburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 59.95,
+        "lon": 30.3167
+      }
+    ],
+    "wikidata": "Q656"
+  },
+  {
+    "id": "danzig",
+    "name": "Danzig",
+    "name_en": "Gdańsk",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 54.3483,
+        "lon": 18.654
+      }
+    ],
+    "wikidata": "Q1792"
+  },
+  {
+    "id": "krakau",
+    "name": "Krakau",
+    "name_en": "Kraków",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.0614,
+        "lon": 19.9372,
+        "note": "Altstadt (westlich 20°E)",
+        "note_en": "Old town (west of 20°E)"
+      },
+      {
+        "lat": 50.0717,
+        "lon": 20.0378,
+        "note": "Nowa Huta (östlich 20°E)",
+        "note_en": "Nowa Huta (east of 20°E)"
+      }
+    ],
+    "wikidata": "Q31487"
+  },
+  {
+    "id": "salzburg",
+    "name": "Salzburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.8,
+        "lon": 13.045
+      }
+    ],
+    "wikidata": "Q34713"
+  },
+  {
+    "id": "innsbruck",
+    "name": "Innsbruck",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.27,
+        "lon": 11.4
+      }
+    ],
+    "wikidata": "Q125821834"
+  },
+  {
+    "id": "graz",
+    "name": "Graz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.0708,
+        "lon": 15.4386
+      }
+    ],
+    "wikidata": "Q13298"
+  },
+  {
+    "id": "linz",
+    "name": "Linz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.3058,
+        "lon": 14.2864
+      }
+    ],
+    "wikidata": "Q41329"
+  },
+  {
+    "id": "hallstatt",
+    "name": "Hallstatt",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.5624,
+        "lon": 13.6485
+      }
+    ],
+    "wikidata": "Q21880215"
+  },
+  {
+    "id": "basel",
+    "name": "Basel",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.5581,
+        "lon": 7.5878
+      }
+    ],
+    "wikidata": "Q78"
+  },
+  {
+    "id": "lausanne",
+    "name": "Lausanne",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 46.516,
+        "lon": 6.6328
+      }
+    ],
+    "wikidata": "Q22374786"
+  },
+  {
+    "id": "luzern",
+    "name": "Luzern",
+    "name_en": "Lucerne",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.0523,
+        "lon": 8.3059
+      }
+    ],
+    "wikidata": "Q4191"
+  },
+  {
+    "id": "st-moritz",
+    "name": "St. Moritz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 46.4972,
+        "lon": 9.8378
+      }
+    ],
+    "wikidata": "Q68986"
+  },
+  {
+    "id": "vaduz",
+    "name": "Vaduz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.1406,
+        "lon": 9.5222
+      }
+    ],
+    "wikidata": "Q1844"
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.0493,
+        "lon": 13.7381
+      }
+    ],
+    "wikidata": "Q1731"
+  },
+  {
+    "id": "nuernberg",
+    "name": "Nürnberg",
+    "name_en": "Nuremberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.4539,
+        "lon": 11.0775
+      }
+    ],
+    "wikidata": "Q2090"
+  },
+  {
+    "id": "strassburg",
+    "name": "Straßburg",
+    "name_en": "Strasbourg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.5733,
+        "lon": 7.7522
+      }
+    ],
+    "wikidata": "Q6602"
+  },
+  {
+    "id": "lille",
+    "name": "Lille",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.6319,
+        "lon": 3.0575
+      }
+    ],
+    "wikidata": "Q648"
+  },
+  {
+    "id": "nantes",
+    "name": "Nantes",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.2172,
+        "lon": -1.5539
+      }
+    ],
+    "wikidata": "Q12191"
+  },
+  {
+    "id": "brest",
+    "name": "Brest",
+    "category": "place",
+    "hint": "Stadt in Frankreich",
+    "solutions": [
+      {
+        "lat": 48.3906,
+        "lon": -4.4861
+      }
+    ],
+    "wikidata": "Q12193"
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.1142,
+        "lon": -1.6808
+      }
+    ],
+    "wikidata": "Q647"
+  },
+  {
+    "id": "reims",
+    "name": "Reims",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.2653,
+        "lon": 4.0286
+      }
+    ],
+    "wikidata": "Q41876"
+  },
+  {
+    "id": "avignon",
+    "name": "Avignon",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.9486,
+        "lon": 4.8083
+      }
+    ],
+    "wikidata": "Q6397"
+  },
+  {
+    "id": "montpellier",
+    "name": "Montpellier",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.6109,
+        "lon": 3.8772
+      }
+    ],
+    "wikidata": "Q6441"
+  },
+  {
+    "id": "grenoble",
+    "name": "Grenoble",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.1869,
+        "lon": 5.7264
+      }
+    ],
+    "wikidata": "Q1289"
+  },
+  {
+    "id": "chamonix",
+    "name": "Chamonix",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.9222,
+        "lon": 6.8689
+      }
+    ],
+    "wikidata": "Q83236"
+  },
+  {
+    "id": "biarritz",
+    "name": "Biarritz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.4806,
+        "lon": -1.5572
+      }
+    ],
+    "wikidata": "Q132790"
+  },
+  {
+    "id": "cannes",
+    "name": "Cannes",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.5525,
+        "lon": 7.0214
+      }
+    ],
+    "wikidata": "Q39984"
+  },
+  {
+    "id": "ajaccio",
+    "name": "Ajaccio",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 41.9256,
+        "lon": 8.7364
+      }
+    ],
+    "wikidata": "Q40104"
+  },
+  {
+    "id": "calais",
+    "name": "Calais",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9475,
+        "lon": 1.8556
+      }
+    ],
+    "wikidata": "Q6454"
+  },
+  {
+    "id": "le-havre",
+    "name": "Le Havre",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.4942,
+        "lon": 0.1081
+      }
+    ],
+    "wikidata": "Q42810"
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.7311,
+        "lon": 7.42
+      }
+    ],
+    "wikidata": "Q235"
+  },
+  {
+    "id": "andorra-la-vella",
+    "name": "Andorra la Vella",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.5072,
+        "lon": 1.5222
+      }
+    ],
+    "wikidata": "Q1863"
+  },
+  {
+    "id": "san-marino",
+    "name": "San Marino",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.932,
+        "lon": 12.4484
+      }
+    ],
+    "wikidata": "Q1848"
+  },
+  {
+    "id": "cork",
+    "name": "Cork",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.9,
+        "lon": -8.4731
+      }
+    ],
+    "wikidata": "Q36647"
+  },
+  {
+    "id": "galway",
+    "name": "Galway",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.2719,
+        "lon": -9.0488
+      }
+    ],
+    "wikidata": "Q129610"
+  },
+  {
+    "id": "belfast",
+    "name": "Belfast",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.5967,
+        "lon": -5.93
+      }
+    ],
+    "wikidata": "Q10686"
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.4072,
+        "lon": -2.9917
+      }
+    ],
+    "wikidata": "Q24826"
+  },
+  {
+    "id": "cardiff",
+    "name": "Cardiff",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.4817,
+        "lon": -3.1792
+      }
+    ],
+    "wikidata": "Q10690"
+  },
+  {
+    "id": "oxford",
+    "name": "Oxford",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.7519,
+        "lon": -1.2578
+      }
+    ],
+    "wikidata": "Q34217"
+  },
+  {
+    "id": "cambridge",
+    "name": "Cambridge",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.2081,
+        "lon": 0.1225
+      }
+    ],
+    "wikidata": "Q350"
+  },
+  {
+    "id": "dover",
+    "name": "Dover",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.13,
+        "lon": 1.311
+      }
+    ],
+    "wikidata": "Q1971967"
+  },
+  {
+    "id": "plymouth",
+    "name": "Plymouth",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.3714,
+        "lon": -4.1422
+      }
+    ],
+    "wikidata": "Q43382"
+  },
+  {
+    "id": "aberdeen",
+    "name": "Aberdeen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 57.15,
+        "lon": -2.1
+      }
+    ],
+    "wikidata": "Q36405"
+  },
+  {
+    "id": "inverness",
+    "name": "Inverness",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 57.4839,
+        "lon": -4.2258
+      }
+    ],
+    "wikidata": "Q160493"
+  },
+  {
+    "id": "york",
+    "name": "York",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.95,
+        "lon": -1.0833
+      }
+    ],
+    "wikidata": "Q42462"
+  },
+  {
+    "id": "bruegge",
+    "name": "Brügge",
+    "name_en": "Bruges",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.2089,
+        "lon": 3.2242
+      }
+    ],
+    "wikidata": "Q12994"
+  },
+  {
+    "id": "gent",
+    "name": "Gent",
+    "name_en": "Ghent",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.0536,
+        "lon": 3.7253
+      }
+    ],
+    "wikidata": "Q1296"
+  },
+  {
+    "id": "maastricht",
+    "name": "Maastricht",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.8667,
+        "lon": 5.6833
+      }
+    ],
+    "wikidata": "Q1309"
+  },
+  {
+    "id": "den-haag",
+    "name": "Den Haag",
+    "name_en": "The Hague",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.08,
+        "lon": 4.31
+      }
+    ],
+    "wikidata": "Q36600"
+  },
+  {
+    "id": "groningen",
+    "name": "Groningen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.2189,
+        "lon": 6.5675
+      }
+    ],
+    "wikidata": "Q749"
+  },
+  {
+    "id": "bilbao",
+    "name": "Bilbao",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.2631,
+        "lon": -2.935
+      }
+    ],
+    "wikidata": "Q8692"
+  },
+  {
+    "id": "san-sebastian",
+    "name": "San Sebastián",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.32,
+        "lon": -1.98
+      }
+    ],
+    "wikidata": "Q10313"
+  },
+  {
+    "id": "saragossa",
+    "name": "Saragossa",
+    "name_en": "Zaragoza",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 41.65,
+        "lon": -0.8833
+      }
+    ],
+    "wikidata": "Q10305"
+  },
+  {
+    "id": "salamanca",
+    "name": "Salamanca",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 40.965,
+        "lon": -5.6642
+      }
+    ],
+    "wikidata": "Q15695"
+  },
+  {
+    "id": "cordoba",
+    "name": "Córdoba",
+    "category": "place",
+    "hint": "Stadt in Spanien",
+    "solutions": [
+      {
+        "lat": 37.89,
+        "lon": -4.78
+      }
+    ],
+    "wikidata": "Q5818"
+  },
+  {
+    "id": "malaga",
+    "name": "Málaga",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 36.7167,
+        "lon": -4.4167
+      }
+    ],
+    "wikidata": "Q28452108"
+  },
+  {
+    "id": "santiago-de-compostela",
+    "name": "Santiago de Compostela",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.8833,
+        "lon": -8.5333
+      }
+    ],
+    "wikidata": "Q14314"
+  },
+  {
+    "id": "gibraltar",
+    "name": "Gibraltar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 36.14,
+        "lon": -5.35
+      }
+    ],
+    "wikidata": "Q1410"
+  },
+  {
+    "id": "palma",
+    "name": "Palma",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 39.5667,
+        "lon": 2.6497
+      }
+    ],
+    "wikidata": "Q8826"
+  },
+  {
+    "id": "toledo",
+    "name": "Toledo",
+    "category": "place",
+    "hint": "Stadt in Spanien",
+    "solutions": [
+      {
+        "lat": 39.8565,
+        "lon": -4.025
+      }
+    ],
+    "wikidata": "Q31844059"
+  },
+  {
+    "id": "coimbra",
+    "name": "Coimbra",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 40.2111,
+        "lon": -8.4289
+      }
+    ],
+    "wikidata": "Q45412"
+  },
+  {
+    "id": "faro",
+    "name": "Faro",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 37.0161,
+        "lon": -7.935
+      }
+    ],
+    "wikidata": "Q159457"
+  },
+  {
+    "id": "bologna",
+    "name": "Bologna",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 44.4939,
+        "lon": 11.3428
+      }
+    ],
+    "wikidata": "Q1891"
+  },
+  {
+    "id": "genua",
+    "name": "Genua",
+    "name_en": "Genoa",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 44.4072,
+        "lon": 8.9339
+      }
+    ],
+    "wikidata": "Q1449"
+  },
+  {
+    "id": "verona",
+    "name": "Verona",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.4386,
+        "lon": 10.9928
+      }
+    ],
+    "wikidata": "Q2028"
+  },
+  {
+    "id": "bari",
+    "name": "Bari",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 41.1253,
+        "lon": 16.8667
+      }
+    ],
+    "wikidata": "Q3519"
+  },
+  {
+    "id": "siena",
+    "name": "Siena",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.3182,
+        "lon": 11.3306
+      }
+    ],
+    "wikidata": "Q49280771"
+  },
+  {
+    "id": "triest",
+    "name": "Triest",
+    "name_en": "Trieste",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.6503,
+        "lon": 13.7703
+      }
+    ],
+    "wikidata": "Q546"
+  },
+  {
+    "id": "bozen",
+    "name": "Bozen",
+    "name_en": "Bolzano",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 46.4981,
+        "lon": 11.3548
+      }
+    ],
+    "wikidata": "Q6526"
+  },
+  {
+    "id": "catania",
+    "name": "Catania",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 37.5027,
+        "lon": 15.0873
+      }
+    ],
+    "wikidata": "Q1903"
+  },
+  {
+    "id": "cagliari",
+    "name": "Cagliari",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 39.2167,
+        "lon": 9.1167
+      }
+    ],
+    "wikidata": "Q1897"
+  },
+  {
+    "id": "matera",
+    "name": "Matera",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 40.6667,
+        "lon": 16.6
+      }
+    ],
+    "wikidata": "Q13616"
+  },
+  {
+    "id": "stettin",
+    "name": "Stettin",
+    "name_en": "Szczecin",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.4247,
+        "lon": 14.5553
+      }
+    ],
+    "wikidata": "Q393"
+  },
+  {
+    "id": "breslau",
+    "name": "Breslau",
+    "name_en": "Wrocław",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.11,
+        "lon": 17.0325
+      }
+    ],
+    "wikidata": "Q1799"
+  },
+  {
+    "id": "posen",
+    "name": "Posen",
+    "name_en": "Poznań",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.4083,
+        "lon": 16.9336
+      }
+    ],
+    "wikidata": "Q268"
+  },
+  {
+    "id": "kaliningrad",
+    "name": "Kaliningrad",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.7167,
+        "lon": 20.5
+      }
+    ],
+    "wikidata": "Q1829"
+  },
+  {
+    "id": "kaunas",
+    "name": "Kaunas",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.9,
+        "lon": 23.9333
+      }
+    ],
+    "wikidata": "Q4115712"
+  },
+  {
+    "id": "tartu",
+    "name": "Tartu",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 58.38,
+        "lon": 26.7225
+      }
+    ],
+    "wikidata": "Q13972"
+  },
+  {
+    "id": "turku",
+    "name": "Turku",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 60.4517,
+        "lon": 22.2669
+      }
+    ],
+    "wikidata": "Q38511"
+  },
+  {
+    "id": "tampere",
+    "name": "Tampere",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 61.4981,
+        "lon": 23.76
+      }
+    ],
+    "wikidata": "Q40840"
+  },
+  {
+    "id": "oulu",
+    "name": "Oulu",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 65.0144,
+        "lon": 25.4671
+      }
+    ],
+    "wikidata": "Q1191412"
+  },
+  {
+    "id": "rovaniemi",
+    "name": "Rovaniemi",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 66.5028,
+        "lon": 25.7285
+      }
+    ],
+    "wikidata": "Q103717"
+  },
+  {
+    "id": "tromsoe",
+    "name": "Tromsø",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 69.6517,
+        "lon": 18.9556
+      }
+    ],
+    "wikidata": "Q42328401"
+  },
+  {
+    "id": "trondheim",
+    "name": "Trondheim",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 63.44,
+        "lon": 10.4
+      }
+    ],
+    "wikidata": "Q25804"
+  },
+  {
+    "id": "bergen",
+    "name": "Bergen",
+    "category": "place",
+    "hint": "Stadt in Norwegen",
+    "solutions": [
+      {
+        "lat": 60.3925,
+        "lon": 5.3233
+      }
+    ],
+    "wikidata": "Q26793"
+  },
+  {
+    "id": "stavanger",
+    "name": "Stavanger",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 58.9701,
+        "lon": 5.7333
+      }
+    ],
+    "wikidata": "Q26772333"
+  },
+  {
+    "id": "kiruna",
+    "name": "Kiruna",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 67.8489,
+        "lon": 20.3028
+      }
+    ],
+    "wikidata": "Q83232"
+  },
+  {
+    "id": "malmoe",
+    "name": "Malmö",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 55.5833,
+        "lon": 13
+      }
+    ],
+    "wikidata": "Q2211"
+  },
+  {
+    "id": "uppsala",
+    "name": "Uppsala",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 59.8498,
+        "lon": 17.6389
+      }
+    ],
+    "wikidata": "Q25286"
+  },
+  {
+    "id": "visby",
+    "name": "Visby",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 57.629,
+        "lon": 18.3071
+      }
+    ],
+    "wikidata": "Q54757"
+  },
+  {
+    "id": "aarhus",
+    "name": "Aarhus",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 56.1574,
+        "lon": 10.2109
+      }
+    ],
+    "wikidata": "Q30242951"
+  },
+  {
+    "id": "odense",
+    "name": "Odense",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 55.4,
+        "lon": 10.3833
+      }
+    ],
+    "wikidata": "Q25331"
+  },
+  {
+    "id": "murmansk",
+    "name": "Murmansk",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 68.9667,
+        "lon": 33.0833
+      }
+    ],
+    "wikidata": "Q1763"
+  },
+  {
+    "id": "weliki-nowgorod",
+    "name": "Weliki Nowgorod",
+    "name_en": "Veliky Novgorod",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 58.521,
+        "lon": 31.2758
+      }
+    ],
+    "wikidata": "Q2235"
+  },
+  {
+    "id": "smolensk",
+    "name": "Smolensk",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.7828,
+        "lon": 32.0453
+      }
+    ],
+    "wikidata": "Q2337"
+  },
+  {
+    "id": "sotschi",
+    "name": "Sotschi",
+    "name_en": "Sochi",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.5853,
+        "lon": 39.7203
+      }
+    ],
+    "wikidata": "Q39420"
+  },
+  {
+    "id": "lwiw",
+    "name": "Lwiw",
+    "name_en": "Lviv",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.842,
+        "lon": 24.0316
+      }
+    ],
+    "wikidata": "Q36036"
+  },
+  {
+    "id": "bruenn",
+    "name": "Brünn",
+    "name_en": "Brno",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.1953,
+        "lon": 16.6083
+      }
+    ],
+    "wikidata": "Q14960"
+  },
+  {
+    "id": "pilsen",
+    "name": "Pilsen",
+    "name_en": "Plzeň",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.7414,
+        "lon": 13.3825
+      }
+    ],
+    "wikidata": "Q43453"
+  },
+  {
+    "id": "krumau",
+    "name": "Český Krumlov",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.811,
+        "lon": 14.3152
+      }
+    ],
+    "wikidata": "Q188082"
+  },
+  {
+    "id": "split",
+    "name": "Split",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.51,
+        "lon": 16.44
+      }
+    ],
+    "wikidata": "Q1663"
+  },
+  {
+    "id": "dubrovnik",
+    "name": "Dubrovnik",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.6403,
+        "lon": 18.1083
+      }
+    ],
+    "wikidata": "Q1722"
+  },
+  {
+    "id": "mostar",
+    "name": "Mostar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.3436,
+        "lon": 17.8075
+      }
+    ],
+    "wikidata": "Q93347"
+  },
+  {
+    "id": "kotor",
+    "name": "Kotor",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.4254,
+        "lon": 18.7712
+      }
+    ],
+    "wikidata": "Q171080"
+  },
+  {
+    "id": "ohrid",
+    "name": "Ohrid",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 41.1169,
+        "lon": 20.8019
+      }
+    ],
+    "wikidata": "Q1223508"
+  },
+  {
+    "id": "plowdiw",
+    "name": "Plowdiw",
+    "name_en": "Plovdiv",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.1434,
+        "lon": 24.751
+      }
+    ],
+    "wikidata": "Q4365146"
+  },
+  {
+    "id": "warna",
+    "name": "Warna",
+    "name_en": "Varna",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.2114,
+        "lon": 27.9111
+      }
+    ],
+    "wikidata": "Q6506"
+  },
+  {
+    "id": "constanta",
+    "name": "Constanța",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 44.1733,
+        "lon": 28.6383
+      }
+    ],
+    "wikidata": "Q79808"
+  },
+  {
+    "id": "hermannstadt",
+    "name": "Hermannstadt",
+    "name_en": "Sibiu",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.8,
+        "lon": 24.15
+      }
+    ],
+    "wikidata": "Q83324"
+  },
+  {
+    "id": "cluj-napoca",
+    "name": "Cluj-Napoca",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 46.7689,
+        "lon": 23.5907
+      }
+    ],
+    "wikidata": "Q100188"
+  },
+  {
+    "id": "debrecen",
+    "name": "Debrecen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.53,
+        "lon": 21.6392
+      }
+    ],
+    "wikidata": "Q79880"
+  },
+  {
+    "id": "szeged",
+    "name": "Szeged",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 46.25,
+        "lon": 20.1667
+      }
+    ],
+    "wikidata": "Q81581"
+  },
+  {
+    "id": "kosice",
+    "name": "Košice",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.7167,
+        "lon": 21.25
+      }
+    ],
+    "wikidata": "Q25409"
+  },
+  {
+    "id": "novi-sad",
+    "name": "Novi Sad",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.2644,
+        "lon": 19.8317
+      }
+    ],
+    "wikidata": "Q55630"
+  },
+  {
+    "id": "patras",
+    "name": "Patras",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 38.2464,
+        "lon": 21.7349
+      }
+    ],
+    "wikidata": "Q133123"
+  },
+  {
+    "id": "heraklion",
+    "name": "Heraklion",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 35.3403,
+        "lon": 25.1344
+      }
+    ],
+    "wikidata": "Q160544"
+  },
+  {
+    "id": "edirne",
+    "name": "Edirne",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 41.673,
+        "lon": 26.5736
+      }
+    ],
+    "wikidata": "Q43387"
+  },
+  {
+    "id": "mont-blanc",
+    "name": "Mont Blanc",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 45.8328,
+        "lon": 6.865
+      }
+    ],
+    "wikidata": "Q583"
+  },
+  {
+    "id": "matterhorn",
+    "name": "Matterhorn",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 45.9764,
+        "lon": 7.6586
+      }
+    ],
+    "wikidata": "Q1374"
+  },
+  {
+    "id": "jungfrau",
+    "name": "Jungfrau",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 46.5369,
+        "lon": 7.9625
+      }
+    ],
+    "wikidata": "Q15312"
+  },
+  {
+    "id": "grossglockner",
+    "name": "Großglockner",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 47.0745,
+        "lon": 12.6938
+      }
+    ],
+    "wikidata": "Q3388"
+  },
+  {
+    "id": "zugspitze",
+    "name": "Zugspitze",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 47.4211,
+        "lon": 10.9854
+      }
+    ],
+    "wikidata": "Q3375"
+  },
+  {
+    "id": "triglav",
+    "name": "Triglav",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 46.3783,
+        "lon": 13.8367
+      }
+    ],
+    "wikidata": "Q1024"
+  },
+  {
+    "id": "olymp",
+    "name": "Olymp",
+    "name_en": "Mount Olympus",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 40.0833,
+        "lon": 22.35
+      }
+    ],
+    "wikidata": "Q80344"
+  },
+  {
+    "id": "athos",
+    "name": "Athos",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 40.1583,
+        "lon": 24.3272
+      }
+    ],
+    "wikidata": "Q130321"
+  },
+  {
+    "id": "ben-nevis",
+    "name": "Ben Nevis",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 56.7969,
+        "lon": -5.0037
+      }
+    ],
+    "wikidata": "Q104674"
+  },
+  {
+    "id": "snowdon",
+    "name": "Snowdon",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 53.0689,
+        "lon": -4.0756
+      }
+    ],
+    "wikidata": "Q217142"
+  },
+  {
+    "id": "mulhacen",
+    "name": "Mulhacén",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 37.0533,
+        "lon": -3.3114
+      }
+    ],
+    "wikidata": "Q209528"
+  },
+  {
+    "id": "aneto",
+    "name": "Pico de Aneto",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 42.631,
+        "lon": 0.6567
+      }
+    ],
+    "wikidata": "Q208081"
+  },
+  {
+    "id": "mont-ventoux",
+    "name": "Mont Ventoux",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 44.1667,
+        "lon": 5.2833
+      }
+    ],
+    "wikidata": "Q209064"
+  },
+  {
+    "id": "puy-de-dome",
+    "name": "Puy de Dôme",
+    "category": "nature",
+    "hint": "Vulkan",
+    "solutions": [
+      {
+        "lat": 45.772,
+        "lon": 2.9624
+      }
+    ],
+    "wikidata": "Q607372"
+  },
+  {
+    "id": "kebnekaise",
+    "name": "Kebnekaise",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 67.9046,
+        "lon": 18.5284
+      }
+    ],
+    "wikidata": "Q214011"
+  },
+  {
+    "id": "galdhoepiggen",
+    "name": "Galdhøpiggen",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 61.6333,
+        "lon": 8.3
+      }
+    ],
+    "wikidata": "Q203942"
+  },
+  {
+    "id": "gerlachspitze",
+    "name": "Gerlachspitze",
+    "name_en": "Gerlachovský štít",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 49.1642,
+        "lon": 20.1339
+      }
+    ],
+    "wikidata": "Q81213"
+  },
+  {
+    "id": "aetna",
+    "name": "Ätna",
+    "name_en": "Mount Etna",
+    "category": "nature",
+    "hint": "Vulkan",
+    "solutions": [
+      {
+        "lat": 37.751,
+        "lon": 14.993,
+        "note": "Gipfelkrater (knapp westlich 15°E)",
+        "note_en": "Summit craters (just west of 15°E)"
+      },
+      {
+        "lat": 37.75,
+        "lon": 15.06,
+        "note": "Ostflanke (östlich 15°E)",
+        "note_en": "Eastern flank (east of 15°E)"
+      }
+    ],
+    "wikidata": "Q16990"
+  },
+  {
+    "id": "montserrat",
+    "name": "Montserrat",
+    "category": "nature",
+    "hint": "Gebirge",
+    "solutions": [
+      {
+        "lat": 41.6054,
+        "lon": 1.8115
+      }
+    ],
+    "wikidata": "Q732115"
+  },
+  {
+    "id": "vesuv",
+    "name": "Vesuv",
+    "name_en": "Mount Vesuvius",
+    "category": "nature",
+    "hint": "Vulkan",
+    "solutions": [
+      {
+        "lat": 40.8226,
+        "lon": 14.4292
+      }
+    ],
+    "wikidata": "Q524"
+  },
+  {
+    "id": "stromboli",
+    "name": "Stromboli",
+    "category": "nature",
+    "hint": "Vulkaninsel",
+    "solutions": [
+      {
+        "lat": 38.79,
+        "lon": 15.21
+      }
+    ],
+    "wikidata": "Q31445600"
+  },
+  {
+    "id": "dolomiten",
+    "name": "Dolomiten",
+    "name_en": "Dolomites",
+    "category": "nature",
+    "hint": "Gebirge",
+    "solutions": [
+      {
+        "lat": 46.4344,
+        "lon": 11.8497
+      }
+    ],
+    "wikidata": "Q3712706"
+  },
+  {
+    "id": "picos-de-europa",
+    "name": "Picos de Europa",
+    "category": "nature",
+    "hint": "Gebirge",
+    "solutions": [
+      {
+        "lat": 43.1997,
+        "lon": -4.8005
+      }
+    ],
+    "wikidata": "Q1141172"
+  },
+  {
+    "id": "nordkap",
+    "name": "Nordkap",
+    "name_en": "North Cape",
+    "category": "nature",
+    "hint": "Kap",
+    "solutions": [
+      {
+        "lat": 71.1725,
+        "lon": 25.7844
+      }
+    ],
+    "wikidata": "Q4069"
+  },
+  {
+    "id": "cabo-da-roca",
+    "name": "Cabo da Roca",
+    "category": "nature",
+    "hint": "Kap",
+    "solutions": [
+      {
+        "lat": 38.7808,
+        "lon": -9.5006
+      }
+    ],
+    "wikidata": "Q169175"
+  },
+  {
+    "id": "kap-finisterre",
+    "name": "Kap Finisterre",
+    "name_en": "Cape Finisterre",
+    "category": "nature",
+    "hint": "Kap",
+    "solutions": [
+      {
+        "lat": 42.8825,
+        "lon": -9.2722
+      }
+    ],
+    "wikidata": "Q1136198"
+  },
+  {
+    "id": "kap-sao-vicente",
+    "name": "Cabo de São Vicente",
+    "name_en": "Cape St. Vincent",
+    "category": "nature",
+    "hint": "Kap",
+    "solutions": [
+      {
+        "lat": 37.025,
+        "lon": -8.9944
+      }
+    ],
+    "wikidata": "Q4103"
+  },
+  {
+    "id": "mallorca",
+    "name": "Mallorca",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 39.6167,
+        "lon": 2.9833
+      }
+    ],
+    "wikidata": "Q8828"
+  },
+  {
+    "id": "menorca",
+    "name": "Menorca",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 39.9667,
+        "lon": 4.0833
+      }
+    ],
+    "wikidata": "Q52636"
+  },
+  {
+    "id": "ibiza",
+    "name": "Ibiza",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 38.98,
+        "lon": 1.43
+      }
+    ],
+    "wikidata": "Q52631"
+  },
+  {
+    "id": "zypern",
+    "name": "Zypern",
+    "name_en": "Cyprus",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 35,
+        "lon": 33
+      }
+    ],
+    "wikidata": "Q644636"
+  },
+  {
+    "id": "rhodos",
+    "name": "Rhodos",
+    "name_en": "Rhodes",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 36.17,
+        "lon": 27.92
+      }
+    ],
+    "wikidata": "Q43048"
+  },
+  {
+    "id": "lesbos",
+    "name": "Lesbos",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 39.21,
+        "lon": 26.28
+      }
+    ],
+    "wikidata": "Q128087"
+  },
+  {
+    "id": "capri",
+    "name": "Capri",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 40.55,
+        "lon": 14.2333
+      }
+    ],
+    "wikidata": "Q173292"
+  },
+  {
+    "id": "elba",
+    "name": "Elba",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 42.78,
+        "lon": 10.275
+      }
+    ],
+    "wikidata": "Q45328"
+  },
+  {
+    "id": "isle-of-skye",
+    "name": "Isle of Skye",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 57.35,
+        "lon": -6.3
+      }
+    ],
+    "wikidata": "Q107393"
+  },
+  {
+    "id": "isle-of-man",
+    "name": "Isle of Man",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.235,
+        "lon": -4.525
+      }
+    ],
+    "wikidata": "Q9676"
+  },
+  {
+    "id": "faeroeer",
+    "name": "Färöer",
+    "name_en": "Faroe Islands",
+    "category": "nature",
+    "hint": "Inselgruppe",
+    "solutions": [
+      {
+        "lat": 61.9699,
+        "lon": -6.8445
+      }
+    ],
+    "wikidata": "Q4628"
+  },
+  {
+    "id": "orkney",
+    "name": "Orkney",
+    "category": "nature",
+    "hint": "Inselgruppe",
+    "solutions": [
+      {
+        "lat": 59,
+        "lon": -3
+      }
+    ],
+    "wikidata": "Q100166"
+  },
+  {
+    "id": "ruegen",
+    "name": "Rügen",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.45,
+        "lon": 13.4
+      }
+    ],
+    "wikidata": "Q3237"
+  },
+  {
+    "id": "oeland",
+    "name": "Öland",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 56.7333,
+        "lon": 16.6667
+      }
+    ],
+    "wikidata": "Q15981396"
+  },
+  {
+    "id": "saaremaa",
+    "name": "Saaremaa",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 58.4167,
+        "lon": 22.5
+      }
+    ],
+    "wikidata": "Q951302"
+  },
+  {
+    "id": "sizilien",
+    "name": "Sizilien",
+    "name_en": "Sicily",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 37.6,
+        "lon": 14,
+        "note": "größter Teil (westlich 15°E)",
+        "note_en": "most of the island (west of 15°E)"
+      },
+      {
+        "lat": 37.6,
+        "lon": 15.1,
+        "note": "Ostküste mit Catania und Messina (östlich 15°E)",
+        "note_en": "east coast with Catania and Messina (east of 15°E)"
+      }
+    ],
+    "wikidata": "Q1460"
+  },
+  {
+    "id": "sardinien",
+    "name": "Sardinien",
+    "name_en": "Sardinia",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 40.7,
+        "lon": 9.1,
+        "note": "Nordteil mit Sassari und Olbia (nördlich 40,25°N)",
+        "note_en": "north with Sassari and Olbia (north of 40.25°N)"
+      },
+      {
+        "lat": 39.5,
+        "lon": 9,
+        "note": "Südteil mit Cagliari (südlich 40,25°N)",
+        "note_en": "south with Cagliari (south of 40.25°N)"
+      }
+    ],
+    "wikidata": "Q19740031"
+  },
+  {
+    "id": "korsika",
+    "name": "Korsika",
+    "name_en": "Corsica",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 42.5,
+        "lon": 9.15,
+        "note": "Nordteil mit Bastia und Corte (nördlich 42,17°N)",
+        "note_en": "north with Bastia and Corte (north of 42.17°N)"
+      },
+      {
+        "lat": 41.8,
+        "lon": 9.1,
+        "note": "Südteil mit Ajaccio (südlich 42,17°N)",
+        "note_en": "south with Ajaccio (south of 42.17°N)"
+      }
+    ],
+    "wikidata": "Q22011067"
+  },
+  {
+    "id": "kreta",
+    "name": "Kreta",
+    "name_en": "Crete",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 35.3,
+        "lon": 24.4,
+        "note": "Westteil mit Chania und Rethymno (westlich 25°E)",
+        "note_en": "west with Chania and Rethymno (west of 25°E)"
+      },
+      {
+        "lat": 35.15,
+        "lon": 25.5,
+        "note": "Ostteil mit Heraklion (östlich 25°E)",
+        "note_en": "east with Heraklion (east of 25°E)"
+      }
+    ],
+    "wikidata": "Q34374"
+  },
+  {
+    "id": "genfersee",
+    "name": "Genfersee",
+    "name_en": "Lake Geneva",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.45,
+        "lon": 6.55
+      }
+    ],
+    "wikidata": "Q6403"
+  },
+  {
+    "id": "bodensee",
+    "name": "Bodensee",
+    "name_en": "Lake Constance",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.65,
+        "lon": 9.3167
+      }
+    ],
+    "wikidata": "Q4127"
+  },
+  {
+    "id": "gardasee",
+    "name": "Gardasee",
+    "name_en": "Lake Garda",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 45.6333,
+        "lon": 10.6667
+      }
+    ],
+    "wikidata": "Q6414"
+  },
+  {
+    "id": "plattensee",
+    "name": "Plattensee",
+    "name_en": "Lake Balaton",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.85,
+        "lon": 17.72
+      }
+    ],
+    "wikidata": "Q6383"
+  },
+  {
+    "id": "neusiedler-see",
+    "name": "Neusiedler See",
+    "name_en": "Lake Neusiedl",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8333,
+        "lon": 16.75
+      }
+    ],
+    "wikidata": "Q6396"
+  },
+  {
+    "id": "vierwaldstaettersee",
+    "name": "Vierwaldstättersee",
+    "name_en": "Lake Lucerne",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.0194,
+        "lon": 8.4011
+      }
+    ],
+    "wikidata": "Q14381"
+  },
+  {
+    "id": "woerthersee",
+    "name": "Wörthersee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.625,
+        "lon": 14.15
+      }
+    ],
+    "wikidata": "Q546146"
+  },
+  {
+    "id": "loch-ness",
+    "name": "Loch Ness",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 57.3,
+        "lon": -4.45
+      }
+    ],
+    "wikidata": "Q49650"
+  },
+  {
+    "id": "loch-lomond",
+    "name": "Loch Lomond",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 56.1482,
+        "lon": -4.6515
+      }
+    ],
+    "wikidata": "Q208926"
+  },
+  {
+    "id": "lough-neagh",
+    "name": "Lough Neagh",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 54.6183,
+        "lon": -6.3953
+      }
+    ],
+    "wikidata": "Q206942"
+  },
+  {
+    "id": "vaenern",
+    "name": "Vänern",
+    "name_en": "Lake Vänern",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 58.9167,
+        "lon": 13.5
+      }
+    ],
+    "wikidata": "Q173596"
+  },
+  {
+    "id": "vaettern",
+    "name": "Vättern",
+    "name_en": "Lake Vättern",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 58.4,
+        "lon": 14.6
+      }
+    ],
+    "wikidata": "Q188195"
+  },
+  {
+    "id": "maelaren",
+    "name": "Mälaren",
+    "name_en": "Lake Mälaren",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 59.5,
+        "lon": 17.2
+      }
+    ],
+    "wikidata": "Q184492"
+  },
+  {
+    "id": "peipussee",
+    "name": "Peipussee",
+    "name_en": "Lake Peipus",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 58.6767,
+        "lon": 27.4917
+      }
+    ],
+    "wikidata": "Q19253"
+  },
+  {
+    "id": "ohridsee",
+    "name": "Ohridsee",
+    "name_en": "Lake Ohrid",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 41.0333,
+        "lon": 20.7167
+      }
+    ],
+    "wikidata": "Q156258"
+  },
+  {
+    "id": "trasimenischer-see",
+    "name": "Trasimenischer See",
+    "name_en": "Lake Trasimeno",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 43.14,
+        "lon": 12.1
+      }
+    ],
+    "wikidata": "Q188487"
+  },
+  {
+    "id": "plitvicer-seen",
+    "name": "Plitvicer Seen",
+    "name_en": "Plitvice Lakes",
+    "category": "water",
+    "hint": "Seenkette",
+    "solutions": [
+      {
+        "lat": 44.8805,
+        "lon": 15.616
+      }
+    ],
+    "wikidata": "Q86659581"
+  },
+  {
+    "id": "bucht-von-kotor",
+    "name": "Bucht von Kotor",
+    "name_en": "Bay of Kotor",
+    "category": "water",
+    "hint": "Meeresbucht",
+    "solutions": [
+      {
+        "lat": 42.45,
+        "lon": 18.67
+      }
+    ],
+    "wikidata": "Q207468"
+  },
+  {
+    "id": "bosporus",
+    "name": "Bosporus",
+    "name_en": "Bosphorus",
+    "category": "water",
+    "hint": "Meerenge",
+    "solutions": [
+      {
+        "lat": 41.12,
+        "lon": 29.08
+      }
+    ],
+    "wikidata": "Q35958"
+  },
+  {
+    "id": "oeresund",
+    "name": "Öresund",
+    "name_en": "Øresund",
+    "category": "water",
+    "hint": "Meerenge",
+    "solutions": [
+      {
+        "lat": 55.75,
+        "lon": 12.75
+      }
+    ],
+    "wikidata": "Q104662"
+  },
+  {
+    "id": "kanal-von-korinth",
+    "name": "Kanal von Korinth",
+    "name_en": "Corinth Canal",
+    "category": "water",
+    "hint": "Kanal",
+    "solutions": [
+      {
+        "lat": 37.927,
+        "lon": 22.9946
+      }
+    ],
+    "wikidata": "Q182873"
+  },
+  {
+    "id": "geirangerfjord",
+    "name": "Geirangerfjord",
+    "category": "water",
+    "hint": "Fjord",
+    "solutions": [
+      {
+        "lat": 62.0944,
+        "lon": 7.0806
+      }
+    ],
+    "wikidata": "Q193989"
+  },
+  {
+    "id": "sognefjord",
+    "name": "Sognefjord",
+    "category": "water",
+    "hint": "Fjord",
+    "solutions": [
+      {
+        "lat": 61.1,
+        "lon": 6.2
+      }
+    ],
+    "wikidata": "Q208495"
+  },
+  {
+    "id": "donaudelta",
+    "name": "Donaudelta",
+    "name_en": "Danube Delta",
+    "category": "water",
+    "hint": "Flussdelta",
+    "solutions": [
+      {
+        "lat": 45.2,
+        "lon": 29.5
+      }
+    ],
+    "wikidata": "Q184429"
+  },
+  {
+    "id": "rheinfall",
+    "name": "Rheinfall",
+    "name_en": "Rhine Falls",
+    "category": "water",
+    "hint": "Wasserfall",
+    "solutions": [
+      {
+        "lat": 47.6779,
+        "lon": 8.6139
+      }
+    ],
+    "wikidata": "Q125926058"
+  },
+  {
+    "id": "eisernes-tor",
+    "name": "Eisernes Tor",
+    "name_en": "Iron Gates",
+    "category": "water",
+    "hint": "Flusstal",
+    "solutions": [
+      {
+        "lat": 44.6711,
+        "lon": 22.5297
+      }
+    ],
+    "wikidata": "Q207376"
+  },
+  {
+    "id": "stonehenge",
+    "name": "Stonehenge",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.1789,
+        "lon": -1.8261
+      }
+    ],
+    "wikidata": "Q39671"
+  },
+  {
+    "id": "mont-saint-michel",
+    "name": "Mont-Saint-Michel",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.6361,
+        "lon": -1.5114
+      }
+    ],
+    "wikidata": "Q651388"
+  },
+  {
+    "id": "schloss-chambord",
+    "name": "Schloss Chambord",
+    "name_en": "Château de Chambord",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 47.6161,
+        "lon": 1.5172
+      }
+    ],
+    "wikidata": "Q205367"
+  },
+  {
+    "id": "pont-du-gard",
+    "name": "Pont du Gard",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 43.9473,
+        "lon": 4.5355
+      }
+    ],
+    "wikidata": "Q189764"
+  },
+  {
+    "id": "cite-von-carcassonne",
+    "name": "Cité von Carcassonne",
+    "name_en": "Cité de Carcassonne",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 43.2064,
+        "lon": 2.3638
+      }
+    ],
+    "wikidata": "Q389269"
+  },
+  {
+    "id": "schloss-versailles",
+    "name": "Schloss Versailles",
+    "name_en": "Palace of Versailles",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.8047,
+        "lon": 2.1203
+      }
+    ],
+    "wikidata": "Q2946"
+  },
+  {
+    "id": "kathedrale-von-chartres",
+    "name": "Kathedrale von Chartres",
+    "name_en": "Chartres Cathedral",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.4478,
+        "lon": 1.4878
+      }
+    ],
+    "wikidata": "Q180274"
+  },
+  {
+    "id": "hoehle-von-lascaux",
+    "name": "Höhle von Lascaux",
+    "name_en": "Lascaux Cave",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 45.0538,
+        "lon": 1.171
+      }
+    ],
+    "wikidata": "Q172125"
+  },
+  {
+    "id": "eiffelturm",
+    "name": "Eiffelturm",
+    "name_en": "Eiffel Tower",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.8583,
+        "lon": 2.2945
+      }
+    ],
+    "wikidata": "Q243"
+  },
+  {
+    "id": "alhambra",
+    "name": "Alhambra",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 37.1763,
+        "lon": -3.5882
+      }
+    ],
+    "wikidata": "Q47476"
+  },
+  {
+    "id": "sagrada-familia",
+    "name": "Sagrada Família",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 41.4037,
+        "lon": 2.1743
+      }
+    ],
+    "wikidata": "Q48435"
+  },
+  {
+    "id": "guggenheim-museum-bilbao",
+    "name": "Guggenheim-Museum Bilbao",
+    "name_en": "Guggenheim Museum Bilbao",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 43.2688,
+        "lon": -2.9341
+      }
+    ],
+    "wikidata": "Q179199"
+  },
+  {
+    "id": "aquaedukt-von-segovia",
+    "name": "Aquädukt von Segovia",
+    "name_en": "Aqueduct of Segovia",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 40.9479,
+        "lon": -4.1178
+      }
+    ],
+    "wikidata": "Q244947"
+  },
+  {
+    "id": "palacio-da-pena",
+    "name": "Palácio da Pena",
+    "name_en": "Pena Palace",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 38.7878,
+        "lon": -9.3906
+      }
+    ],
+    "wikidata": "Q69513"
+  },
+  {
+    "id": "akropolis",
+    "name": "Akropolis",
+    "name_en": "Acropolis",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 37.9717,
+        "lon": 23.7261
+      }
+    ],
+    "wikidata": "Q131013"
+  },
+  {
+    "id": "delphi",
+    "name": "Delphi",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 38.4823,
+        "lon": 22.5013
+      }
+    ],
+    "wikidata": "Q75459"
+  },
+  {
+    "id": "meteora",
+    "name": "Meteora",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 39.7125,
+        "lon": 21.6267
+      }
+    ],
+    "wikidata": "Q3125051"
+  },
+  {
+    "id": "knossos",
+    "name": "Knossos",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 35.298,
+        "lon": 25.1632
+      }
+    ],
+    "wikidata": "Q173527"
+  },
+  {
+    "id": "kolosseum",
+    "name": "Kolosseum",
+    "name_en": "Colosseum",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 41.8903,
+        "lon": 12.4922
+      }
+    ],
+    "wikidata": "Q10285"
+  },
+  {
+    "id": "schiefer-turm-von-pisa",
+    "name": "Schiefer Turm von Pisa",
+    "name_en": "Leaning Tower of Pisa",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 43.723,
+        "lon": 10.3966
+      }
+    ],
+    "wikidata": "Q39054"
+  },
+  {
+    "id": "pompeji",
+    "name": "Pompeji",
+    "name_en": "Pompeii",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 40.7506,
+        "lon": 14.4897
+      }
+    ],
+    "wikidata": "Q43332"
+  },
+  {
+    "id": "blaue-grotte",
+    "name": "Blaue Grotte",
+    "name_en": "Blue Grotto",
+    "category": "sight_expert",
+    "hint": "auf Capri",
+    "solutions": [
+      {
+        "lat": 40.561,
+        "lon": 14.2054
+      }
+    ],
+    "wikidata": "Q605185"
+  },
+  {
+    "id": "trulli-von-alberobello",
+    "name": "Trulli von Alberobello",
+    "name_en": "Trulli of Alberobello",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 40.7825,
+        "lon": 17.2369
+      }
+    ],
+    "wikidata": "Q16913064"
+  },
+  {
+    "id": "giants-causeway",
+    "name": "Giant’s Causeway",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 55.2408,
+        "lon": -6.5117
+      }
+    ],
+    "wikidata": "Q106187"
+  },
+  {
+    "id": "cliffs-of-moher",
+    "name": "Cliffs of Moher",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 52.9361,
+        "lon": -9.4708
+      }
+    ],
+    "wikidata": "Q239477"
+  },
+  {
+    "id": "atomium",
+    "name": "Atomium",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 50.895,
+        "lon": 4.3414
+      }
+    ],
+    "wikidata": "Q180901"
+  },
+  {
+    "id": "kinderdijk",
+    "name": "Kinderdijk",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.8833,
+        "lon": 4.6333
+      }
+    ],
+    "wikidata": "Q740066"
+  },
+  {
+    "id": "kronborg",
+    "name": "Schloss Kronborg",
+    "name_en": "Kronborg Castle",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 56.0386,
+        "lon": 12.6219
+      }
+    ],
+    "wikidata": "Q189358"
+  },
+  {
+    "id": "preikestolen",
+    "name": "Preikestolen",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 58.9867,
+        "lon": 6.1875
+      }
+    ],
+    "wikidata": "Q746223"
+  },
+  {
+    "id": "stabkirche-urnes",
+    "name": "Stabkirche Urnes",
+    "name_en": "Urnes Stave Church",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 61.2981,
+        "lon": 7.3225
+      }
+    ],
+    "wikidata": "Q210678"
+  },
+  {
+    "id": "salzbergwerk-wieliczka",
+    "name": "Salzbergwerk Wieliczka",
+    "name_en": "Wieliczka Salt Mine",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.9831,
+        "lon": 20.0557
+      }
+    ],
+    "wikidata": "Q454019"
+  },
+  {
+    "id": "schloss-neuschwanstein",
+    "name": "Schloss Neuschwanstein",
+    "name_en": "Neuschwanstein Castle",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 47.5575,
+        "lon": 10.7494
+      }
+    ],
+    "wikidata": "Q4152"
+  },
+  {
+    "id": "stift-melk",
+    "name": "Stift Melk",
+    "name_en": "Melk Abbey",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.2284,
+        "lon": 15.3312
+      }
+    ],
+    "wikidata": "Q660082"
+  },
+  {
+    "id": "hagia-sophia",
+    "name": "Hagia Sophia",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 41.0083,
+        "lon": 28.98
+      }
+    ],
+    "wikidata": "Q12506"
+  },
+  {
+    "id": "burg-bran",
+    "name": "Schloss Bran",
+    "name_en": "Bran Castle",
+    "category": "sight_expert",
+    "hint": "„Draculas Schloss“",
+    "solutions": [
+      {
+        "lat": 45.515,
+        "lon": 25.3671
+      }
+    ],
+    "wikidata": "Q390275"
+  },
+  {
+    "id": "rila-kloster",
+    "name": "Rila-Kloster",
+    "name_en": "Rila Monastery",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 42.1344,
+        "lon": 23.3396
+      }
+    ],
+    "wikidata": "Q207945"
+  },
+  {
+    "id": "peterhof",
+    "name": "Peterhof",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 59.8833,
+        "lon": 29.9
+      }
+    ],
+    "wikidata": "Q178310"
+  },
+  {
+    "id": "comer-see",
+    "name": "Comer See",
+    "name_en": "Lake Como",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.12,
+        "lon": 9.3,
+        "note": "nördlicher Teil bei Colico (nördlich 46°N)",
+        "note_en": "northern part near Colico (north of 46°N)"
+      },
+      {
+        "lat": 45.88,
+        "lon": 9.13,
+        "note": "südlicher Teil, Arm von Como (südlich 46°N)",
+        "note_en": "southern part, Como arm (south of 46°N)"
+      }
+    ],
+    "wikidata": "Q15523"
+  },
+  {
+    "id": "lago-maggiore",
+    "name": "Lago Maggiore",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.13,
+        "lon": 8.79,
+        "note": "nördlicher Teil bei Locarno (nördlich 46°N)",
+        "note_en": "northern part near Locarno (north of 46°N)"
+      },
+      {
+        "lat": 45.9,
+        "lon": 8.58,
+        "note": "südlicher Teil, Borromäische Inseln (südlich 46°N)",
+        "note_en": "southern part, Borromean Islands (south of 46°N)"
+      }
+    ],
+    "wikidata": "Q14379"
+  },
+  {
+    "id": "zuerichsee",
+    "name": "Zürichsee",
+    "name_en": "Lake Zurich",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.2475,
+        "lon": 8.6775
+      }
+    ],
+    "wikidata": "Q14407"
+  },
+  {
+    "id": "thunersee",
+    "name": "Thunersee",
+    "name_en": "Lake Thun",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.6833,
+        "lon": 7.7167
+      }
+    ],
+    "wikidata": "Q14426"
+  },
+  {
+    "id": "lac-dannecy",
+    "name": "Lac d’Annecy",
+    "name_en": "Lake Annecy",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 45.85,
+        "lon": 6.1667
+      }
+    ],
+    "wikidata": "Q576704"
+  },
+  {
+    "id": "ladogasee",
+    "name": "Ladogasee",
+    "name_en": "Lake Ladoga",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 60.8428,
+        "lon": 31.4597
+      }
+    ],
+    "wikidata": "Q15288"
+  },
+  {
+    "id": "onegasee",
+    "name": "Onegasee",
+    "name_en": "Lake Onega",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 61.6906,
+        "lon": 35.6556
+      }
+    ],
+    "wikidata": "Q166162"
+  },
+  {
+    "id": "saimaa",
+    "name": "Saimaa",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 61.25,
+        "lon": 28.25
+      }
+    ],
+    "wikidata": "Q192770"
+  },
+  {
+    "id": "paeijaenne",
+    "name": "Päijänne",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 61.5081,
+        "lon": 25.3791
+      }
+    ],
+    "wikidata": "Q213769"
+  },
+  {
+    "id": "inarisee",
+    "name": "Inarisee",
+    "name_en": "Lake Inari",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 68.9597,
+        "lon": 27.6017
+      }
+    ],
+    "wikidata": "Q203137"
+  },
+  {
+    "id": "mjoesa",
+    "name": "Mjøsa",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 60.6667,
+        "lon": 11
+      }
+    ],
+    "wikidata": "Q212209"
+  },
+  {
+    "id": "bleder-see",
+    "name": "Bleder See",
+    "name_en": "Lake Bled",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 46.3644,
+        "lon": 14.0947
+      }
+    ],
+    "wikidata": "Q648902"
+  },
+  {
+    "id": "prespasee",
+    "name": "Prespasee",
+    "name_en": "Lake Prespa",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 40.9,
+        "lon": 21.05
+      }
+    ],
+    "wikidata": "Q204392"
+  },
+  {
+    "id": "skutarisee",
+    "name": "Skutarisee",
+    "name_en": "Lake Skadar",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 42.1814,
+        "lon": 19.309
+      }
+    ],
+    "wikidata": "Q203811"
+  },
+  {
+    "id": "traunsee",
+    "name": "Traunsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8667,
+        "lon": 13.8
+      }
+    ],
+    "wikidata": "Q250907"
+  },
+  {
+    "id": "chiemsee",
+    "name": "Chiemsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8794,
+        "lon": 12.4402
+      }
+    ],
+    "wikidata": "Q60786906"
+  },
+  {
+    "id": "mueritz",
+    "name": "Müritz",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.4167,
+        "lon": 12.6833
+      }
+    ],
+    "wikidata": "Q3369"
+  },
+  {
+    "id": "bolsenasee",
+    "name": "Bolsenasee",
+    "name_en": "Lake Bolsena",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 42.6,
+        "lon": 11.9333
+      }
+    ],
+    "wikidata": "Q208180"
+  },
+  {
+    "id": "lough-corrib",
+    "name": "Lough Corrib",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.4667,
+        "lon": -9.2833
+      }
+    ],
+    "wikidata": "Q848917"
+  },
+  {
+    "id": "windermere",
+    "name": "Windermere",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 54.3583,
+        "lon": -2.9361
+      }
+    ],
+    "wikidata": "Q390370"
+  },
+  {
+    "id": "ijsselmeer",
+    "name": "IJsselmeer",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.8167,
+        "lon": 5.25
+      }
+    ],
+    "wikidata": "Q4121"
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.3394,
+        "lon": 12.3711
+      }
+    ],
+    "wikidata": "Q2079"
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.7775,
+        "lon": 9.18
+      }
+    ],
+    "wikidata": "Q1022"
+  },
+  {
+    "id": "hannover",
+    "name": "Hannover",
+    "name_en": "Hanover",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.3744,
+        "lon": 9.7386
+      }
+    ],
+    "wikidata": "Q1715"
+  },
+  {
+    "id": "bremen",
+    "name": "Bremen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.0758,
+        "lon": 8.8072
+      }
+    ],
+    "wikidata": "Q24879"
+  },
+  {
+    "id": "luebeck",
+    "name": "Lübeck",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.8697,
+        "lon": 10.6864
+      }
+    ],
+    "wikidata": "Q2843"
+  },
+  {
+    "id": "granada",
+    "name": "Granada",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 37.175,
+        "lon": -3.6
+      }
+    ],
+    "wikidata": "Q8810"
+  },
+  {
+    "id": "cadiz",
+    "name": "Cádiz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 36.535,
+        "lon": -6.2975
+      }
+    ],
+    "wikidata": "Q15682"
+  },
+  {
+    "id": "carcassonne",
+    "name": "Carcassonne",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.2158,
+        "lon": 2.3514
+      }
+    ],
+    "wikidata": "Q6582"
+  },
+  {
+    "id": "pisa",
+    "name": "Pisa",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 43.7167,
+        "lon": 10.4
+      }
+    ],
+    "wikidata": "Q13375"
+  },
+  {
+    "id": "ravenna",
+    "name": "Ravenna",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 44.4161,
+        "lon": 12.2017
+      }
+    ],
+    "wikidata": "Q13364"
+  },
+  {
+    "id": "lecce",
+    "name": "Lecce",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 40.352,
+        "lon": 18.1691
+      }
+    ],
+    "wikidata": "Q13386"
+  },
+  {
+    "id": "narvik",
+    "name": "Narvik",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 68.4383,
+        "lon": 17.4278
+      }
+    ],
+    "wikidata": "Q59101"
+  },
+  {
+    "id": "alesund",
+    "name": "Ålesund",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 62.4712,
+        "lon": 6.1542
+      }
+    ],
+    "wikidata": "Q62266"
+  },
+  {
+    "id": "umea",
+    "name": "Umeå",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 63.8285,
+        "lon": 20.2706
+      }
+    ],
+    "wikidata": "Q25579"
+  },
+  {
+    "id": "klaipeda",
+    "name": "Klaipėda",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 55.7125,
+        "lon": 21.135
+      }
+    ],
+    "wikidata": "Q776965"
+  },
+  {
+    "id": "lublin",
+    "name": "Lublin",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.25,
+        "lon": 22.5667
+      }
+    ],
+    "wikidata": "Q37333"
+  },
+  {
+    "id": "thorn",
+    "name": "Thorn",
+    "name_en": "Toruń",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.0144,
+        "lon": 18.6014
+      }
+    ],
+    "wikidata": "Q47554"
+  },
+  {
+    "id": "karlsbad",
+    "name": "Karlsbad",
+    "name_en": "Karlovy Vary",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.2306,
+        "lon": 12.8725
+      }
+    ],
+    "wikidata": "Q384544"
+  },
+  {
+    "id": "zadar",
+    "name": "Zadar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 44.1142,
+        "lon": 15.2275
+      }
+    ],
+    "wikidata": "Q3370"
+  },
+  {
+    "id": "brasov",
+    "name": "Brașov",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 45.6522,
+        "lon": 25.6106
+      }
+    ],
+    "wikidata": "Q82174"
+  },
+  {
+    "id": "iasi",
+    "name": "Iași",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.1622,
+        "lon": 27.5889
+      }
+    ],
+    "wikidata": "Q46852"
+  },
+  {
+    "id": "burgas",
+    "name": "Burgas",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 42.503,
+        "lon": 27.4702
+      }
+    ],
+    "wikidata": "Q6509"
+  }
+]

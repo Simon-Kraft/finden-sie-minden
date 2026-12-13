@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Finden Sie Minden? – ein Geografie-Tippspiel">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#b9a37a" stroke-width="1" stroke-dasharray="3 4" opacity=".55"/>
+    </pattern>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9c1cf"/>
+      <stop offset="1" stop-color="#98b3c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#efe4c8"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect x="8" y="8" width="1184" height="284" fill="none" stroke="#3b2a1a" stroke-width="3"/>
+  <rect x="16" y="16" width="1168" height="268" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+
+  <!-- map tile on the right: stylised coastline + tip grid -->
+  <g transform="translate(830 40)">
+    <rect width="320" height="220" fill="url(#sea)" stroke="#3b2a1a" stroke-width="2"/>
+    <path d="M0 220V96c22-6 30 10 52 2s24-30 48-26 20 22 40 14 10-30 34-38 30 6 44-6 6-30 30-34 30 10 46 2 20-8 26-10V220Z"
+          fill="#e8dbb6" stroke="#3b2a1a" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M30 220c10-40 40-60 36-100M150 220c-6-36 20-60 10-104M250 220c4-30-14-56 4-92" fill="none" stroke="#6f97b0" stroke-width="1.6" opacity=".8"/>
+    <g stroke="#7a3b1c" fill="none">
+      <path d="M160 0V220" stroke-width="2.4"/>
+      <path d="M0 110H320M0 165H320" stroke-width="2"/>
+      <path d="M80 0V220M240 0V220" stroke-width="1" opacity=".6"/>
+    </g>
+    <rect x="160" y="110" width="80" height="55" fill="#7a3b1c" fill-opacity=".22" stroke="#7a3b1c" stroke-width="2.4"/>
+    <g fill="#7a3b1c" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="180" y="131">A</text><text x="220" y="131">B</text>
+      <text x="180" y="158">C</text>
+    </g>
+    <!-- pin -->
+    <g transform="translate(220 132) scale(.56)">
+      <path d="M0 0c-12 0-20 9-20 19 0 14 20 33 20 33s20-19 20-33C20 9 12 0 0 0Z" fill="#b3402a" stroke="#3b2a1a" stroke-width="2"/>
+      <circle cx="0" cy="19" r="6.5" fill="#efe4c8" stroke="#3b2a1a" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" fill="#5a4229">
+    <text x="64" y="82" font-size="17" letter-spacing="4">EIN GEOGRAFIE-TIPPSPIEL · DEUTSCHLAND &amp; EUROPA</text>
+    <text x="64" y="240" font-size="15" letter-spacing="2.5">OST/WEST · ZONE · PLANQUADRAT · VIERTEL</text>
+  </g>
+  <text x="60" y="178" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="76" fill="#2f2014">Finden Sie Minden?</text>
+  <text x="64" y="214" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#5a4229">Jeder Stein ist eine Wette.</text>
+</svg>

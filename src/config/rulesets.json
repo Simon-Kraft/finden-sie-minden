@@ -1,0 +1,30 @@
+{
+  "classic-2007": {
+    "id": "classic-2007",
+    "label": "Klassik (2007)",
+    "maxPlayers": 5,
+    "tradesPerPlayer": 1,
+    "colors": [
+      { "key": "yellow", "label": "Gelb", "meaning": "Städte", "categories": ["city_large"], "keepMinStones": 4, "optional": false },
+      { "key": "orange", "label": "Orange", "meaning": "Orte", "categories": ["place"], "keepMinStones": 3, "optional": false },
+      { "key": "green", "label": "Grün", "meaning": "Naturräume", "categories": ["nature", "water"], "keepMinStones": 2, "optional": false },
+      { "key": "blue", "label": "Blau", "meaning": "Profi", "categories": ["sight_expert"], "keepMinStones": 3, "optional": true }
+    ],
+    "endZoneLabel": "orangefarbene Schlussfelder",
+    "finalScoring": { "type": "majority-fields", "winner": 5, "tie": 2 }
+  },
+  "edition-2018": {
+    "id": "edition-2018",
+    "label": "Neuauflage (2018)",
+    "maxPlayers": 6,
+    "tradesPerPlayer": 2,
+    "colors": [
+      { "key": "yellow", "label": "Gelb", "meaning": "Großstädte", "categories": ["city_large"], "keepMinStones": 4, "optional": false },
+      { "key": "red", "label": "Rot", "meaning": "Städte", "categories": ["place"], "keepMinStones": 3, "optional": false },
+      { "key": "blue", "label": "Blau", "meaning": "Gewässer & Naturräume", "categories": ["nature", "water"], "keepMinStones": 2, "optional": false },
+      { "key": "purple", "label": "Lila", "meaning": "Sehenswürdigkeiten", "categories": ["sight_expert"], "keepMinStones": 2, "optional": true }
+    ],
+    "endZoneLabel": "dunkelblaue Felder",
+    "finalScoring": { "type": "ranked-points", "first": 3, "second": 2, "tiedFirst": 2, "tiedSecond": 1, "setBonus": 3 }
+  }
+}

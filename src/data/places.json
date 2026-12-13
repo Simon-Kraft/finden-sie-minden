@@ -1,0 +1,4118 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.5233,
+        "lon": 13.4138
+      }
+    ],
+    "wikidata": "Q31910788"
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.5503,
+        "lon": 9.9922,
+        "note": "Rathaus (westlich 10°E)",
+        "note_en": "City hall (west of 10°E)"
+      },
+      {
+        "lat": 53.553,
+        "lon": 10.0067,
+        "note": "Hauptbahnhof/St. Georg (östlich 10°E)",
+        "note_en": "Central station/St. Georg (east of 10°E)"
+      }
+    ],
+    "wikidata": "Q32051501"
+  },
+  {
+    "id": "muenchen",
+    "name": "München",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.1375,
+        "lon": 11.575
+      }
+    ],
+    "wikidata": "Q1726"
+  },
+  {
+    "id": "koeln",
+    "name": "Köln",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.9422,
+        "lon": 6.9578
+      }
+    ],
+    "wikidata": "Q365"
+  },
+  {
+    "id": "frankfurt-am-main",
+    "name": "Frankfurt am Main",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.1106,
+        "lon": 8.6822
+      }
+    ],
+    "wikidata": "Q1794"
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.7775,
+        "lon": 9.18
+      }
+    ],
+    "wikidata": "Q1022"
+  },
+  {
+    "id": "duesseldorf",
+    "name": "Düsseldorf",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.2256,
+        "lon": 6.7767
+      }
+    ],
+    "wikidata": "Q1718"
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.3396,
+        "lon": 12.3713
+      }
+    ],
+    "wikidata": "Q2079"
+  },
+  {
+    "id": "dortmund",
+    "name": "Dortmund",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.5139,
+        "lon": 7.4653
+      }
+    ],
+    "wikidata": "Q1295"
+  },
+  {
+    "id": "essen",
+    "name": "Essen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.4508,
+        "lon": 7.0131
+      }
+    ],
+    "wikidata": "Q2066"
+  },
+  {
+    "id": "bremen",
+    "name": "Bremen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.0758,
+        "lon": 8.8072
+      }
+    ],
+    "wikidata": "Q24879"
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.0509,
+        "lon": 13.7383
+      }
+    ],
+    "wikidata": "Q1731"
+  },
+  {
+    "id": "hannover",
+    "name": "Hannover",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.3736,
+        "lon": 9.7371
+      }
+    ],
+    "wikidata": "Q32052205"
+  },
+  {
+    "id": "nuernberg",
+    "name": "Nürnberg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.4539,
+        "lon": 11.0775
+      }
+    ],
+    "wikidata": "Q2090"
+  },
+  {
+    "id": "duisburg",
+    "name": "Duisburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.4322,
+        "lon": 6.7611
+      }
+    ],
+    "wikidata": "Q2100"
+  },
+  {
+    "id": "bochum",
+    "name": "Bochum",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.4833,
+        "lon": 7.2167
+      }
+    ],
+    "wikidata": "Q2103"
+  },
+  {
+    "id": "wuppertal",
+    "name": "Wuppertal",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.2667,
+        "lon": 7.1833
+      }
+    ],
+    "wikidata": "Q2107"
+  },
+  {
+    "id": "bielefeld",
+    "name": "Bielefeld",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.0215,
+        "lon": 8.5353
+      }
+    ],
+    "wikidata": "Q31912389"
+  },
+  {
+    "id": "bonn",
+    "name": "Bonn",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.7353,
+        "lon": 7.1022
+      }
+    ],
+    "wikidata": "Q586"
+  },
+  {
+    "id": "muenster",
+    "name": "Münster",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.9625,
+        "lon": 7.6256
+      }
+    ],
+    "wikidata": "Q2742"
+  },
+  {
+    "id": "mannheim",
+    "name": "Mannheim",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.4878,
+        "lon": 8.4661
+      }
+    ],
+    "wikidata": "Q2119"
+  },
+  {
+    "id": "karlsruhe",
+    "name": "Karlsruhe",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.0167,
+        "lon": 8.4
+      }
+    ],
+    "wikidata": "Q1040"
+  },
+  {
+    "id": "augsburg",
+    "name": "Augsburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.3689,
+        "lon": 10.8978
+      }
+    ],
+    "wikidata": "Q2749"
+  },
+  {
+    "id": "wiesbaden",
+    "name": "Wiesbaden",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.0821,
+        "lon": 8.2414
+      }
+    ],
+    "wikidata": "Q18334249"
+  },
+  {
+    "id": "moenchengladbach",
+    "name": "Mönchengladbach",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.2,
+        "lon": 6.4333
+      }
+    ],
+    "wikidata": "Q2758"
+  },
+  {
+    "id": "gelsenkirchen",
+    "name": "Gelsenkirchen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.5103,
+        "lon": 7.0942
+      }
+    ],
+    "wikidata": "Q2765"
+  },
+  {
+    "id": "aachen",
+    "name": "Aachen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.7762,
+        "lon": 6.0838
+      }
+    ],
+    "wikidata": "Q1017"
+  },
+  {
+    "id": "braunschweig",
+    "name": "Braunschweig",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.2692,
+        "lon": 10.5211
+      }
+    ],
+    "wikidata": "Q2773"
+  },
+  {
+    "id": "kiel",
+    "name": "Kiel",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 54.3233,
+        "lon": 10.1394
+      }
+    ],
+    "wikidata": "Q1707"
+  },
+  {
+    "id": "chemnitz",
+    "name": "Chemnitz",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.8324,
+        "lon": 12.9189
+      }
+    ],
+    "wikidata": "Q2795"
+  },
+  {
+    "id": "halle-saale",
+    "name": "Halle (Saale)",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.4828,
+        "lon": 11.9697
+      }
+    ],
+    "wikidata": "Q2814"
+  },
+  {
+    "id": "magdeburg",
+    "name": "Magdeburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.1243,
+        "lon": 11.6322
+      }
+    ],
+    "wikidata": "Q32116077"
+  },
+  {
+    "id": "freiburg-im-breisgau",
+    "name": "Freiburg im Breisgau",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 47.995,
+        "lon": 7.85
+      }
+    ],
+    "wikidata": "Q2833"
+  },
+  {
+    "id": "krefeld",
+    "name": "Krefeld",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.3333,
+        "lon": 6.5667
+      }
+    ],
+    "wikidata": "Q2805"
+  },
+  {
+    "id": "mainz",
+    "name": "Mainz",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.9988,
+        "lon": 8.274,
+        "note": "Dom/Altstadt (südlich 50°N)",
+        "note_en": "Cathedral/old town (south of 50°N)"
+      },
+      {
+        "lat": 50.005,
+        "lon": 8.262,
+        "note": "Innenstadt/Hauptbahnhof (nördlich 50°N)",
+        "note_en": "City centre/central station (north of 50°N)"
+      }
+    ],
+    "wikidata": "Q1720"
+  },
+  {
+    "id": "luebeck",
+    "name": "Lübeck",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.8697,
+        "lon": 10.6864
+      }
+    ],
+    "wikidata": "Q2843"
+  },
+  {
+    "id": "erfurt",
+    "name": "Erfurt",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.9787,
+        "lon": 11.0328
+      }
+    ],
+    "wikidata": "Q31997476"
+  },
+  {
+    "id": "rostock",
+    "name": "Rostock",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 54.0833,
+        "lon": 12.1333
+      }
+    ],
+    "wikidata": "Q2861"
+  },
+  {
+    "id": "kassel",
+    "name": "Kassel",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.3158,
+        "lon": 9.4979
+      }
+    ],
+    "wikidata": "Q2865"
+  },
+  {
+    "id": "potsdam",
+    "name": "Potsdam",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.3989,
+        "lon": 13.0657
+      }
+    ],
+    "wikidata": "Q32233930"
+  },
+  {
+    "id": "saarbruecken",
+    "name": "Saarbrücken",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.2333,
+        "lon": 7
+      }
+    ],
+    "wikidata": "Q1724"
+  },
+  {
+    "id": "osnabrueck",
+    "name": "Osnabrück",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.2789,
+        "lon": 8.0431
+      }
+    ],
+    "wikidata": "Q2916"
+  },
+  {
+    "id": "darmstadt",
+    "name": "Darmstadt",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.8719,
+        "lon": 8.6484
+      }
+    ],
+    "wikidata": "Q31944710"
+  },
+  {
+    "id": "heidelberg",
+    "name": "Heidelberg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.4075,
+        "lon": 8.6906
+      }
+    ],
+    "wikidata": "Q2966"
+  },
+  {
+    "id": "regensburg",
+    "name": "Regensburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.0195,
+        "lon": 12.0975
+      }
+    ],
+    "wikidata": "Q116875405"
+  },
+  {
+    "id": "paderborn",
+    "name": "Paderborn",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.7167,
+        "lon": 8.7667
+      }
+    ],
+    "wikidata": "Q2971"
+  },
+  {
+    "id": "ingolstadt",
+    "name": "Ingolstadt",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.7653,
+        "lon": 11.4253
+      }
+    ],
+    "wikidata": "Q56875431"
+  },
+  {
+    "id": "wuerzburg",
+    "name": "Würzburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.7925,
+        "lon": 9.933
+      }
+    ],
+    "wikidata": "Q118464900"
+  },
+  {
+    "id": "ulm",
+    "name": "Ulm",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.3986,
+        "lon": 9.9911
+      }
+    ],
+    "wikidata": "Q3012"
+  },
+  {
+    "id": "heilbronn",
+    "name": "Heilbronn",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.1404,
+        "lon": 9.218
+      }
+    ],
+    "wikidata": "Q715"
+  },
+  {
+    "id": "pforzheim",
+    "name": "Pforzheim",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.8909,
+        "lon": 8.703
+      }
+    ],
+    "wikidata": "Q3046"
+  },
+  {
+    "id": "wolfsburg",
+    "name": "Wolfsburg",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.4231,
+        "lon": 10.7872
+      }
+    ],
+    "wikidata": "Q3014"
+  },
+  {
+    "id": "goettingen",
+    "name": "Göttingen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.5339,
+        "lon": 9.9356
+      }
+    ],
+    "wikidata": "Q3033"
+  },
+  {
+    "id": "koblenz",
+    "name": "Koblenz",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.3567,
+        "lon": 7.5932
+      }
+    ],
+    "wikidata": "Q32067931"
+  },
+  {
+    "id": "bremerhaven",
+    "name": "Bremerhaven",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 53.55,
+        "lon": 8.5833
+      }
+    ],
+    "wikidata": "Q2706"
+  },
+  {
+    "id": "erlangen",
+    "name": "Erlangen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.5925,
+        "lon": 11.005
+      }
+    ],
+    "wikidata": "Q3126"
+  },
+  {
+    "id": "jena",
+    "name": "Jena",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.9272,
+        "lon": 11.5864
+      }
+    ],
+    "wikidata": "Q3150"
+  },
+  {
+    "id": "trier",
+    "name": "Trier",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.7557,
+        "lon": 6.6394
+      }
+    ],
+    "wikidata": "Q3138"
+  },
+  {
+    "id": "siegen",
+    "name": "Siegen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.8756,
+        "lon": 8.0167
+      }
+    ],
+    "wikidata": "Q3167"
+  },
+  {
+    "id": "hildesheim",
+    "name": "Hildesheim",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 52.15,
+        "lon": 9.95
+      }
+    ],
+    "wikidata": "Q3185"
+  },
+  {
+    "id": "cottbus",
+    "name": "Cottbus",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.7608,
+        "lon": 14.3319
+      }
+    ],
+    "wikidata": "Q3214"
+  },
+  {
+    "id": "oldenburg",
+    "name": "Oldenburg",
+    "category": "city_large",
+    "hint": "Stadt in Niedersachsen",
+    "solutions": [
+      {
+        "lat": 53.1439,
+        "lon": 8.2139
+      }
+    ],
+    "wikidata": "Q2936"
+  },
+  {
+    "id": "gera",
+    "name": "Gera",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 50.8782,
+        "lon": 12.0824
+      }
+    ],
+    "wikidata": "Q3750"
+  },
+  {
+    "id": "fuerth",
+    "name": "Fürth",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.4772,
+        "lon": 10.9894
+      }
+    ],
+    "wikidata": "Q117336700"
+  },
+  {
+    "id": "hamm",
+    "name": "Hamm",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 51.6802,
+        "lon": 7.8133
+      }
+    ],
+    "wikidata": "Q32051612"
+  },
+  {
+    "id": "ludwigshafen-am-rhein",
+    "name": "Ludwigshafen am Rhein",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 49.4812,
+        "lon": 8.4464
+      }
+    ],
+    "wikidata": "Q32111700"
+  },
+  {
+    "id": "reutlingen",
+    "name": "Reutlingen",
+    "category": "city_large",
+    "solutions": [
+      {
+        "lat": 48.4833,
+        "lon": 9.2167
+      }
+    ],
+    "wikidata": "Q3085"
+  },
+  {
+    "id": "minden",
+    "name": "Minden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.2883,
+        "lon": 8.9167
+      }
+    ],
+    "wikidata": "Q3846"
+  },
+  {
+    "id": "flensburg",
+    "name": "Flensburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.7947,
+        "lon": 9.4339
+      }
+    ],
+    "wikidata": "Q32067909"
+  },
+  {
+    "id": "husum",
+    "name": "Husum",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.4769,
+        "lon": 9.0511
+      }
+    ],
+    "wikidata": "Q21159"
+  },
+  {
+    "id": "schleswig",
+    "name": "Schleswig",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.5153,
+        "lon": 9.5697
+      }
+    ],
+    "wikidata": "Q501661"
+  },
+  {
+    "id": "neumuenster",
+    "name": "Neumünster",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.0714,
+        "lon": 9.99
+      }
+    ],
+    "wikidata": "Q3879"
+  },
+  {
+    "id": "itzehoe",
+    "name": "Itzehoe",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.925,
+        "lon": 9.5164
+      }
+    ],
+    "wikidata": "Q16073"
+  },
+  {
+    "id": "cuxhaven",
+    "name": "Cuxhaven",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.8667,
+        "lon": 8.7
+      }
+    ],
+    "wikidata": "Q4197"
+  },
+  {
+    "id": "stade",
+    "name": "Stade",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.6008,
+        "lon": 9.4764
+      }
+    ],
+    "wikidata": "Q6949"
+  },
+  {
+    "id": "lueneburg",
+    "name": "Lüneburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.2525,
+        "lon": 10.4144
+      }
+    ],
+    "wikidata": "Q3920"
+  },
+  {
+    "id": "celle",
+    "name": "Celle",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.6256,
+        "lon": 10.0825
+      }
+    ],
+    "wikidata": "Q3933"
+  },
+  {
+    "id": "wismar",
+    "name": "Wismar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.8913,
+        "lon": 11.4661
+      }
+    ],
+    "wikidata": "Q137915100"
+  },
+  {
+    "id": "stralsund",
+    "name": "Stralsund",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.3092,
+        "lon": 13.0819
+      }
+    ],
+    "wikidata": "Q4065"
+  },
+  {
+    "id": "greifswald",
+    "name": "Greifswald",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.0833,
+        "lon": 13.3833
+      }
+    ],
+    "wikidata": "Q4098"
+  },
+  {
+    "id": "neubrandenburg",
+    "name": "Neubrandenburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.5574,
+        "lon": 13.2603
+      }
+    ],
+    "wikidata": "Q137913903"
+  },
+  {
+    "id": "schwerin",
+    "name": "Schwerin",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.6313,
+        "lon": 11.4092
+      }
+    ],
+    "wikidata": "Q32293144"
+  },
+  {
+    "id": "guestrow",
+    "name": "Güstrow",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.7932,
+        "lon": 12.1764
+      }
+    ],
+    "wikidata": "Q137912809"
+  },
+  {
+    "id": "frankfurt-oder",
+    "name": "Frankfurt (Oder)",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.3421,
+        "lon": 14.5517
+      }
+    ],
+    "wikidata": "Q4024"
+  },
+  {
+    "id": "brandenburg-an-der-havel",
+    "name": "Brandenburg an der Havel",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.4141,
+        "lon": 12.5541
+      }
+    ],
+    "wikidata": "Q3931"
+  },
+  {
+    "id": "stendal",
+    "name": "Stendal",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.6069,
+        "lon": 11.8586
+      }
+    ],
+    "wikidata": "Q49278247"
+  },
+  {
+    "id": "lutherstadt-wittenberg",
+    "name": "Lutherstadt Wittenberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.8671,
+        "lon": 12.6484
+      }
+    ],
+    "wikidata": "Q6837"
+  },
+  {
+    "id": "dessau",
+    "name": "Dessau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.8342,
+        "lon": 12.2461
+      }
+    ],
+    "wikidata": "Q487070"
+  },
+  {
+    "id": "quedlinburg",
+    "name": "Quedlinburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.7917,
+        "lon": 11.1472
+      }
+    ],
+    "wikidata": "Q40623"
+  },
+  {
+    "id": "wernigerode",
+    "name": "Wernigerode",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.835,
+        "lon": 10.7853
+      }
+    ],
+    "wikidata": "Q15982"
+  },
+  {
+    "id": "goslar",
+    "name": "Goslar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.906,
+        "lon": 10.4292
+      }
+    ],
+    "wikidata": "Q3896"
+  },
+  {
+    "id": "nordhausen",
+    "name": "Nordhausen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.505,
+        "lon": 10.7911
+      }
+    ],
+    "wikidata": "Q7033"
+  },
+  {
+    "id": "eisenach",
+    "name": "Eisenach",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9747,
+        "lon": 10.3244
+      }
+    ],
+    "wikidata": "Q7070"
+  },
+  {
+    "id": "weimar",
+    "name": "Weimar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9811,
+        "lon": 11.3294
+      }
+    ],
+    "wikidata": "Q3955"
+  },
+  {
+    "id": "gotha",
+    "name": "Gotha",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9494,
+        "lon": 10.7014
+      }
+    ],
+    "wikidata": "Q6986"
+  },
+  {
+    "id": "coburg",
+    "name": "Coburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.2581,
+        "lon": 10.9645
+      }
+    ],
+    "wikidata": "Q118396558"
+  },
+  {
+    "id": "bamberg",
+    "name": "Bamberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.8917,
+        "lon": 10.8917
+      }
+    ],
+    "wikidata": "Q3936"
+  },
+  {
+    "id": "bayreuth",
+    "name": "Bayreuth",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.9427,
+        "lon": 11.5763
+      }
+    ],
+    "wikidata": "Q117804450"
+  },
+  {
+    "id": "hof",
+    "name": "Hof",
+    "category": "place",
+    "hint": "Stadt in Bayern",
+    "solutions": [
+      {
+        "lat": 50.3167,
+        "lon": 11.9167
+      }
+    ],
+    "wikidata": "Q6938"
+  },
+  {
+    "id": "plauen",
+    "name": "Plauen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.495,
+        "lon": 12.1383
+      }
+    ],
+    "wikidata": "Q3952"
+  },
+  {
+    "id": "goerlitz",
+    "name": "Görlitz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.155,
+        "lon": 14.9883
+      }
+    ],
+    "wikidata": "Q4077"
+  },
+  {
+    "id": "bautzen",
+    "name": "Bautzen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.1814,
+        "lon": 14.4239
+      }
+    ],
+    "wikidata": "Q14835"
+  },
+  {
+    "id": "meissen",
+    "name": "Meißen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.1636,
+        "lon": 13.4775
+      }
+    ],
+    "wikidata": "Q8738"
+  },
+  {
+    "id": "freiberg",
+    "name": "Freiberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9119,
+        "lon": 13.3428
+      }
+    ],
+    "wikidata": "Q14819"
+  },
+  {
+    "id": "zittau",
+    "name": "Zittau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.8961,
+        "lon": 14.8072
+      }
+    ],
+    "wikidata": "Q157200"
+  },
+  {
+    "id": "zwickau",
+    "name": "Zwickau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.7189,
+        "lon": 12.4961
+      }
+    ],
+    "wikidata": "Q3778"
+  },
+  {
+    "id": "emden",
+    "name": "Emden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.3669,
+        "lon": 7.2061
+      }
+    ],
+    "wikidata": "Q4174"
+  },
+  {
+    "id": "leer",
+    "name": "Leer",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.2308,
+        "lon": 7.4528
+      }
+    ],
+    "wikidata": "Q15984"
+  },
+  {
+    "id": "wilhelmshaven",
+    "name": "Wilhelmshaven",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.5286,
+        "lon": 8.1056
+      }
+    ],
+    "wikidata": "Q3857"
+  },
+  {
+    "id": "lingen",
+    "name": "Lingen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.5233,
+        "lon": 7.3172
+      }
+    ],
+    "wikidata": "Q4185"
+  },
+  {
+    "id": "nordhorn",
+    "name": "Nordhorn",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.4333,
+        "lon": 7.0667
+      }
+    ],
+    "wikidata": "Q4133"
+  },
+  {
+    "id": "rheine",
+    "name": "Rheine",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.2833,
+        "lon": 7.4333
+      }
+    ],
+    "wikidata": "Q3890"
+  },
+  {
+    "id": "detmold",
+    "name": "Detmold",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.9378,
+        "lon": 8.8833
+      }
+    ],
+    "wikidata": "Q3922"
+  },
+  {
+    "id": "herford",
+    "name": "Herford",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.1146,
+        "lon": 8.6734
+      }
+    ],
+    "wikidata": "Q3971"
+  },
+  {
+    "id": "hameln",
+    "name": "Hameln",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.1031,
+        "lon": 9.36
+      }
+    ],
+    "wikidata": "Q4062"
+  },
+  {
+    "id": "hoexter",
+    "name": "Höxter",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.7772,
+        "lon": 9.395
+      }
+    ],
+    "wikidata": "Q131366937"
+  },
+  {
+    "id": "soest",
+    "name": "Soest",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.5711,
+        "lon": 8.1092
+      }
+    ],
+    "wikidata": "Q6149"
+  },
+  {
+    "id": "marburg",
+    "name": "Marburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.803,
+        "lon": 8.7625
+      }
+    ],
+    "wikidata": "Q32121710"
+  },
+  {
+    "id": "giessen",
+    "name": "Gießen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.5862,
+        "lon": 8.6744
+      }
+    ],
+    "wikidata": "Q139791909"
+  },
+  {
+    "id": "fulda",
+    "name": "Fulda",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.5542,
+        "lon": 9.677
+      }
+    ],
+    "wikidata": "Q122166335"
+  },
+  {
+    "id": "wetzlar",
+    "name": "Wetzlar",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.5667,
+        "lon": 8.5
+      }
+    ],
+    "wikidata": "Q4178"
+  },
+  {
+    "id": "limburg-an-der-lahn",
+    "name": "Limburg an der Lahn",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.3833,
+        "lon": 8.0667
+      }
+    ],
+    "wikidata": "Q16026"
+  },
+  {
+    "id": "worms",
+    "name": "Worms",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.6328,
+        "lon": 8.3592
+      }
+    ],
+    "wikidata": "Q3852"
+  },
+  {
+    "id": "speyer",
+    "name": "Speyer",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.3166,
+        "lon": 8.4336
+      }
+    ],
+    "wikidata": "Q6829"
+  },
+  {
+    "id": "kaiserslautern",
+    "name": "Kaiserslautern",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.4447,
+        "lon": 7.7689
+      }
+    ],
+    "wikidata": "Q3758"
+  },
+  {
+    "id": "idar-oberstein",
+    "name": "Idar-Oberstein",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.7144,
+        "lon": 7.3078
+      }
+    ],
+    "wikidata": "Q32061466"
+  },
+  {
+    "id": "cochem",
+    "name": "Cochem",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.1469,
+        "lon": 7.1667
+      }
+    ],
+    "wikidata": "Q502749"
+  },
+  {
+    "id": "aschaffenburg",
+    "name": "Aschaffenburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.9741,
+        "lon": 9.1494
+      }
+    ],
+    "wikidata": "Q118052365"
+  },
+  {
+    "id": "schweinfurt",
+    "name": "Schweinfurt",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.05,
+        "lon": 10.2333
+      }
+    ],
+    "wikidata": "Q116760957"
+  },
+  {
+    "id": "rothenburg-ob-der-tauber",
+    "name": "Rothenburg ob der Tauber",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.3772,
+        "lon": 10.1789
+      }
+    ],
+    "wikidata": "Q117728366"
+  },
+  {
+    "id": "noerdlingen",
+    "name": "Nördlingen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.8512,
+        "lon": 10.4887
+      }
+    ],
+    "wikidata": "Q33468355"
+  },
+  {
+    "id": "passau",
+    "name": "Passau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.5748,
+        "lon": 13.461
+      }
+    ],
+    "wikidata": "Q4190"
+  },
+  {
+    "id": "landshut",
+    "name": "Landshut",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.5362,
+        "lon": 12.1517
+      }
+    ],
+    "wikidata": "Q33940194"
+  },
+  {
+    "id": "rosenheim",
+    "name": "Rosenheim",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.8561,
+        "lon": 12.1289
+      }
+    ],
+    "wikidata": "Q4007"
+  },
+  {
+    "id": "kempten",
+    "name": "Kempten",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.7271,
+        "lon": 10.3125
+      }
+    ],
+    "wikidata": "Q130542858"
+  },
+  {
+    "id": "lindau",
+    "name": "Lindau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.5458,
+        "lon": 9.6839
+      }
+    ],
+    "wikidata": "Q153969"
+  },
+  {
+    "id": "garmisch-partenkirchen",
+    "name": "Garmisch-Partenkirchen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.4921,
+        "lon": 11.0958
+      }
+    ],
+    "wikidata": "Q32025801"
+  },
+  {
+    "id": "berchtesgaden",
+    "name": "Berchtesgaden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.6322,
+        "lon": 13.0019
+      }
+    ],
+    "wikidata": "Q31910292"
+  },
+  {
+    "id": "fuessen",
+    "name": "Füssen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.569,
+        "lon": 10.7007
+      }
+    ],
+    "wikidata": "Q136696242"
+  },
+  {
+    "id": "memmingen",
+    "name": "Memmingen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.9878,
+        "lon": 10.1811
+      }
+    ],
+    "wikidata": "Q14825"
+  },
+  {
+    "id": "konstanz",
+    "name": "Konstanz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.6628,
+        "lon": 9.176
+      }
+    ],
+    "wikidata": "Q10944349"
+  },
+  {
+    "id": "friedrichshafen",
+    "name": "Friedrichshafen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.6542,
+        "lon": 9.4792
+      }
+    ],
+    "wikidata": "Q4051"
+  },
+  {
+    "id": "tuebingen",
+    "name": "Tübingen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.52,
+        "lon": 9.0556
+      }
+    ],
+    "wikidata": "Q3806"
+  },
+  {
+    "id": "baden-baden",
+    "name": "Baden-Baden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.7619,
+        "lon": 8.2408
+      }
+    ],
+    "wikidata": "Q4100"
+  },
+  {
+    "id": "loerrach",
+    "name": "Lörrach",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.6156,
+        "lon": 7.6614
+      }
+    ],
+    "wikidata": "Q6855"
+  },
+  {
+    "id": "schwaebisch-hall",
+    "name": "Schwäbisch Hall",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.1122,
+        "lon": 9.7375
+      }
+    ],
+    "wikidata": "Q14910"
+  },
+  {
+    "id": "saarlouis",
+    "name": "Saarlouis",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.3167,
+        "lon": 6.75
+      }
+    ],
+    "wikidata": "Q14912"
+  },
+  {
+    "id": "weiden-in-der-oberpfalz",
+    "name": "Weiden in der Oberpfalz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.6735,
+        "lon": 12.1661
+      }
+    ],
+    "wikidata": "Q14803"
+  },
+  {
+    "id": "straubing",
+    "name": "Straubing",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.8813,
+        "lon": 12.5739
+      }
+    ],
+    "wikidata": "Q49278248"
+  },
+  {
+    "id": "neuruppin",
+    "name": "Neuruppin",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.9222,
+        "lon": 12.8
+      }
+    ],
+    "wikidata": "Q16085"
+  },
+  {
+    "id": "eberswalde",
+    "name": "Eberswalde",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.8331,
+        "lon": 13.8331
+      }
+    ],
+    "wikidata": "Q9306"
+  },
+  {
+    "id": "prenzlau",
+    "name": "Prenzlau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.3098,
+        "lon": 13.8627
+      }
+    ],
+    "wikidata": "Q537214"
+  },
+  {
+    "id": "uelzen",
+    "name": "Uelzen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.9647,
+        "lon": 10.5658
+      }
+    ],
+    "wikidata": "Q15989"
+  },
+  {
+    "id": "salzwedel",
+    "name": "Salzwedel",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.85,
+        "lon": 11.15
+      }
+    ],
+    "wikidata": "Q486985"
+  },
+  {
+    "id": "bad-hersfeld",
+    "name": "Bad Hersfeld",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.8683,
+        "lon": 9.7067
+      }
+    ],
+    "wikidata": "Q16145"
+  },
+  {
+    "id": "hann-muenden",
+    "name": "Hann. Münden",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.4167,
+        "lon": 9.65
+      }
+    ],
+    "wikidata": "Q165380"
+  },
+  {
+    "id": "ansbach",
+    "name": "Ansbach",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.3029,
+        "lon": 10.5722
+      }
+    ],
+    "wikidata": "Q117751859"
+  },
+  {
+    "id": "deggendorf",
+    "name": "Deggendorf",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.8409,
+        "lon": 12.9607
+      }
+    ],
+    "wikidata": "Q34283818"
+  },
+  {
+    "id": "sonneberg",
+    "name": "Sonneberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.3575,
+        "lon": 11.1692
+      }
+    ],
+    "wikidata": "Q121789801"
+  },
+  {
+    "id": "suhl",
+    "name": "Suhl",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.6106,
+        "lon": 10.6931
+      }
+    ],
+    "wikidata": "Q14891"
+  },
+  {
+    "id": "halberstadt",
+    "name": "Halberstadt",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.8958,
+        "lon": 11.0467
+      }
+    ],
+    "wikidata": "Q7072"
+  },
+  {
+    "id": "hoyerswerda",
+    "name": "Hoyerswerda",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.4331,
+        "lon": 14.25
+      }
+    ],
+    "wikidata": "Q14904"
+  },
+  {
+    "id": "wittenberge",
+    "name": "Wittenberge",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.0054,
+        "lon": 11.7503
+      }
+    ],
+    "wikidata": "Q541956"
+  },
+  {
+    "id": "aurich",
+    "name": "Aurich",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.4714,
+        "lon": 7.4836
+      }
+    ],
+    "wikidata": "Q14839"
+  },
+  {
+    "id": "meppen",
+    "name": "Meppen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.6906,
+        "lon": 7.291
+      }
+    ],
+    "wikidata": "Q15977"
+  },
+  {
+    "id": "arnsberg",
+    "name": "Arnsberg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.3967,
+        "lon": 8.0644
+      }
+    ],
+    "wikidata": "Q3912"
+  },
+  {
+    "id": "lippstadt",
+    "name": "Lippstadt",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.6667,
+        "lon": 8.35
+      }
+    ],
+    "wikidata": "Q3943"
+  },
+  {
+    "id": "offenburg",
+    "name": "Offenburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.4708,
+        "lon": 7.9408
+      }
+    ],
+    "wikidata": "Q4044"
+  },
+  {
+    "id": "villingen-schwenningen",
+    "name": "Villingen-Schwenningen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.0632,
+        "lon": 8.493
+      }
+    ],
+    "wikidata": "Q3865"
+  },
+  {
+    "id": "aalen",
+    "name": "Aalen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.8378,
+        "lon": 10.0933
+      }
+    ]
+  },
+  {
+    "id": "pirna",
+    "name": "Pirna",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.9622,
+        "lon": 13.9403
+      }
+    ],
+    "wikidata": "Q6477"
+  },
+  {
+    "id": "torgau",
+    "name": "Torgau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.5603,
+        "lon": 13.0056
+      }
+    ],
+    "wikidata": "Q12062"
+  },
+  {
+    "id": "naumburg",
+    "name": "Naumburg",
+    "category": "place",
+    "hint": "Stadt in Sachsen-Anhalt",
+    "solutions": [
+      {
+        "lat": 51.1521,
+        "lon": 11.8098
+      }
+    ],
+    "wikidata": "Q15986"
+  },
+  {
+    "id": "brocken",
+    "name": "Brocken",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 51.7991,
+        "lon": 10.6156
+      }
+    ],
+    "wikidata": "Q155721"
+  },
+  {
+    "id": "zugspitze",
+    "name": "Zugspitze",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 47.4211,
+        "lon": 10.9854
+      }
+    ],
+    "wikidata": "Q3375"
+  },
+  {
+    "id": "feldberg",
+    "name": "Feldberg",
+    "category": "nature",
+    "hint": "Berg im Schwarzwald",
+    "solutions": [
+      {
+        "lat": 47.8739,
+        "lon": 8.0039
+      }
+    ],
+    "wikidata": "Q316401"
+  },
+  {
+    "id": "grosser-arber",
+    "name": "Großer Arber",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 49.1125,
+        "lon": 13.1362
+      }
+    ],
+    "wikidata": "Q260073"
+  },
+  {
+    "id": "fichtelberg",
+    "name": "Fichtelberg",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 50.4294,
+        "lon": 12.9542
+      }
+    ],
+    "wikidata": "Q164561"
+  },
+  {
+    "id": "wasserkuppe",
+    "name": "Wasserkuppe",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 50.4981,
+        "lon": 9.9378
+      }
+    ],
+    "wikidata": "Q247726"
+  },
+  {
+    "id": "watzmann",
+    "name": "Watzmann",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 47.5544,
+        "lon": 12.9219
+      }
+    ],
+    "wikidata": "Q163919"
+  },
+  {
+    "id": "kahler-asten",
+    "name": "Kahler Asten",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 51.1794,
+        "lon": 8.4889
+      }
+    ],
+    "wikidata": "Q561875"
+  },
+  {
+    "id": "grosser-feldberg",
+    "name": "Großer Feldberg",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 50.2319,
+        "lon": 8.4573
+      }
+    ],
+    "wikidata": "Q677873"
+  },
+  {
+    "id": "hohe-acht",
+    "name": "Hohe Acht",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 50.3858,
+        "lon": 7.0111
+      }
+    ],
+    "wikidata": "Q315110"
+  },
+  {
+    "id": "drachenfels",
+    "name": "Drachenfels",
+    "category": "nature",
+    "hint": "Berg im Siebengebirge",
+    "solutions": [
+      {
+        "lat": 50.6653,
+        "lon": 7.2097
+      }
+    ],
+    "wikidata": "Q703922"
+  },
+  {
+    "id": "grosser-inselsberg",
+    "name": "Großer Inselsberg",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 50.8512,
+        "lon": 10.4665
+      }
+    ],
+    "wikidata": "Q1548714"
+  },
+  {
+    "id": "erbeskopf",
+    "name": "Erbeskopf",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 49.7302,
+        "lon": 7.0912
+      }
+    ],
+    "wikidata": "Q314903"
+  },
+  {
+    "id": "wendelstein",
+    "name": "Wendelstein",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 47.7028,
+        "lon": 12.0122
+      }
+    ],
+    "wikidata": "Q819671"
+  },
+  {
+    "id": "hornisgrinde",
+    "name": "Hornisgrinde",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 48.6069,
+        "lon": 8.2025
+      }
+    ],
+    "wikidata": "Q650402"
+  },
+  {
+    "id": "belchen",
+    "name": "Belchen",
+    "category": "nature",
+    "hint": "Berg im Schwarzwald",
+    "solutions": [
+      {
+        "lat": 47.8225,
+        "lon": 7.8336
+      }
+    ],
+    "wikidata": "Q515385"
+  },
+  {
+    "id": "hesselberg",
+    "name": "Hesselberg",
+    "category": "nature",
+    "hint": "Berg",
+    "solutions": [
+      {
+        "lat": 49.0686,
+        "lon": 10.5261
+      }
+    ],
+    "wikidata": "Q880238"
+  },
+  {
+    "id": "sylt",
+    "name": "Sylt",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.9,
+        "lon": 8.3333
+      }
+    ],
+    "wikidata": "Q3107"
+  },
+  {
+    "id": "ruegen",
+    "name": "Rügen",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.45,
+        "lon": 13.4
+      }
+    ],
+    "wikidata": "Q3237"
+  },
+  {
+    "id": "fehmarn",
+    "name": "Fehmarn",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.4728,
+        "lon": 11.1489
+      }
+    ],
+    "wikidata": "Q32002824"
+  },
+  {
+    "id": "helgoland",
+    "name": "Helgoland",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.1825,
+        "lon": 7.8853
+      }
+    ],
+    "wikidata": "Q3129772"
+  },
+  {
+    "id": "usedom",
+    "name": "Usedom",
+    "category": "nature",
+    "hint": "Insel (deutscher Teil)",
+    "solutions": [
+      {
+        "lat": 53.9333,
+        "lon": 14.0833
+      }
+    ],
+    "wikidata": "Q3255"
+  },
+  {
+    "id": "norderney",
+    "name": "Norderney",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 53.7072,
+        "lon": 7.1469
+      }
+    ],
+    "wikidata": "Q23968"
+  },
+  {
+    "id": "borkum",
+    "name": "Borkum",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 53.5881,
+        "lon": 6.6697
+      }
+    ],
+    "wikidata": "Q17075271"
+  },
+  {
+    "id": "foehr",
+    "name": "Föhr",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.7167,
+        "lon": 8.5
+      }
+    ],
+    "wikidata": "Q3127"
+  },
+  {
+    "id": "amrum",
+    "name": "Amrum",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.6489,
+        "lon": 8.3603
+      }
+    ],
+    "wikidata": "Q20706604"
+  },
+  {
+    "id": "hiddensee",
+    "name": "Hiddensee",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54.54,
+        "lon": 13.0928
+      }
+    ],
+    "wikidata": "Q9291971"
+  },
+  {
+    "id": "poel",
+    "name": "Poel",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 54,
+        "lon": 11.4333
+      }
+    ],
+    "wikidata": "Q17113581"
+  },
+  {
+    "id": "mainau",
+    "name": "Mainau",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 47.705,
+        "lon": 9.1953
+      }
+    ],
+    "wikidata": "Q165401"
+  },
+  {
+    "id": "reichenau",
+    "name": "Reichenau",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 47.6931,
+        "lon": 9.0631
+      }
+    ],
+    "wikidata": "Q156439"
+  },
+  {
+    "id": "herreninsel",
+    "name": "Herreninsel",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 47.8606,
+        "lon": 12.3981
+      }
+    ],
+    "wikidata": "Q694888"
+  },
+  {
+    "id": "juist",
+    "name": "Juist",
+    "category": "nature",
+    "hint": "Insel",
+    "solutions": [
+      {
+        "lat": 53.6792,
+        "lon": 6.9964
+      }
+    ],
+    "wikidata": "Q17075627"
+  },
+  {
+    "id": "spreewald",
+    "name": "Spreewald",
+    "category": "nature",
+    "hint": "Landschaft",
+    "solutions": [
+      {
+        "lat": 51.88,
+        "lon": 14.1667
+      }
+    ],
+    "wikidata": "Q148859"
+  },
+  {
+    "id": "lueneburger-heide",
+    "name": "Lüneburger Heide",
+    "category": "nature",
+    "hint": "Landschaft",
+    "solutions": [
+      {
+        "lat": 53.1672,
+        "lon": 9.9375,
+        "note": "Wilseder Berg (westlich 10°E)",
+        "note_en": "Wilseder Berg (west of 10°E)"
+      },
+      {
+        "lat": 52.85,
+        "lon": 10.1,
+        "note": "Südheide (östlich 10°E)",
+        "note_en": "Southern heath (east of 10°E)"
+      }
+    ],
+    "wikidata": "Q1971162"
+  },
+  {
+    "id": "saechsische-schweiz",
+    "name": "Sächsische Schweiz",
+    "category": "nature",
+    "hint": "Landschaft",
+    "solutions": [
+      {
+        "lat": 50.9204,
+        "lon": 14.1435
+      }
+    ],
+    "wikidata": "Q159539"
+  },
+  {
+    "id": "kaiserstuhl",
+    "name": "Kaiserstuhl",
+    "category": "nature",
+    "hint": "Gebirge",
+    "solutions": [
+      {
+        "lat": 48.0964,
+        "lon": 7.6725
+      }
+    ],
+    "wikidata": "Q23826203"
+  },
+  {
+    "id": "altes-land",
+    "name": "Altes Land",
+    "category": "nature",
+    "hint": "Landschaft",
+    "solutions": [
+      {
+        "lat": 53.5333,
+        "lon": 9.6667
+      }
+    ],
+    "wikidata": "Q375953"
+  },
+  {
+    "id": "darss",
+    "name": "Darß",
+    "category": "nature",
+    "hint": "Halbinsel",
+    "solutions": [
+      {
+        "lat": 54.4167,
+        "lon": 12.5333
+      }
+    ],
+    "wikidata": "Q694117"
+  },
+  {
+    "id": "teutoburger-wald",
+    "name": "Teutoburger Wald",
+    "category": "nature",
+    "hint": "Mittelgebirge",
+    "solutions": [
+      {
+        "lat": 51.9117,
+        "lon": 8.8394,
+        "note": "Grotenburg (südlich 52°N)",
+        "note_en": "Grotenburg (south of 52°N)"
+      },
+      {
+        "lat": 52.15,
+        "lon": 8.35,
+        "note": "bei Halle (Westf.) (nördlich 52°N)",
+        "note_en": "near Halle (Westf.) (north of 52°N)"
+      }
+    ],
+    "wikidata": "Q109773"
+  },
+  {
+    "id": "vogelsberg",
+    "name": "Vogelsberg",
+    "category": "nature",
+    "hint": "Mittelgebirge",
+    "solutions": [
+      {
+        "lat": 50.5333,
+        "lon": 9.2333
+      }
+    ],
+    "wikidata": "Q317074"
+  },
+  {
+    "id": "kyffhaeuser",
+    "name": "Kyffhäuser",
+    "category": "nature",
+    "hint": "Mittelgebirge",
+    "solutions": [
+      {
+        "lat": 51.4136,
+        "lon": 11.1083
+      }
+    ],
+    "wikidata": "Q31323463"
+  },
+  {
+    "id": "koenigsstuhl",
+    "name": "Königsstuhl",
+    "category": "nature",
+    "hint": "Kreidefelsen",
+    "solutions": [
+      {
+        "lat": 54.5731,
+        "lon": 13.6625
+      }
+    ],
+    "wikidata": "Q315124"
+  },
+  {
+    "id": "schorfheide",
+    "name": "Schorfheide",
+    "category": "nature",
+    "hint": "Waldgebiet",
+    "solutions": [
+      {
+        "lat": 52.95,
+        "lon": 13.6167
+      }
+    ],
+    "wikidata": "Q13218918"
+  },
+  {
+    "id": "oderbruch",
+    "name": "Oderbruch",
+    "category": "nature",
+    "hint": "Landschaft",
+    "solutions": [
+      {
+        "lat": 52.7,
+        "lon": 14.25
+      }
+    ],
+    "wikidata": "Q26577"
+  },
+  {
+    "id": "hainich",
+    "name": "Hainich",
+    "category": "nature",
+    "hint": "Waldgebiet",
+    "solutions": [
+      {
+        "lat": 51.1055,
+        "lon": 10.4267
+      }
+    ],
+    "wikidata": "Q60603553"
+  },
+  {
+    "id": "wutachschlucht",
+    "name": "Wutachschlucht",
+    "category": "nature",
+    "hint": "Schlucht",
+    "solutions": [
+      {
+        "lat": 47.8582,
+        "lon": 8.3706
+      }
+    ],
+    "wikidata": "Q60675211"
+  },
+  {
+    "id": "partnachklamm",
+    "name": "Partnachklamm",
+    "category": "nature",
+    "hint": "Schlucht",
+    "solutions": [
+      {
+        "lat": 47.4628,
+        "lon": 11.1241
+      }
+    ],
+    "wikidata": "Q453805"
+  },
+  {
+    "id": "bodensee",
+    "name": "Bodensee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.65,
+        "lon": 9.3167
+      }
+    ],
+    "wikidata": "Q4127"
+  },
+  {
+    "id": "chiemsee",
+    "name": "Chiemsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8794,
+        "lon": 12.4402
+      }
+    ],
+    "wikidata": "Q60786906"
+  },
+  {
+    "id": "mueritz",
+    "name": "Müritz",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.4167,
+        "lon": 12.6833
+      }
+    ],
+    "wikidata": "Q3369"
+  },
+  {
+    "id": "starnberger-see",
+    "name": "Starnberger See",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 47.9039,
+        "lon": 11.3072
+      }
+    ],
+    "wikidata": "Q131615"
+  },
+  {
+    "id": "ammersee",
+    "name": "Ammersee",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 48,
+        "lon": 11.1167
+      }
+    ],
+    "wikidata": "Q17283152"
+  },
+  {
+    "id": "steinhuder-meer",
+    "name": "Steinhuder Meer",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.4667,
+        "lon": 9.3333
+      }
+    ],
+    "wikidata": "Q165782"
+  },
+  {
+    "id": "schweriner-see",
+    "name": "Schweriner See",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 53.7167,
+        "lon": 11.4667
+      }
+    ],
+    "wikidata": "Q311217"
+  },
+  {
+    "id": "edersee",
+    "name": "Edersee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 51.1789,
+        "lon": 9.0014
+      }
+    ],
+    "wikidata": "Q693343"
+  },
+  {
+    "id": "duemmer",
+    "name": "Dümmer",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.5108,
+        "lon": 8.3339
+      }
+    ],
+    "wikidata": "Q60685797"
+  },
+  {
+    "id": "tegernsee",
+    "name": "Tegernsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.7123,
+        "lon": 11.7582
+      }
+    ],
+    "wikidata": "Q33505799"
+  },
+  {
+    "id": "koenigssee",
+    "name": "Königssee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.55,
+        "lon": 12.975
+      }
+    ],
+    "wikidata": "Q156715"
+  },
+  {
+    "id": "titisee",
+    "name": "Titisee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8933,
+        "lon": 8.1461
+      }
+    ],
+    "wikidata": "Q700097"
+  },
+  {
+    "id": "grosser-ploener-see",
+    "name": "Großer Plöner See",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 54.1303,
+        "lon": 10.4142
+      }
+    ],
+    "wikidata": "Q527798"
+  },
+  {
+    "id": "moehnesee",
+    "name": "Möhnesee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 51.4958,
+        "lon": 8.1306
+      }
+    ],
+    "wikidata": "Q11140"
+  },
+  {
+    "id": "laacher-see",
+    "name": "Laacher See",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 50.4125,
+        "lon": 7.27
+      }
+    ],
+    "wikidata": "Q549267"
+  },
+  {
+    "id": "walchensee",
+    "name": "Walchensee",
+    "category": "water",
+    "solutions": [
+      {
+        "lat": 47.5939,
+        "lon": 11.3461
+      }
+    ],
+    "wikidata": "Q174645"
+  },
+  {
+    "id": "scharmuetzelsee",
+    "name": "Scharmützelsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.2436,
+        "lon": 14.0508
+      }
+    ],
+    "wikidata": "Q2231396"
+  },
+  {
+    "id": "jadebusen",
+    "name": "Jadebusen",
+    "category": "water",
+    "hint": "Meeresbucht",
+    "solutions": [
+      {
+        "lat": 53.4783,
+        "lon": 8.2014
+      }
+    ],
+    "wikidata": "Q504571"
+  },
+  {
+    "id": "kieler-foerde",
+    "name": "Kieler Förde",
+    "category": "water",
+    "hint": "Meeresbucht",
+    "solutions": [
+      {
+        "lat": 54.3678,
+        "lon": 10.1731
+      }
+    ],
+    "wikidata": "Q656855"
+  },
+  {
+    "id": "schlei",
+    "name": "Schlei",
+    "category": "water",
+    "hint": "Meeresarm",
+    "solutions": [
+      {
+        "lat": 54.52,
+        "lon": 9.6,
+        "note": "bei Schleswig (westlich 10°E)",
+        "note_en": "near Schleswig (west of 10°E)"
+      },
+      {
+        "lat": 54.672,
+        "lon": 10.035,
+        "note": "Schleimünde (östlich 10°E)",
+        "note_en": "Schleimünde (east of 10°E)"
+      }
+    ],
+    "wikidata": "Q312433"
+  },
+  {
+    "id": "stettiner-haff",
+    "name": "Stettiner Haff",
+    "category": "water",
+    "hint": "Lagune (deutscher Teil)",
+    "solutions": [
+      {
+        "lat": 53.76,
+        "lon": 14.1,
+        "note": "Kleines Haff, deutscher Teil",
+        "note_en": "Small Lagoon, German part"
+      }
+    ],
+    "wikidata": "Q161385"
+  },
+  {
+    "id": "greifswalder-bodden",
+    "name": "Greifswalder Bodden",
+    "category": "water",
+    "hint": "Meeresbucht",
+    "solutions": [
+      {
+        "lat": 54.2228,
+        "lon": 13.5467
+      }
+    ],
+    "wikidata": "Q647879"
+  },
+  {
+    "id": "dollart",
+    "name": "Dollart",
+    "category": "water",
+    "hint": "Meeresbucht",
+    "solutions": [
+      {
+        "lat": 53.2589,
+        "lon": 7.2669
+      }
+    ],
+    "wikidata": "Q1235689"
+  },
+  {
+    "id": "rursee",
+    "name": "Rursee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 50.6372,
+        "lon": 6.441
+      }
+    ],
+    "wikidata": "Q463712"
+  },
+  {
+    "id": "senftenberger-see",
+    "name": "Senftenberger See",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 51.5,
+        "lon": 14.0167
+      }
+    ],
+    "wikidata": "Q149660"
+  },
+  {
+    "id": "eibsee",
+    "name": "Eibsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.4578,
+        "lon": 10.9731
+      }
+    ],
+    "wikidata": "Q259699"
+  },
+  {
+    "id": "donauquelle",
+    "name": "Donauquelle",
+    "name_en": "Source of the Danube",
+    "category": "water",
+    "hint": "Flussquelle",
+    "solutions": [
+      {
+        "lat": 47.9518,
+        "lon": 8.5025
+      }
+    ],
+    "wikidata": "Q1240986"
+  },
+  {
+    "id": "donaudurchbruch-bei-weltenburg",
+    "name": "Donaudurchbruch bei Weltenburg",
+    "name_en": "Danube Gorge near Weltenburg",
+    "category": "water",
+    "hint": "Flusstal",
+    "solutions": [
+      {
+        "lat": 48.9003,
+        "lon": 11.8303
+      }
+    ],
+    "wikidata": "Q1240877"
+  },
+  {
+    "id": "grosser-mueggelsee",
+    "name": "Großer Müggelsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.4333,
+        "lon": 13.65
+      }
+    ],
+    "wikidata": "Q694789"
+  },
+  {
+    "id": "sorpesee",
+    "name": "Sorpesee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 51.3503,
+        "lon": 7.9675
+      }
+    ],
+    "wikidata": "Q529626"
+  },
+  {
+    "id": "bleilochtalsperre",
+    "name": "Bleilochtalsperre",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 50.5246,
+        "lon": 11.7143
+      }
+    ],
+    "wikidata": "Q883654"
+  },
+  {
+    "id": "kellersee",
+    "name": "Kellersee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 54.1722,
+        "lon": 10.5944
+      }
+    ],
+    "wikidata": "Q453834"
+  },
+  {
+    "id": "porta-nigra",
+    "name": "Porta Nigra",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.7597,
+        "lon": 6.6439
+      }
+    ],
+    "wikidata": "Q152339"
+  },
+  {
+    "id": "hermannsdenkmal",
+    "name": "Hermannsdenkmal",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.9117,
+        "lon": 8.8394
+      }
+    ],
+    "wikidata": "Q664245"
+  },
+  {
+    "id": "wartburg",
+    "name": "Wartburg",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 50.9661,
+        "lon": 10.3064
+      }
+    ],
+    "wikidata": "Q151545"
+  },
+  {
+    "id": "voelkerschlachtdenkmal",
+    "name": "Völkerschlachtdenkmal",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.3122,
+        "lon": 12.4131
+      }
+    ],
+    "wikidata": "Q699448"
+  },
+  {
+    "id": "schloss-neuschwanstein",
+    "name": "Schloss Neuschwanstein",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 47.5575,
+        "lon": 10.7494
+      }
+    ],
+    "wikidata": "Q4152"
+  },
+  {
+    "id": "zeche-zollverein",
+    "name": "Zeche Zollverein",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.4865,
+        "lon": 7.0441
+      }
+    ],
+    "wikidata": "Q122026"
+  },
+  {
+    "id": "kaiser-wilhelm-denkmal-an-der-porta-westfalica",
+    "name": "Kaiser-Wilhelm-Denkmal an der Porta Westfalica",
+    "name_en": "Emperor William Monument at Porta Westfalica",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 52.2454,
+        "lon": 8.9053
+      }
+    ],
+    "wikidata": "Q181033"
+  },
+  {
+    "id": "externsteine",
+    "name": "Externsteine",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.8686,
+        "lon": 8.9175
+      }
+    ],
+    "wikidata": "Q56586702"
+  },
+  {
+    "id": "deutsches-eck",
+    "name": "Deutsches Eck",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 50.3644,
+        "lon": 7.6064
+      }
+    ]
+  },
+  {
+    "id": "loreley",
+    "name": "Loreley",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 50.1393,
+        "lon": 7.7287
+      }
+    ],
+    "wikidata": "Q4168"
+  },
+  {
+    "id": "niederwalddenkmal",
+    "name": "Niederwalddenkmal",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.981,
+        "lon": 7.8998
+      }
+    ],
+    "wikidata": "Q646012"
+  },
+  {
+    "id": "hambacher-schloss",
+    "name": "Hambacher Schloss",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.325,
+        "lon": 8.1186
+      }
+    ],
+    "wikidata": "Q523286"
+  },
+  {
+    "id": "holstentor",
+    "name": "Holstentor",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 53.8662,
+        "lon": 10.6797
+      }
+    ],
+    "wikidata": "Q321229"
+  },
+  {
+    "id": "schloss-sanssouci",
+    "name": "Schloss Sanssouci",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 52.4042,
+        "lon": 13.0385
+      }
+    ],
+    "wikidata": "Q151330"
+  },
+  {
+    "id": "burg-hohenzollern",
+    "name": "Burg Hohenzollern",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.3236,
+        "lon": 8.9674
+      }
+    ],
+    "wikidata": "Q156457"
+  },
+  {
+    "id": "wieskirche",
+    "name": "Wieskirche",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 47.6806,
+        "lon": 10.9004
+      }
+    ],
+    "wikidata": "Q156675"
+  },
+  {
+    "id": "kloster-maulbronn",
+    "name": "Kloster Maulbronn",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.0011,
+        "lon": 8.8129
+      }
+    ],
+    "wikidata": "Q157886"
+  },
+  {
+    "id": "bayreuther-festspielhaus",
+    "name": "Bayreuther Festspielhaus",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.96,
+        "lon": 11.5797
+      }
+    ],
+    "wikidata": "Q329133"
+  },
+  {
+    "id": "elbphilharmonie",
+    "name": "Elbphilharmonie",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 53.5414,
+        "lon": 9.9842
+      }
+    ],
+    "wikidata": "Q673223"
+  },
+  {
+    "id": "fuggerei",
+    "name": "Fuggerei",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.3697,
+        "lon": 10.9038
+      }
+    ],
+    "wikidata": "Q835406"
+  },
+  {
+    "id": "bundesverfassungsgericht",
+    "name": "Bundesverfassungsgericht",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.0129,
+        "lon": 8.4015
+      }
+    ],
+    "wikidata": "Q56025"
+  },
+  {
+    "id": "herkules-monument-im-bergpark-wilhelmshoehe",
+    "name": "Herkules-Monument im Bergpark Wilhelmshöhe",
+    "name_en": "Hercules Monument in Bergpark Wilhelmshöhe",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.3164,
+        "lon": 9.3928
+      }
+    ],
+    "wikidata": "Q321252"
+  },
+  {
+    "id": "allianz-arena",
+    "name": "Allianz Arena",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 48.2188,
+        "lon": 11.6248
+      }
+    ],
+    "wikidata": "Q127429"
+  },
+  {
+    "id": "kaiserdom-zu-speyer",
+    "name": "Kaiserdom zu Speyer",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 49.3172,
+        "lon": 8.4425
+      }
+    ],
+    "wikidata": "Q22720"
+  },
+  {
+    "id": "schweriner-schloss",
+    "name": "Schweriner Schloss",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 53.6242,
+        "lon": 11.4189
+      }
+    ],
+    "wikidata": "Q573656"
+  },
+  {
+    "id": "dresdner-zwinger",
+    "name": "Dresdner Zwinger",
+    "category": "sight_expert",
+    "solutions": [
+      {
+        "lat": 51.0531,
+        "lon": 13.7339
+      }
+    ],
+    "wikidata": "Q155107"
+  },
+  {
+    "id": "konzernzentrale-von-volkswagen",
+    "name": "Konzernzentrale von Volkswagen",
+    "name_en": "Volkswagen headquarters",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 52.4338,
+        "lon": 10.7796
+      }
+    ],
+    "wikidata": "Q878315"
+  },
+  {
+    "id": "hauptsitz-von-sap",
+    "name": "Hauptsitz von SAP",
+    "name_en": "SAP headquarters",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 49.3,
+        "lon": 8.65
+      }
+    ],
+    "wikidata": "Q22872"
+  },
+  {
+    "id": "konzernzentrale-von-adidas",
+    "name": "Konzernzentrale von adidas",
+    "name_en": "adidas headquarters",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 49.568,
+        "lon": 10.8857
+      }
+    ],
+    "wikidata": "Q32057602"
+  },
+  {
+    "id": "meyer-werft",
+    "name": "Meyer Werft",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 53.0961,
+        "lon": 7.3615
+      }
+    ],
+    "wikidata": "Q705377"
+  },
+  {
+    "id": "stammsitz-der-teddybaer-manufaktur-steiff",
+    "name": "Stammsitz der Teddybär-Manufaktur Steiff",
+    "name_en": "Home of the Steiff teddy bear company",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 48.6217,
+        "lon": 10.245
+      }
+    ],
+    "wikidata": "Q547710"
+  },
+  {
+    "id": "stammwerk-von-carl-zeiss",
+    "name": "Stammwerk von Carl Zeiss",
+    "name_en": "Carl Zeiss main plant",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 48.7839,
+        "lon": 10.1053
+      }
+    ],
+    "wikidata": "Q521397"
+  },
+  {
+    "id": "stammsitz-von-faber-castell",
+    "name": "Stammsitz von Faber-Castell",
+    "name_en": "Faber-Castell headquarters",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 49.4167,
+        "lon": 11.0167
+      }
+    ],
+    "wikidata": "Q522045"
+  },
+  {
+    "id": "hauptsitz-von-miele",
+    "name": "Hauptsitz von Miele",
+    "name_en": "Miele headquarters",
+    "category": "sight_expert",
+    "hint": "Welche Stadt?",
+    "solutions": [
+      {
+        "lat": 51.9074,
+        "lon": 8.3767
+      }
+    ],
+    "wikidata": "Q11042201"
+  },
+  {
+    "id": "kochelsee",
+    "name": "Kochelsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.6461,
+        "lon": 11.3372
+      }
+    ],
+    "wikidata": "Q257264"
+  },
+  {
+    "id": "staffelsee",
+    "name": "Staffelsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.6908,
+        "lon": 11.1608
+      }
+    ],
+    "wikidata": "Q278982"
+  },
+  {
+    "id": "schluchsee",
+    "name": "Schluchsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.8214,
+        "lon": 8.1528
+      }
+    ],
+    "wikidata": "Q835671"
+  },
+  {
+    "id": "biggesee",
+    "name": "Biggesee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 51.1103,
+        "lon": 7.8958
+      }
+    ],
+    "wikidata": "Q315195"
+  },
+  {
+    "id": "kummerower-see",
+    "name": "Kummerower See",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.8,
+        "lon": 12.8667
+      }
+    ],
+    "wikidata": "Q688154"
+  },
+  {
+    "id": "plauer-see",
+    "name": "Plauer See",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.4658,
+        "lon": 12.3075
+      }
+    ],
+    "wikidata": "Q704793"
+  },
+  {
+    "id": "werbellinsee",
+    "name": "Werbellinsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.9333,
+        "lon": 13.7167
+      }
+    ],
+    "wikidata": "Q315446"
+  },
+  {
+    "id": "geiseltalsee",
+    "name": "Geiseltalsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 51.308,
+        "lon": 11.8854
+      }
+    ],
+    "wikidata": "Q1498876"
+  },
+  {
+    "id": "cospudener-see",
+    "name": "Cospudener See",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 51.2694,
+        "lon": 12.3353
+      }
+    ],
+    "wikidata": "Q896548"
+  },
+  {
+    "id": "forggensee",
+    "name": "Forggensee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 47.615,
+        "lon": 10.7397
+      }
+    ],
+    "wikidata": "Q680236"
+  },
+  {
+    "id": "grosser-brombachsee",
+    "name": "Großer Brombachsee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 49.1308,
+        "lon": 10.9352
+      }
+    ],
+    "wikidata": "Q49406"
+  },
+  {
+    "id": "altmuehlsee",
+    "name": "Altmühlsee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 49.1344,
+        "lon": 10.725
+      }
+    ],
+    "wikidata": "Q49407"
+  },
+  {
+    "id": "schaalsee",
+    "name": "Schaalsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.5903,
+        "lon": 10.9144
+      }
+    ],
+    "wikidata": "Q704782"
+  },
+  {
+    "id": "tollensesee",
+    "name": "Tollensesee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 53.5072,
+        "lon": 13.2114
+      }
+    ],
+    "wikidata": "Q324084"
+  },
+  {
+    "id": "arendsee",
+    "name": "Arendsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 52.8892,
+        "lon": 11.4742
+      }
+    ],
+    "wikidata": "Q641949"
+  },
+  {
+    "id": "rappbodetalsperre",
+    "name": "Rappbodetalsperre",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 51.74,
+        "lon": 10.8934
+      }
+    ],
+    "wikidata": "Q314596"
+  },
+  {
+    "id": "grosser-alpsee",
+    "name": "Großer Alpsee",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 47.5722,
+        "lon": 10.175
+      }
+    ],
+    "wikidata": "Q546344"
+  },
+  {
+    "id": "selenter-see",
+    "name": "Selenter See",
+    "category": "water",
+    "hint": "See",
+    "solutions": [
+      {
+        "lat": 54.3056,
+        "lon": 10.4453
+      }
+    ],
+    "wikidata": "Q450031"
+  },
+  {
+    "id": "bostalsee",
+    "name": "Bostalsee",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 49.5589,
+        "lon": 7.0686
+      }
+    ],
+    "wikidata": "Q61040830"
+  },
+  {
+    "id": "sylvensteinspeicher",
+    "name": "Sylvensteinspeicher",
+    "category": "water",
+    "hint": "Stausee",
+    "solutions": [
+      {
+        "lat": 47.5778,
+        "lon": 11.5411
+      }
+    ],
+    "wikidata": "Q896990"
+  },
+  {
+    "id": "wolfenbuettel",
+    "name": "Wolfenbüttel",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.1622,
+        "lon": 10.5369
+      }
+    ],
+    "wikidata": "Q4122"
+  },
+  {
+    "id": "lemgo",
+    "name": "Lemgo",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.0277,
+        "lon": 8.9043
+      }
+    ],
+    "wikidata": "Q14817"
+  },
+  {
+    "id": "kleve",
+    "name": "Kleve",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.79,
+        "lon": 6.14
+      }
+    ],
+    "wikidata": "Q6842"
+  },
+  {
+    "id": "xanten",
+    "name": "Xanten",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 51.6622,
+        "lon": 6.4539
+      }
+    ],
+    "wikidata": "Q162890"
+  },
+  {
+    "id": "monschau",
+    "name": "Monschau",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.55,
+        "lon": 6.25
+      }
+    ],
+    "wikidata": "Q200783"
+  },
+  {
+    "id": "bernkastel-kues",
+    "name": "Bernkastel-Kues",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.9161,
+        "lon": 7.0694
+      }
+    ],
+    "wikidata": "Q155622"
+  },
+  {
+    "id": "ruedesheim-am-rhein",
+    "name": "Rüdesheim am Rhein",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.979,
+        "lon": 7.9234
+      }
+    ],
+    "wikidata": "Q628118"
+  },
+  {
+    "id": "wertheim",
+    "name": "Wertheim",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.75,
+        "lon": 9.5167
+      }
+    ],
+    "wikidata": "Q61912"
+  },
+  {
+    "id": "dinkelsbuehl",
+    "name": "Dinkelsbühl",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 49.0708,
+        "lon": 10.3194
+      }
+    ],
+    "wikidata": "Q491743"
+  },
+  {
+    "id": "mittenwald",
+    "name": "Mittenwald",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.4419,
+        "lon": 11.2603
+      }
+    ],
+    "wikidata": "Q127553"
+  },
+  {
+    "id": "oberstdorf",
+    "name": "Oberstdorf",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 47.4097,
+        "lon": 10.2792
+      }
+    ],
+    "wikidata": "Q266230"
+  },
+  {
+    "id": "altoetting",
+    "name": "Altötting",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.2267,
+        "lon": 12.6783
+      }
+    ],
+    "wikidata": "Q256669"
+  },
+  {
+    "id": "eichstaett",
+    "name": "Eichstätt",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.8919,
+        "lon": 11.1839
+      }
+    ],
+    "wikidata": "Q252772"
+  },
+  {
+    "id": "kulmbach",
+    "name": "Kulmbach",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.1081,
+        "lon": 11.4556
+      }
+    ],
+    "wikidata": "Q157598"
+  },
+  {
+    "id": "annaberg-buchholz",
+    "name": "Annaberg-Buchholz",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.5789,
+        "lon": 13.0106
+      }
+    ],
+    "wikidata": "Q57944"
+  },
+  {
+    "id": "wolgast",
+    "name": "Wolgast",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.05,
+        "lon": 13.7667
+      }
+    ],
+    "wikidata": "Q492543"
+  },
+  {
+    "id": "heide",
+    "name": "Heide",
+    "category": "place",
+    "hint": "Stadt in Schleswig-Holstein",
+    "solutions": [
+      {
+        "lat": 54.1961,
+        "lon": 9.0933
+      }
+    ],
+    "wikidata": "Q492322"
+  },
+  {
+    "id": "eutin",
+    "name": "Eutin",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 54.1378,
+        "lon": 10.6181
+      }
+    ],
+    "wikidata": "Q490445"
+  },
+  {
+    "id": "ratzeburg",
+    "name": "Ratzeburg",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.7017,
+        "lon": 10.7567
+      }
+    ],
+    "wikidata": "Q490025"
+  },
+  {
+    "id": "verden-aller",
+    "name": "Verden (Aller)",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 52.9211,
+        "lon": 9.2306
+      }
+    ],
+    "wikidata": "Q486551"
+  },
+  {
+    "id": "bad-kissingen",
+    "name": "Bad Kissingen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 50.2,
+        "lon": 10.0667
+      }
+    ],
+    "wikidata": "Q488346"
+  },
+  {
+    "id": "sigmaringen",
+    "name": "Sigmaringen",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.0869,
+        "lon": 9.2167
+      }
+    ],
+    "wikidata": "Q82858"
+  },
+  {
+    "id": "rottweil",
+    "name": "Rottweil",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 48.1681,
+        "lon": 8.6247
+      }
+    ],
+    "wikidata": "Q82960"
+  },
+  {
+    "id": "waren-mueritz",
+    "name": "Waren (Müritz)",
+    "category": "place",
+    "solutions": [
+      {
+        "lat": 53.5167,
+        "lon": 12.6833
+      }
+    ],
+    "wikidata": "Q4346"
+  }
+]

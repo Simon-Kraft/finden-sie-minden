@@ -1,0 +1,39 @@
+{
+  "$comment": "Raster-Geometrie. TODO: Werte vom echten Spielplan abmessen. Zonengrenzen: Nord >= latNorth, Mitte >= latSouth, sonst Süd. Grenzen gehören immer zur nördlichen bzw. östlichen Seite. 'columns.mode' = 'split-at-meridian' (Standard, Spaltengrenze fällt auf den Meridian) oder 'uniform' (gleich breite Spalten über die ganze Breite, Quadrate können den Meridian schneiden). Ein Eintrag in 'cells' (Liste {zone, number, lonMin, lonMax, latMin, latMax}) ersetzt den Generator für diese Zone komplett.",
+  "meridian": 10,
+  "latNorth": 52,
+  "latSouth": 50,
+  "zones": [
+    {
+      "id": "N",
+      "label": "Nord",
+      "latMin": 52,
+      "latMax": 55.1,
+      "lonMin": 5.8,
+      "lonMax": 15.1,
+      "rows": 3,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    },
+    {
+      "id": "M",
+      "label": "Mitte",
+      "latMin": 50,
+      "latMax": 52,
+      "lonMin": 5.8,
+      "lonMax": 15.1,
+      "rows": 2,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    },
+    {
+      "id": "S",
+      "label": "Süd",
+      "latMin": 47.2,
+      "latMax": 50,
+      "lonMin": 5.8,
+      "lonMax": 15.1,
+      "rows": 3,
+      "columns": { "mode": "split-at-meridian", "west": 2, "east": 3 }
+    }
+  ],
+  "cells": []
+}
